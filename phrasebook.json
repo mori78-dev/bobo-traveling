@@ -1,0 +1,3085 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "id": "airport",
+   "icon": "✈️",
+   "name": "空港・入国審査"
+  },
+  {
+   "id": "hotel",
+   "icon": "🏨",
+   "name": "ホテル・宿泊施設"
+  },
+  {
+   "id": "transport",
+   "icon": "🚕",
+   "name": "交通機関・タクシー"
+  },
+  {
+   "id": "tour",
+   "icon": "🌌",
+   "name": "ツアー・集合場所"
+  },
+  {
+   "id": "food",
+   "icon": "🍽️",
+   "name": "レストラン・カフェ"
+  },
+  {
+   "id": "shopping",
+   "icon": "🛍️",
+   "name": "買い物・スーパー"
+  },
+  {
+   "id": "sights",
+   "icon": "🎟️",
+   "name": "観光・チケット"
+  },
+  {
+   "id": "chat",
+   "icon": "💬",
+   "name": "街でのちょっとした会話"
+  },
+  {
+   "id": "trouble",
+   "icon": "🆘",
+   "name": "困ったとき・聞き返し"
+  }
+ ],
+ "phrases": [
+  {
+   "id": "airport-01",
+   "cat": "airport",
+   "who": "them",
+   "en": "Where are you flying today?",
+   "ja": "今日はどちらまで行かれますか？",
+   "scene": "チェックインカウンター",
+   "replies": [
+    {
+     "en": "Toronto.",
+     "ja": "トロントです。"
+    },
+    {
+     "en": "We're flying to New York.",
+     "ja": "ニューヨークへ行きます。"
+    }
+   ]
+  },
+  {
+   "id": "airport-02",
+   "cat": "airport",
+   "who": "them",
+   "en": "Can I see your passports, please?",
+   "ja": "パスポートを見せていただけますか？",
+   "scene": "チェックインカウンター・搭乗口",
+   "replies": [
+    {
+     "en": "Here you go.",
+     "ja": "はい、どうぞ。"
+    }
+   ]
+  },
+  {
+   "id": "airport-03",
+   "cat": "airport",
+   "who": "them",
+   "en": "How many bags are you checking?",
+   "ja": "お預けの荷物はいくつですか？",
+   "scene": "荷物を預ける",
+   "replies": [
+    {
+     "en": "Two, please.",
+     "ja": "2つです。"
+    },
+    {
+     "en": "Just one.",
+     "ja": "1つだけです。"
+    }
+   ],
+   "note": "check a bag ＝ 荷物を預ける"
+  },
+  {
+   "id": "airport-04",
+   "cat": "airport",
+   "who": "them",
+   "en": "Do you have any batteries or power banks in your checked bags?",
+   "ja": "預け荷物に電池やモバイルバッテリーは入っていますか？",
+   "scene": "荷物を預ける",
+   "replies": [
+    {
+     "en": "No, they're in our carry-on.",
+     "ja": "いいえ、手荷物に入っています。"
+    }
+   ],
+   "note": "モバイルバッテリーは預けず、機内持ち込みにする"
+  },
+  {
+   "id": "airport-05",
+   "cat": "airport",
+   "who": "them",
+   "en": "Your bag is a little overweight.",
+   "ja": "お荷物が少し重量オーバーです。",
+   "scene": "荷物を預ける",
+   "replies": [
+    {
+     "en": "Can we move some things to the other bag?",
+     "ja": "別のかばんに少し移してもいいですか？"
+    },
+    {
+     "en": "How much is the extra fee?",
+     "ja": "追加料金はいくらですか？"
+    }
+   ]
+  },
+  {
+   "id": "airport-06",
+   "cat": "airport",
+   "who": "you",
+   "en": "Could we sit together, please?",
+   "ja": "隣同士の席にしていただけますか？",
+   "scene": "チェックイン",
+   "replies": [
+    {
+     "en": "Let me check for you.",
+     "ja": "お調べしますね。"
+    },
+    {
+     "en": "I'm sorry, the flight is full.",
+     "ja": "申し訳ありません、満席です。"
+    }
+   ]
+  },
+  {
+   "id": "airport-07",
+   "cat": "airport",
+   "who": "you",
+   "en": "Do we need to pick up our bags when we connect?",
+   "ja": "乗り継ぎのとき、荷物を受け取る必要はありますか？",
+   "scene": "乗り継ぎの確認",
+   "replies": [
+    {
+     "en": "Yes, pick them up and drop them off again after customs.",
+     "ja": "はい、受け取って、税関のあとでもう一度預けてください。"
+    },
+    {
+     "en": "No, they're checked through to your final destination.",
+     "ja": "いいえ、最終目的地まで運ばれます。"
+    }
+   ],
+   "note": "checked through ＝ 最終目的地まで預けたまま"
+  },
+  {
+   "id": "airport-08",
+   "cat": "airport",
+   "who": "you",
+   "en": "We have a connecting flight. Where should we go?",
+   "ja": "乗り継ぎ便があります。どこへ行けばいいですか？",
+   "scene": "乗り継ぎ・道案内",
+   "replies": [
+    {
+     "en": "Follow the signs for connections.",
+     "ja": "乗り継ぎの案内表示に沿って進んでください。"
+    },
+    {
+     "en": "Go up the escalator and turn left.",
+     "ja": "エスカレーターを上がって左です。"
+    }
+   ]
+  },
+  {
+   "id": "airport-09",
+   "cat": "airport",
+   "who": "you",
+   "en": "Our first flight was late. Can we still make our connection?",
+   "ja": "前の便が遅れました。乗り継ぎにまだ間に合いますか？",
+   "scene": "乗り継ぎ・トラブル",
+   "replies": [
+    {
+     "en": "You should be fine, but go straight to the gate.",
+     "ja": "大丈夫だと思いますが、まっすぐゲートへ向かってください。"
+    },
+    {
+     "en": "We'll put you on the next flight.",
+     "ja": "次の便に振り替えます。"
+    }
+   ]
+  },
+  {
+   "id": "airport-10",
+   "cat": "airport",
+   "who": "them",
+   "en": "What's the purpose of your visit?",
+   "ja": "訪問の目的は何ですか？",
+   "scene": "カナダ・アメリカの入国審査",
+   "replies": [
+    {
+     "en": "We're here on our honeymoon.",
+     "ja": "新婚旅行です。"
+    },
+    {
+     "en": "Sightseeing.",
+     "ja": "観光です。"
+    }
+   ]
+  },
+  {
+   "id": "airport-11",
+   "cat": "airport",
+   "who": "them",
+   "en": "How long will you be staying?",
+   "ja": "どのくらい滞在しますか？",
+   "scene": "カナダ・アメリカの入国審査",
+   "replies": [
+    {
+     "en": "Until January fourth.",
+     "ja": "1月4日までです。"
+    },
+    {
+     "en": "About a week.",
+     "ja": "1週間くらいです。"
+    }
+   ],
+   "note": "日付は実際の予定に合わせて言い換える"
+  },
+  {
+   "id": "airport-12",
+   "cat": "airport",
+   "who": "them",
+   "en": "Where are you staying?",
+   "ja": "どこに泊まりますか？",
+   "scene": "カナダ・アメリカの入国審査",
+   "replies": [
+    {
+     "en": "At a hotel. Here's the address.",
+     "ja": "ホテルです。これが住所です。"
+    }
+   ],
+   "note": "住所はスクショか紙で見せられるようにしておく"
+  },
+  {
+   "id": "airport-13",
+   "cat": "airport",
+   "who": "them",
+   "en": "Are you two travelling together?",
+   "ja": "おふたりは一緒に旅行していますか？",
+   "scene": "入国審査・保安検査",
+   "replies": [
+    {
+     "en": "Yes, we're married.",
+     "ja": "はい、夫婦です。"
+    },
+    {
+     "en": "Yes, we're together.",
+     "ja": "はい、一緒です。"
+    }
+   ]
+  },
+  {
+   "id": "airport-14",
+   "cat": "airport",
+   "who": "them",
+   "en": "What are you going to do in Canada?",
+   "ja": "カナダでは何をしますか？",
+   "scene": "カナダの入国審査",
+   "replies": [
+    {
+     "en": "We're going to Yellowknife to see the northern lights.",
+     "ja": "イエローナイフへオーロラを見に行きます。"
+    },
+    {
+     "en": "We're visiting Toronto and Niagara Falls.",
+     "ja": "トロントとナイアガラの滝を観光します。"
+    }
+   ]
+  },
+  {
+   "id": "airport-15",
+   "cat": "airport",
+   "who": "them",
+   "en": "What do you do for work?",
+   "ja": "お仕事は何ですか？",
+   "scene": "カナダ・アメリカの入国審査",
+   "replies": [
+    {
+     "en": "I work for a company.",
+     "ja": "会社員です。"
+    },
+    {
+     "en": "I'm an engineer.",
+     "ja": "エンジニアです。"
+    }
+   ],
+   "note": "自分の仕事に言い換えて練習しておく"
+  },
+  {
+   "id": "airport-16",
+   "cat": "airport",
+   "who": "them",
+   "en": "Do you have a return ticket?",
+   "ja": "帰りの航空券はありますか？",
+   "scene": "アメリカの入国審査",
+   "replies": [
+    {
+     "en": "Yes. Here it is.",
+     "ja": "はい。これです。"
+    }
+   ]
+  },
+  {
+   "id": "airport-17",
+   "cat": "airport",
+   "who": "them",
+   "en": "Put your right hand on the scanner, please. Now look at the camera.",
+   "ja": "右手をスキャナーに置いてください。次にカメラを見てください。",
+   "scene": "アメリカの入国審査",
+   "replies": [
+    {
+     "en": "Like this?",
+     "ja": "こうですか？"
+    }
+   ],
+   "note": "トロントの空港では、アメリカ行きに乗る前にアメリカの入国審査を受けることが多い"
+  },
+  {
+   "id": "airport-18",
+   "cat": "airport",
+   "who": "them",
+   "en": "Do you have anything to declare?",
+   "ja": "申告するものはありますか？",
+   "scene": "税関",
+   "replies": [
+    {
+     "en": "No, nothing.",
+     "ja": "いいえ、何もありません。"
+    },
+    {
+     "en": "Just some snacks and souvenirs.",
+     "ja": "お菓子とお土産だけです。"
+    }
+   ]
+  },
+  {
+   "id": "airport-19",
+   "cat": "airport",
+   "who": "them",
+   "en": "Are you bringing any food, plants, or meat?",
+   "ja": "食べ物、植物、肉類を持っていますか？",
+   "scene": "税関",
+   "replies": [
+    {
+     "en": "Just some packaged snacks.",
+     "ja": "市販のお菓子だけです。"
+    },
+    {
+     "en": "No, we're not.",
+     "ja": "いいえ、ありません。"
+    }
+   ],
+   "note": "迷うものは申告しておくと安全"
+  },
+  {
+   "id": "airport-20",
+   "cat": "airport",
+   "who": "them",
+   "en": "Laptops and liquids out of your bag, please. Take off your jacket, too.",
+   "ja": "ノートパソコンと液体物をかばんから出してください。上着も脱いでください。",
+   "scene": "保安検査",
+   "replies": [
+    {
+     "en": "Do I need to take off my boots?",
+     "ja": "ブーツも脱ぐ必要がありますか？"
+    },
+    {
+     "en": "Okay.",
+     "ja": "はい。"
+    }
+   ]
+  },
+  {
+   "id": "airport-21",
+   "cat": "airport",
+   "who": "them",
+   "en": "Is this your bag? I need to take a quick look inside.",
+   "ja": "これはあなたのかばんですか？ちょっと中を確認させてください。",
+   "scene": "保安検査",
+   "replies": [
+    {
+     "en": "Yes, it's mine. Go ahead.",
+     "ja": "はい、私のです。どうぞ。"
+    }
+   ]
+  },
+  {
+   "id": "airport-22",
+   "cat": "airport",
+   "who": "them",
+   "en": "We're now boarding group three.",
+   "ja": "ただいま3番グループのご搭乗です。",
+   "scene": "搭乗口",
+   "replies": [
+    {
+     "en": "Is this the line for group three?",
+     "ja": "これは3番グループの列ですか？"
+    }
+   ]
+  },
+  {
+   "id": "airport-23",
+   "cat": "airport",
+   "who": "them",
+   "en": "There's been a gate change. You're now at gate twenty-four.",
+   "ja": "ゲートが変更になりました。24番ゲートです。",
+   "scene": "搭乗口",
+   "replies": [
+    {
+     "en": "Gate twenty-four? Thank you.",
+     "ja": "24番ゲートですね？ありがとう。"
+    }
+   ]
+  },
+  {
+   "id": "airport-24",
+   "cat": "airport",
+   "who": "you",
+   "en": "Our bag didn't come out.",
+   "ja": "荷物が出てきませんでした。",
+   "scene": "手荷物受取所",
+   "replies": [
+    {
+     "en": "Do you have your baggage tag?",
+     "ja": "荷物の控えはお持ちですか？"
+    },
+    {
+     "en": "Please fill out this form.",
+     "ja": "この用紙に記入してください。"
+    }
+   ]
+  },
+  {
+   "id": "airport-25",
+   "cat": "airport",
+   "who": "you",
+   "en": "Where is the baggage claim?",
+   "ja": "手荷物受取所はどこですか？",
+   "scene": "空港内の道案内",
+   "replies": [
+    {
+     "en": "Downstairs, just past the escalator.",
+     "ja": "下の階の、エスカレーターを過ぎたところです。"
+    }
+   ]
+  },
+  {
+   "id": "hotel-01",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Hi, we have a reservation under Mori.",
+   "ja": "こんにちは、モリの名前で予約しています。",
+   "scene": "チェックイン",
+   "replies": [
+    {
+     "en": "Can I see some ID, please?",
+     "ja": "身分証を見せていただけますか？"
+    },
+    {
+     "en": "Let me pull that up.",
+     "ja": "お調べしますね。"
+    }
+   ],
+   "note": "under ＋ 名前 ＝ 〜の名前で"
+  },
+  {
+   "id": "hotel-02",
+   "cat": "hotel",
+   "who": "them",
+   "en": "Could you spell your last name for me?",
+   "ja": "名字のつづりを教えていただけますか？",
+   "scene": "予約確認",
+   "replies": [
+    {
+     "en": "Sure. M, O, R, I.",
+     "ja": "はい。M、O、R、Iです。"
+    }
+   ]
+  },
+  {
+   "id": "hotel-03",
+   "cat": "hotel",
+   "who": "them",
+   "en": "I'll need a credit card for incidentals.",
+   "ja": "追加料金の保証用にクレジットカードが必要です。",
+   "scene": "チェックイン",
+   "replies": [
+    {
+     "en": "Here you go.",
+     "ja": "はい、どうぞ。"
+    },
+    {
+     "en": "Is that a charge or a deposit?",
+     "ja": "請求ですか、それとも預かり金ですか？"
+    }
+   ],
+   "note": "incidentals ＝ ミニバーなど滞在中の追加料金"
+  },
+  {
+   "id": "hotel-04",
+   "cat": "hotel",
+   "who": "them",
+   "en": "Your room isn't ready yet. Check-in starts at three.",
+   "ja": "お部屋の準備がまだできていません。チェックインは3時からです。",
+   "scene": "早く着いたとき",
+   "replies": [
+    {
+     "en": "Can we leave our bags here?",
+     "ja": "ここに荷物を預けられますか？"
+    },
+    {
+     "en": "Is there any chance of early check-in?",
+     "ja": "早めにチェックインできる可能性はありますか？"
+    }
+   ]
+  },
+  {
+   "id": "hotel-05",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Could you hold our bags until check-in?",
+   "ja": "チェックインまで荷物を預かっていただけますか？",
+   "scene": "荷物の預かり・ニューヨークのホテル",
+   "replies": [
+    {
+     "en": "Of course. Here's your claim ticket.",
+     "ja": "もちろんです。こちらが引換券です。"
+    },
+    {
+     "en": "There's a small fee per bag.",
+     "ja": "1つにつき少し料金がかかります。"
+    }
+   ]
+  },
+  {
+   "id": "hotel-06",
+   "cat": "hotel",
+   "who": "you",
+   "en": "We checked out this morning. Could we leave our bags until five?",
+   "ja": "今朝チェックアウトしました。5時まで荷物を預かってもらえますか？",
+   "scene": "チェックアウト後",
+   "replies": [
+    {
+     "en": "Sure. How many bags?",
+     "ja": "はい。いくつですか？"
+    }
+   ]
+  },
+  {
+   "id": "hotel-07",
+   "cat": "hotel",
+   "who": "you",
+   "en": "We'd like to pick up our bags, please.",
+   "ja": "預けた荷物を受け取りたいのですが。",
+   "scene": "荷物の受け取り",
+   "replies": [
+    {
+     "en": "Do you have your ticket?",
+     "ja": "引換券はお持ちですか？"
+    }
+   ]
+  },
+  {
+   "id": "hotel-08",
+   "cat": "hotel",
+   "who": "them",
+   "en": "Breakfast is from six-thirty to ten, just off the lobby.",
+   "ja": "朝食は6時半から10時まで、ロビーのすぐ横です。",
+   "scene": "チェックイン時の案内",
+   "replies": [
+    {
+     "en": "Is breakfast included?",
+     "ja": "朝食は込みですか？"
+    },
+    {
+     "en": "Great, thank you.",
+     "ja": "わかりました、ありがとう。"
+    }
+   ]
+  },
+  {
+   "id": "hotel-09",
+   "cat": "hotel",
+   "who": "you",
+   "en": "What's the Wi-Fi password?",
+   "ja": "Wi-Fiのパスワードは何ですか？",
+   "scene": "チェックイン",
+   "replies": [
+    {
+     "en": "It's on your key card sleeve.",
+     "ja": "カードキーのケースに書いてあります。"
+    }
+   ]
+  },
+  {
+   "id": "hotel-10",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Could we have two more towels, please?",
+   "ja": "タオルをあと2枚いただけますか？",
+   "scene": "アメニティの確認",
+   "replies": [
+    {
+     "en": "We'll send them right up.",
+     "ja": "すぐお部屋にお持ちします。"
+    }
+   ]
+  },
+  {
+   "id": "hotel-11",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Do you have toothbrushes or slippers?",
+   "ja": "歯ブラシやスリッパはありますか？",
+   "scene": "アメニティの確認",
+   "replies": [
+    {
+     "en": "We have toothbrushes at the front desk.",
+     "ja": "歯ブラシはフロントにあります。"
+    },
+    {
+     "en": "Sorry, we don't have slippers.",
+     "ja": "すみません、スリッパはありません。"
+    }
+   ],
+   "note": "北米では置いていない宿も多い"
+  },
+  {
+   "id": "hotel-12",
+   "cat": "hotel",
+   "who": "you",
+   "en": "The heater isn't working.",
+   "ja": "暖房が効きません。",
+   "scene": "部屋のトラブル",
+   "replies": [
+    {
+     "en": "I'll send someone up right away.",
+     "ja": "すぐ係の者を行かせます。"
+    },
+    {
+     "en": "Would you like to change rooms?",
+     "ja": "お部屋を替えましょうか？"
+    }
+   ]
+  },
+  {
+   "id": "hotel-13",
+   "cat": "hotel",
+   "who": "you",
+   "en": "There's no hot water in the shower.",
+   "ja": "シャワーのお湯が出ません。",
+   "scene": "部屋のトラブル",
+   "replies": [
+    {
+     "en": "Let it run for a few minutes.",
+     "ja": "数分出しっぱなしにしてみてください。"
+    },
+    {
+     "en": "I'm sorry about that. We'll take a look.",
+     "ja": "申し訳ありません。確認します。"
+    }
+   ]
+  },
+  {
+   "id": "hotel-14",
+   "cat": "hotel",
+   "who": "you",
+   "en": "I locked myself out of my room.",
+   "ja": "部屋に鍵を置いたまま閉めてしまいました。",
+   "scene": "部屋のトラブル",
+   "replies": [
+    {
+     "en": "No problem. What's your room number?",
+     "ja": "大丈夫ですよ。お部屋番号は？"
+    }
+   ]
+  },
+  {
+   "id": "hotel-15",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Hi, we've just arrived. How do we get in?",
+   "ja": "こんにちは、今着きました。どうやって入ればいいですか？",
+   "scene": "ホストとの連絡",
+   "replies": [
+    {
+     "en": "The door code is four-two-seven-one.",
+     "ja": "ドアの暗証番号は4271です。"
+    },
+    {
+     "en": "The key is in the lockbox by the door.",
+     "ja": "鍵はドアの横のキーボックスの中です。"
+    }
+   ],
+   "note": "lockbox ＝ 暗証番号で開ける鍵の箱"
+  },
+  {
+   "id": "hotel-16",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Our flight is delayed. We'll be there around ten.",
+   "ja": "飛行機が遅れています。10時ごろ着きます。",
+   "scene": "ホストとの連絡",
+   "replies": [
+    {
+     "en": "No worries. Just let yourselves in.",
+     "ja": "大丈夫ですよ。そのまま入ってください。"
+    },
+    {
+     "en": "Thanks for letting me know.",
+     "ja": "知らせてくれてありがとう。"
+    }
+   ]
+  },
+  {
+   "id": "hotel-17",
+   "cat": "hotel",
+   "who": "them",
+   "en": "Please take your boots off at the door.",
+   "ja": "玄関でブーツを脱いでください。",
+   "scene": "イエローナイフの宿泊施設",
+   "replies": [
+    {
+     "en": "Of course.",
+     "ja": "もちろんです。"
+    }
+   ]
+  },
+  {
+   "id": "hotel-18",
+   "cat": "hotel",
+   "who": "them",
+   "en": "How was your stay?",
+   "ja": "ご滞在はいかがでしたか？",
+   "scene": "チェックアウト",
+   "replies": [
+    {
+     "en": "It was great, thank you.",
+     "ja": "とてもよかったです、ありがとう。"
+    }
+   ]
+  },
+  {
+   "id": "hotel-19",
+   "cat": "hotel",
+   "who": "you",
+   "en": "We'd like to check out, please.",
+   "ja": "チェックアウトをお願いします。",
+   "scene": "チェックアウト",
+   "replies": [
+    {
+     "en": "Did you have anything from the minibar?",
+     "ja": "ミニバーは利用されましたか？"
+    },
+    {
+     "en": "Would you like a receipt?",
+     "ja": "領収書はご入り用ですか？"
+    }
+   ]
+  },
+  {
+   "id": "hotel-20",
+   "cat": "hotel",
+   "who": "you",
+   "en": "What is this charge for?",
+   "ja": "この料金は何ですか？",
+   "scene": "チェックアウト・会計確認",
+   "replies": [
+    {
+     "en": "That's the city tax.",
+     "ja": "それは市の税金です。"
+    },
+    {
+     "en": "Let me check that for you.",
+     "ja": "確認しますね。"
+    }
+   ]
+  },
+  {
+   "id": "transport-01",
+   "cat": "transport",
+   "who": "you",
+   "en": "Could you call a taxi for us, please?",
+   "ja": "タクシーを呼んでいただけますか？",
+   "scene": "イエローナイフのホテル・店",
+   "replies": [
+    {
+     "en": "Sure. It'll be about ten minutes.",
+     "ja": "はい。10分くらいで来ます。"
+    },
+    {
+     "en": "Where are you headed?",
+     "ja": "どちらまで行かれますか？"
+    }
+   ]
+  },
+  {
+   "id": "transport-02",
+   "cat": "transport",
+   "who": "them",
+   "en": "Where to?",
+   "ja": "どちらまで？",
+   "scene": "タクシーに乗る",
+   "replies": [
+    {
+     "en": "To this address, please.",
+     "ja": "この住所までお願いします。"
+    },
+    {
+     "en": "To the Explorer Hotel, please.",
+     "ja": "エクスプローラーホテルまでお願いします。"
+    }
+   ],
+   "note": "Where are you going? の短い言い方"
+  },
+  {
+   "id": "transport-03",
+   "cat": "transport",
+   "who": "you",
+   "en": "How long does it take to get there?",
+   "ja": "そこまでどのくらいかかりますか？",
+   "scene": "タクシー・電車",
+   "replies": [
+    {
+     "en": "About fifteen minutes, depending on traffic.",
+     "ja": "道の混み具合によりますが、15分くらいです。"
+    }
+   ]
+  },
+  {
+   "id": "transport-04",
+   "cat": "transport",
+   "who": "you",
+   "en": "You can drop us off here.",
+   "ja": "ここで降ろしてください。",
+   "scene": "タクシーを降りる",
+   "replies": [
+    {
+     "en": "Right here?",
+     "ja": "ここでいいですか？"
+    },
+    {
+     "en": "Watch the ice when you get out.",
+     "ja": "降りるとき氷に気をつけて。"
+    }
+   ]
+  },
+  {
+   "id": "transport-05",
+   "cat": "transport",
+   "who": "you",
+   "en": "Do you take cards?",
+   "ja": "カードは使えますか？",
+   "scene": "タクシーの支払い",
+   "replies": [
+    {
+     "en": "Yeah, just tap here.",
+     "ja": "はい、ここにかざしてください。"
+    },
+    {
+     "en": "Sorry, the machine's down. Cash only.",
+     "ja": "すみません、機械が故障中で現金のみです。"
+    }
+   ]
+  },
+  {
+   "id": "transport-06",
+   "cat": "transport",
+   "who": "them",
+   "en": "You can tap your card right here.",
+   "ja": "ここにカードをタッチしてください。",
+   "scene": "支払い・改札",
+   "replies": [
+    {
+     "en": "Okay, thanks.",
+     "ja": "はい、ありがとう。"
+    }
+   ]
+  },
+  {
+   "id": "transport-07",
+   "cat": "transport",
+   "who": "you",
+   "en": "Where do we catch the UP Express?",
+   "ja": "UPエクスプレスはどこで乗れますか？",
+   "scene": "トロント・ピアソン空港",
+   "replies": [
+    {
+     "en": "Take the terminal train to Terminal 1.",
+     "ja": "ターミナル間の電車で第1ターミナルへ行ってください。"
+    },
+    {
+     "en": "Follow the signs for \"Train to City.\"",
+     "ja": "「Train to City」の表示に沿って進んでください。"
+    }
+   ],
+   "note": "UP（アップ）Express ＝ 空港とユニオン駅を結ぶ電車"
+  },
+  {
+   "id": "transport-08",
+   "cat": "transport",
+   "who": "you",
+   "en": "Does this train go to Union Station?",
+   "ja": "この電車はユニオン駅に行きますか？",
+   "scene": "トロント・UP Express",
+   "replies": [
+    {
+     "en": "Yes, it's the last stop.",
+     "ja": "はい、終点です。"
+    },
+    {
+     "en": "No, you want the other platform.",
+     "ja": "いいえ、反対側のホームです。"
+    }
+   ]
+  },
+  {
+   "id": "transport-09",
+   "cat": "transport",
+   "who": "you",
+   "en": "Where can I buy a ticket?",
+   "ja": "切符はどこで買えますか？",
+   "scene": "駅",
+   "replies": [
+    {
+     "en": "At the machine over there, or you can just tap your card.",
+     "ja": "あそこの機械か、カードをタッチするだけでも乗れます。"
+    }
+   ]
+  },
+  {
+   "id": "transport-10",
+   "cat": "transport",
+   "who": "you",
+   "en": "What's the best way to get to Midtown?",
+   "ja": "ミッドタウンへはどう行くのが一番いいですか？",
+   "scene": "ニューヨーク・空港からホテルへ",
+   "replies": [
+    {
+     "en": "Take the AirTrain, then the subway.",
+     "ja": "エアトレインに乗って、それから地下鉄です。"
+    },
+    {
+     "en": "With those bags, I'd take a taxi.",
+     "ja": "その荷物ならタクシーがいいですよ。"
+    }
+   ]
+  },
+  {
+   "id": "transport-11",
+   "cat": "transport",
+   "who": "you",
+   "en": "Where's the taxi line?",
+   "ja": "タクシー乗り場はどこですか？",
+   "scene": "ニューヨーク・空港",
+   "replies": [
+    {
+     "en": "Go outside and follow the yellow signs.",
+     "ja": "外に出て黄色い表示に沿って進んでください。"
+    }
+   ],
+   "note": "声をかけてくる客引きではなく、正規の列に並ぶ"
+  },
+  {
+   "id": "transport-12",
+   "cat": "transport",
+   "who": "them",
+   "en": "Do you need a taxi?",
+   "ja": "タクシーいる？",
+   "scene": "空港での客引き",
+   "replies": [
+    {
+     "en": "No, thank you. We're all set.",
+     "ja": "いいえ、結構です。大丈夫です。"
+    }
+   ],
+   "note": "立ち止まらず短く断る"
+  },
+  {
+   "id": "transport-13",
+   "cat": "transport",
+   "who": "you",
+   "en": "Is this train going uptown or downtown?",
+   "ja": "この電車はアップタウン行きですか、ダウンタウン行きですか？",
+   "scene": "ニューヨーク・地下鉄",
+   "replies": [
+    {
+     "en": "Downtown. Uptown's across the street.",
+     "ja": "ダウンタウン行きです。アップタウンは通りの向かい側です。"
+    }
+   ],
+   "note": "uptown ＝ 北方面、downtown ＝ 南方面"
+  },
+  {
+   "id": "transport-14",
+   "cat": "transport",
+   "who": "you",
+   "en": "Does this train stop at 42nd Street?",
+   "ja": "この電車は42丁目に止まりますか？",
+   "scene": "ニューヨーク・地下鉄",
+   "replies": [
+    {
+     "en": "No, this one's express. You need the local.",
+     "ja": "いいえ、これは急行です。各駅停車に乗ってください。"
+    },
+    {
+     "en": "Yes, two more stops.",
+     "ja": "はい、あと2駅です。"
+    }
+   ]
+  },
+  {
+   "id": "transport-15",
+   "cat": "transport",
+   "who": "them",
+   "en": "This train is running express. The next stop is 72nd Street.",
+   "ja": "この電車は急行運転です。次は72丁目に止まります。",
+   "scene": "ニューヨーク・地下鉄の放送",
+   "replies": [
+    {
+     "en": "Excuse me, what did they just say?",
+     "ja": "すみません、今の放送は何と言いましたか？"
+    }
+   ],
+   "note": "途中で急行に変わることがある"
+  },
+  {
+   "id": "transport-16",
+   "cat": "transport",
+   "who": "them",
+   "en": "Stand clear of the closing doors, please.",
+   "ja": "閉まるドアから離れてください。",
+   "scene": "ニューヨーク・地下鉄の放送",
+   "replies": [],
+   "note": "返事は不要。ドアから離れる"
+  },
+  {
+   "id": "transport-17",
+   "cat": "transport",
+   "who": "them",
+   "en": "Did you want to get off here?",
+   "ja": "ここで降りますか？",
+   "scene": "混んだ電車・バス",
+   "replies": [
+    {
+     "en": "Yes, excuse me.",
+     "ja": "はい、すみません。"
+    },
+    {
+     "en": "No, go ahead.",
+     "ja": "いいえ、お先にどうぞ。"
+    }
+   ]
+  },
+  {
+   "id": "transport-18",
+   "cat": "transport",
+   "who": "you",
+   "en": "Is this the line for the Staten Island Ferry?",
+   "ja": "これはスタテン島フェリーの列ですか？",
+   "scene": "ニューヨーク・フェリー",
+   "replies": [
+    {
+     "en": "Yes. It's free, just walk on.",
+     "ja": "はい。無料なので、そのまま乗ってください。"
+    }
+   ]
+  },
+  {
+   "id": "transport-19",
+   "cat": "transport",
+   "who": "them",
+   "en": "The next ferry leaves in twenty minutes.",
+   "ja": "次のフェリーは20分後に出ます。",
+   "scene": "ニューヨーク・フェリー",
+   "replies": [
+    {
+     "en": "Where should we wait?",
+     "ja": "どこで待てばいいですか？"
+    }
+   ]
+  },
+  {
+   "id": "transport-20",
+   "cat": "transport",
+   "who": "them",
+   "en": "Everyone has to get off the ferry here.",
+   "ja": "ここで全員フェリーを降りてください。",
+   "scene": "ニューヨーク・フェリー",
+   "replies": [
+    {
+     "en": "Can we get back on?",
+     "ja": "もう一度乗れますか？"
+    }
+   ],
+   "note": "そのまま戻る場合も、一度降りて乗り直す"
+  },
+  {
+   "id": "tour-01",
+   "cat": "tour",
+   "who": "you",
+   "en": "Is this the meeting point for the aurora tour?",
+   "ja": "ここはオーロラツアーの集合場所ですか？",
+   "scene": "イエローナイフ・集合",
+   "replies": [
+    {
+     "en": "Yes. What's the name on the booking?",
+     "ja": "はい。ご予約のお名前は？"
+    },
+    {
+     "en": "No, that one leaves from the front entrance.",
+     "ja": "いいえ、それは正面玄関から出ます。"
+    }
+   ]
+  },
+  {
+   "id": "tour-02",
+   "cat": "tour",
+   "who": "you",
+   "en": "What time will you pick us up?",
+   "ja": "何時に迎えに来てもらえますか？",
+   "scene": "イエローナイフ・ピックアップの確認",
+   "replies": [
+    {
+     "en": "Between nine and nine-fifteen. Wait in the lobby.",
+     "ja": "9時から9時15分の間です。ロビーで待っていてください。"
+    }
+   ]
+  },
+  {
+   "id": "tour-03",
+   "cat": "tour",
+   "who": "them",
+   "en": "Your pick-up is at quarter past nine, in the hotel lobby.",
+   "ja": "お迎えは9時15分、ホテルのロビーです。",
+   "scene": "イエローナイフ・ピックアップの確認",
+   "replies": [
+    {
+     "en": "Nine-fifteen in the lobby. Got it.",
+     "ja": "ロビーに9時15分ですね。わかりました。"
+    }
+   ],
+   "note": "quarter past nine ＝ 9時15分。時刻は言い返して確認する"
+  },
+  {
+   "id": "tour-04",
+   "cat": "tour",
+   "who": "you",
+   "en": "Our guide hasn't come yet. Could you check for us?",
+   "ja": "ガイドがまだ来ません。確認していただけますか？",
+   "scene": "イエローナイフ・迎えが来ない（電話でも）",
+   "replies": [
+    {
+     "en": "They're running about ten minutes late.",
+     "ja": "10分ほど遅れています。"
+    },
+    {
+     "en": "What hotel are you at?",
+     "ja": "どちらのホテルですか？"
+    }
+   ]
+  },
+  {
+   "id": "tour-05",
+   "cat": "tour",
+   "who": "them",
+   "en": "The tour is still on tonight, but it's cloudy, so we may drive a bit farther.",
+   "ja": "今夜のツアーは予定どおりですが、曇っているので少し遠くまで走るかもしれません。",
+   "scene": "イエローナイフ・催行の確認",
+   "replies": [
+    {
+     "en": "That's fine.",
+     "ja": "大丈夫です。"
+    },
+    {
+     "en": "What happens if we don't see the lights?",
+     "ja": "オーロラが見られなかったらどうなりますか？"
+    }
+   ]
+  },
+  {
+   "id": "tour-06",
+   "cat": "tour",
+   "who": "them",
+   "en": "What size boots do you wear?",
+   "ja": "ブーツのサイズはいくつですか？",
+   "scene": "イエローナイフ・防寒着のレンタル",
+   "replies": [
+    {
+     "en": "I'm twenty-five centimetres in Japan.",
+     "ja": "日本のサイズで25センチです。"
+    },
+    {
+     "en": "Can I try these on?",
+     "ja": "これを試着してもいいですか？"
+    }
+   ]
+  },
+  {
+   "id": "tour-07",
+   "cat": "tour",
+   "who": "you",
+   "en": "These are too tight. Do you have a bigger size?",
+   "ja": "これはきつすぎます。大きいサイズはありますか？",
+   "scene": "イエローナイフ・防寒着のレンタル",
+   "replies": [
+    {
+     "en": "Sure, try these. You want room for thick socks.",
+     "ja": "はい、これをどうぞ。厚い靴下の分の余裕が必要ですから。"
+    }
+   ]
+  },
+  {
+   "id": "tour-08",
+   "cat": "tour",
+   "who": "them",
+   "en": "You'll want the jacket, pants, boots, and mitts. Put everything on inside.",
+   "ja": "ジャケット、ズボン、ブーツ、ミトンが必要です。全部、室内で着てください。",
+   "scene": "イエローナイフ・防寒着のレンタル",
+   "replies": [
+    {
+     "en": "When do we return them?",
+     "ja": "いつ返せばいいですか？"
+    },
+    {
+     "en": "Okay, all of it.",
+     "ja": "はい、全部ですね。"
+    }
+   ]
+  },
+  {
+   "id": "tour-09",
+   "cat": "tour",
+   "who": "you",
+   "en": "When and where do we return the rental clothes?",
+   "ja": "レンタルの服はいつ、どこに返せばいいですか？",
+   "scene": "イエローナイフ・防寒着のレンタル",
+   "replies": [
+    {
+     "en": "Just leave them at the front desk on your last day.",
+     "ja": "最終日にフロントに預けてください。"
+    }
+   ]
+  },
+  {
+   "id": "tour-10",
+   "cat": "tour",
+   "who": "them",
+   "en": "It's minus thirty-five tonight, so keep your skin covered.",
+   "ja": "今夜はマイナス35度なので、肌を出さないでください。",
+   "scene": "イエローナイフ・防寒の案内",
+   "replies": [
+    {
+     "en": "Okay. Is my face covered enough?",
+     "ja": "はい。顔はこれで十分覆えていますか？"
+    }
+   ]
+  },
+  {
+   "id": "tour-11",
+   "cat": "tour",
+   "who": "them",
+   "en": "Keep your phone in an inside pocket, or the battery will die.",
+   "ja": "スマホは内ポケットに入れてください。電池が切れますよ。",
+   "scene": "イエローナイフ・オーロラ観賞中",
+   "replies": [
+    {
+     "en": "Good to know. Thanks.",
+     "ja": "知りませんでした。ありがとう。"
+    }
+   ]
+  },
+  {
+   "id": "tour-12",
+   "cat": "tour",
+   "who": "you",
+   "en": "Is that the aurora? It looks like a cloud.",
+   "ja": "あれはオーロラですか？雲みたいに見えます。",
+   "scene": "イエローナイフ・オーロラ観賞中",
+   "replies": [
+    {
+     "en": "Yes! It'll look greener on camera.",
+     "ja": "はい！カメラだともっと緑に見えますよ。"
+    },
+    {
+     "en": "No, that's just a cloud.",
+     "ja": "いいえ、あれはただの雲です。"
+    }
+   ]
+  },
+  {
+   "id": "tour-13",
+   "cat": "tour",
+   "who": "you",
+   "en": "Could you take our picture with the aurora?",
+   "ja": "オーロラと一緒に写真を撮っていただけますか？",
+   "scene": "イエローナイフ・オーロラ観賞中",
+   "replies": [
+    {
+     "en": "Sure. Hold still for five seconds.",
+     "ja": "はい。5秒間動かないでください。"
+    }
+   ]
+  },
+  {
+   "id": "tour-14",
+   "cat": "tour",
+   "who": "you",
+   "en": "Is there time for photos?",
+   "ja": "写真を撮る時間はありますか？",
+   "scene": "ツアー全般",
+   "replies": [
+    {
+     "en": "Yes, about ten minutes.",
+     "ja": "はい、10分ほどあります。"
+    },
+    {
+     "en": "We'll stop for photos later.",
+     "ja": "あとで写真のために止まりますよ。"
+    }
+   ]
+  },
+  {
+   "id": "tour-15",
+   "cat": "tour",
+   "who": "you",
+   "en": "We are both passengers.",
+   "ja": "私たちは2人とも乗客です。",
+   "scene": "イエローナイフ・犬ぞり（Enodah Kennel）",
+   "replies": [
+    {
+     "en": "Right, you're on the ride-along.",
+     "ja": "はい、ライドアロングですね。"
+    }
+   ],
+   "note": "マッシャーが操縦するそりに乗るだけのプラン"
+  },
+  {
+   "id": "tour-16",
+   "cat": "tour",
+   "who": "you",
+   "en": "We booked the ride-along for two. We won't be driving.",
+   "ja": "2名でライドアロングを予約しました。運転はしません。",
+   "scene": "イエローナイフ・犬ぞりの受付",
+   "replies": [
+    {
+     "en": "Perfect. Your musher will take care of everything.",
+     "ja": "わかりました。全部マッシャーにお任せください。"
+    }
+   ]
+  },
+  {
+   "id": "tour-17",
+   "cat": "tour",
+   "who": "them",
+   "en": "Sit down in the sled, one in front of the other, and I'll tuck the blanket around you.",
+   "ja": "前後に並んでそりに座ってください。毛布をかけますね。",
+   "scene": "イエローナイフ・犬ぞりに乗る",
+   "replies": [
+    {
+     "en": "Who should sit in front?",
+     "ja": "どちらが前に座ればいいですか？"
+    },
+    {
+     "en": "Like this?",
+     "ja": "こうですか？"
+    }
+   ]
+  },
+  {
+   "id": "tour-18",
+   "cat": "tour",
+   "who": "them",
+   "en": "Keep your arms inside, and stay seated until I say it's okay.",
+   "ja": "腕は中に入れて、私がいいと言うまで座っていてください。",
+   "scene": "イエローナイフ・犬ぞりに乗る",
+   "replies": [
+    {
+     "en": "Okay, got it.",
+     "ja": "はい、わかりました。"
+    }
+   ],
+   "note": "当日のマッシャーの説明を必ず優先する"
+  },
+  {
+   "id": "tour-19",
+   "cat": "tour",
+   "who": "you",
+   "en": "Can we pet the dogs?",
+   "ja": "犬をなでてもいいですか？",
+   "scene": "イエローナイフ・犬ぞりのあと",
+   "replies": [
+    {
+     "en": "Sure, but not that one. He's shy.",
+     "ja": "どうぞ。でもあの子はやめてね、怖がりなので。"
+    }
+   ]
+  },
+  {
+   "id": "tour-20",
+   "cat": "tour",
+   "who": "them",
+   "en": "Be back at the bus by two-thirty. We can't wait for late people.",
+   "ja": "2時半までにバスに戻ってください。遅れた方は待てません。",
+   "scene": "トロント・ナイアガラツアー",
+   "replies": [
+    {
+     "en": "Two-thirty, right here?",
+     "ja": "2時半に、ここですね？"
+    }
+   ]
+  },
+  {
+   "id": "tour-21",
+   "cat": "tour",
+   "who": "you",
+   "en": "Is this the bus for the Niagara Falls tour?",
+   "ja": "これはナイアガラの滝ツアーのバスですか？",
+   "scene": "トロント・ナイアガラツアーの集合",
+   "replies": [
+    {
+     "en": "Yes. Can I see your tickets?",
+     "ja": "はい。チケットを見せてください。"
+    },
+    {
+     "en": "No, yours is the white one over there.",
+     "ja": "いいえ、あそこの白いバスです。"
+    }
+   ]
+  },
+  {
+   "id": "tour-22",
+   "cat": "tour",
+   "who": "you",
+   "en": "How long do we have here?",
+   "ja": "ここには何分くらいいられますか？",
+   "scene": "ナイアガラツアー・自由時間",
+   "replies": [
+    {
+     "en": "About two hours of free time.",
+     "ja": "自由時間は2時間ほどです。"
+    }
+   ]
+  },
+  {
+   "id": "food-01",
+   "cat": "food",
+   "who": "them",
+   "en": "Hi there! How many?",
+   "ja": "こんにちは！何名様ですか？",
+   "scene": "入店",
+   "replies": [
+    {
+     "en": "Two, please.",
+     "ja": "2人です。"
+    },
+    {
+     "en": "Just the two of us.",
+     "ja": "2人だけです。"
+    }
+   ]
+  },
+  {
+   "id": "food-02",
+   "cat": "food",
+   "who": "them",
+   "en": "Do you have a reservation?",
+   "ja": "ご予約はありますか？",
+   "scene": "入店",
+   "replies": [
+    {
+     "en": "Yes, under Mori, at seven.",
+     "ja": "はい、モリで7時に。"
+    },
+    {
+     "en": "No, we don't. Is that okay?",
+     "ja": "いいえ。大丈夫ですか？"
+    }
+   ]
+  },
+  {
+   "id": "food-03",
+   "cat": "food",
+   "who": "them",
+   "en": "It'll be about a thirty-minute wait. Can I get a name?",
+   "ja": "30分ほどお待ちいただきます。お名前をいただけますか？",
+   "scene": "入店",
+   "replies": [
+    {
+     "en": "Sure, it's Mori.",
+     "ja": "はい、モリです。"
+    },
+    {
+     "en": "That's okay, we'll come back later.",
+     "ja": "大丈夫です、またあとで来ます。"
+    }
+   ]
+  },
+  {
+   "id": "food-04",
+   "cat": "food",
+   "who": "them",
+   "en": "Can I start you off with something to drink?",
+   "ja": "まずお飲み物はいかがですか？",
+   "scene": "注文",
+   "replies": [
+    {
+     "en": "Just water, please.",
+     "ja": "お水だけお願いします。"
+    },
+    {
+     "en": "Two coffees, please.",
+     "ja": "コーヒーを2つお願いします。"
+    }
+   ],
+   "note": "無料の水は tap water と言えば確実"
+  },
+  {
+   "id": "food-05",
+   "cat": "food",
+   "who": "them",
+   "en": "Still or sparkling?",
+   "ja": "炭酸なしと炭酸入り、どちらにしますか？",
+   "scene": "注文・水",
+   "replies": [
+    {
+     "en": "Just tap water is fine.",
+     "ja": "普通の水道水で大丈夫です。"
+    }
+   ],
+   "note": "どちらも有料のボトルのことが多い"
+  },
+  {
+   "id": "food-06",
+   "cat": "food",
+   "who": "them",
+   "en": "Are you ready to order, or do you need a few more minutes?",
+   "ja": "ご注文はお決まりですか？もう少しお時間が必要ですか？",
+   "scene": "注文",
+   "replies": [
+    {
+     "en": "We need a few more minutes, please.",
+     "ja": "もう少し時間をください。"
+    },
+    {
+     "en": "Yes, we're ready.",
+     "ja": "はい、決まりました。"
+    }
+   ]
+  },
+  {
+   "id": "food-07",
+   "cat": "food",
+   "who": "you",
+   "en": "What do you recommend?",
+   "ja": "おすすめは何ですか？",
+   "scene": "注文",
+   "replies": [
+    {
+     "en": "The fish is really popular.",
+     "ja": "魚がとても人気ですよ。"
+    },
+    {
+     "en": "Do you like spicy food?",
+     "ja": "辛いものはお好きですか？"
+    }
+   ]
+  },
+  {
+   "id": "food-08",
+   "cat": "food",
+   "who": "you",
+   "en": "Could we share this?",
+   "ja": "これを2人で分けてもいいですか？",
+   "scene": "注文",
+   "replies": [
+    {
+     "en": "Sure, I'll bring an extra plate.",
+     "ja": "はい、取り皿をお持ちします。"
+    }
+   ]
+  },
+  {
+   "id": "food-09",
+   "cat": "food",
+   "who": "them",
+   "en": "How would you like your steak?",
+   "ja": "ステーキの焼き加減はいかがしますか？",
+   "scene": "注文",
+   "replies": [
+    {
+     "en": "Medium, please.",
+     "ja": "ミディアムでお願いします。"
+    },
+    {
+     "en": "Medium rare, please.",
+     "ja": "ミディアムレアで。"
+    }
+   ]
+  },
+  {
+   "id": "food-10",
+   "cat": "food",
+   "who": "them",
+   "en": "That comes with fries or salad.",
+   "ja": "フライドポテトかサラダが付きます。",
+   "scene": "注文",
+   "replies": [
+    {
+     "en": "Salad, please.",
+     "ja": "サラダでお願いします。"
+    }
+   ]
+  },
+  {
+   "id": "food-11",
+   "cat": "food",
+   "who": "them",
+   "en": "Do you have any allergies?",
+   "ja": "アレルギーはありますか？",
+   "scene": "注文",
+   "replies": [
+    {
+     "en": "No, we don't.",
+     "ja": "いいえ、ありません。"
+    },
+    {
+     "en": "Does this have nuts in it?",
+     "ja": "これにナッツは入っていますか？"
+    }
+   ]
+  },
+  {
+   "id": "food-12",
+   "cat": "food",
+   "who": "you",
+   "en": "I'd like the fish and chips, please.",
+   "ja": "フィッシュ・アンド・チップスをお願いします。",
+   "scene": "イエローナイフのレストラン",
+   "replies": [
+    {
+     "en": "Good choice. Anything else?",
+     "ja": "いいですね。ほかにご注文は？"
+    },
+    {
+     "en": "Sorry, we're out of that tonight.",
+     "ja": "すみません、今夜は品切れです。"
+    }
+   ]
+  },
+  {
+   "id": "food-13",
+   "cat": "food",
+   "who": "them",
+   "en": "How's everything so far?",
+   "ja": "お料理はいかがですか？",
+   "scene": "食事中",
+   "replies": [
+    {
+     "en": "It's great, thank you.",
+     "ja": "おいしいです、ありがとう。"
+    },
+    {
+     "en": "Could I get some more water?",
+     "ja": "お水をもう少しいただけますか？"
+    }
+   ],
+   "note": "食事の途中に必ず聞かれる。ひとことでOK"
+  },
+  {
+   "id": "food-14",
+   "cat": "food",
+   "who": "you",
+   "en": "Excuse me, this isn't what I ordered.",
+   "ja": "すみません、注文したものと違います。",
+   "scene": "食事中・トラブル",
+   "replies": [
+    {
+     "en": "I'm so sorry. Let me fix that.",
+     "ja": "申し訳ありません。すぐ直します。"
+    }
+   ]
+  },
+  {
+   "id": "food-15",
+   "cat": "food",
+   "who": "them",
+   "en": "Are you still working on that?",
+   "ja": "まだお食事中ですか？（お皿を下げてもいいですか？）",
+   "scene": "食事の終わり",
+   "replies": [
+    {
+     "en": "Yes, still eating.",
+     "ja": "はい、まだ食べています。"
+    },
+    {
+     "en": "We're done, thank you.",
+     "ja": "終わりました、ありがとう。"
+    }
+   ],
+   "note": "work on ＝ ここでは「食べている」"
+  },
+  {
+   "id": "food-16",
+   "cat": "food",
+   "who": "them",
+   "en": "Can I get you anything else?",
+   "ja": "ほかに何かお持ちしましょうか？",
+   "scene": "食事の終わり",
+   "replies": [
+    {
+     "en": "Just the bill, please.",
+     "ja": "お会計をお願いします。"
+    },
+    {
+     "en": "Could we get a box for this?",
+     "ja": "これを持ち帰る箱をもらえますか？"
+    }
+   ],
+   "note": "会計はカナダでは bill、アメリカでは check がよく使われる"
+  },
+  {
+   "id": "food-17",
+   "cat": "food",
+   "who": "them",
+   "en": "Together or separate?",
+   "ja": "お会計はご一緒ですか、別々ですか？",
+   "scene": "会計",
+   "replies": [
+    {
+     "en": "Together, please.",
+     "ja": "一緒でお願いします。"
+    }
+   ]
+  },
+  {
+   "id": "food-18",
+   "cat": "food",
+   "who": "you",
+   "en": "Is the tip included?",
+   "ja": "チップは含まれていますか？",
+   "scene": "会計",
+   "replies": [
+    {
+     "en": "No, it's not.",
+     "ja": "いいえ、含まれていません。"
+    },
+    {
+     "en": "Yes, there's a service charge on the bill.",
+     "ja": "はい、サービス料が入っています。"
+    }
+   ],
+   "note": "含まれている場合は二重に払わなくてよい"
+  },
+  {
+   "id": "food-19",
+   "cat": "food",
+   "who": "them",
+   "en": "It's just going to ask you a question first.",
+   "ja": "先に画面で質問が出ますので（選んでください）。",
+   "scene": "会計・カード端末",
+   "replies": [
+    {
+     "en": "Okay.",
+     "ja": "はい。"
+    }
+   ],
+   "note": "チップの額を選ぶ画面が出る、という遠回しな言い方"
+  },
+  {
+   "id": "food-20",
+   "cat": "food",
+   "who": "them",
+   "en": "For here or to go?",
+   "ja": "店内ですか、お持ち帰りですか？",
+   "scene": "カフェ",
+   "replies": [
+    {
+     "en": "For here, please.",
+     "ja": "店内で。"
+    },
+    {
+     "en": "To go, please.",
+     "ja": "持ち帰りで。"
+    }
+   ]
+  },
+  {
+   "id": "food-21",
+   "cat": "food",
+   "who": "them",
+   "en": "What size? And can I get a name for the order?",
+   "ja": "サイズは？それと、ご注文のお名前をいただけますか？",
+   "scene": "カフェ",
+   "replies": [
+    {
+     "en": "Medium, please. It's Mori.",
+     "ja": "Mサイズで。モリです。"
+    }
+   ]
+  },
+  {
+   "id": "food-22",
+   "cat": "food",
+   "who": "them",
+   "en": "Do you want room for milk?",
+   "ja": "ミルクを入れる余裕を残しますか？",
+   "scene": "カフェ",
+   "replies": [
+    {
+     "en": "Yes, please.",
+     "ja": "はい、お願いします。"
+    },
+    {
+     "en": "No, black is fine.",
+     "ja": "いいえ、ブラックで大丈夫です。"
+    }
+   ]
+  },
+  {
+   "id": "shopping-01",
+   "cat": "shopping",
+   "who": "them",
+   "en": "Can I help you find anything?",
+   "ja": "何かお探しですか？",
+   "scene": "店に入ったとき",
+   "replies": [
+    {
+     "en": "I'm just looking, thanks.",
+     "ja": "見ているだけです、ありがとう。"
+    },
+    {
+     "en": "Yes, I'm looking for gloves.",
+     "ja": "はい、手袋を探しています。"
+    }
+   ]
+  },
+  {
+   "id": "shopping-02",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Do you have this in a smaller size?",
+   "ja": "これの小さいサイズはありますか？",
+   "scene": "服・靴",
+   "replies": [
+    {
+     "en": "Let me check in the back.",
+     "ja": "裏を見てきますね。"
+    },
+    {
+     "en": "That's the last one, sorry.",
+     "ja": "すみません、それが最後の1つです。"
+    }
+   ]
+  },
+  {
+   "id": "shopping-03",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Can I try this on?",
+   "ja": "試着してもいいですか？",
+   "scene": "服・靴",
+   "replies": [
+    {
+     "en": "Sure, the fitting rooms are in the back.",
+     "ja": "どうぞ、試着室は奥です。"
+    },
+    {
+     "en": "How many items?",
+     "ja": "何点ですか？"
+    }
+   ]
+  },
+  {
+   "id": "shopping-04",
+   "cat": "shopping",
+   "who": "them",
+   "en": "How did those work out for you?",
+   "ja": "（試着は）いかがでしたか？",
+   "scene": "服・靴",
+   "replies": [
+    {
+     "en": "I'll take this one.",
+     "ja": "これにします。"
+    },
+    {
+     "en": "It's a little too big.",
+     "ja": "少し大きすぎます。"
+    }
+   ]
+  },
+  {
+   "id": "shopping-05",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Where can I find bottled water?",
+   "ja": "ボトルの水はどこにありますか？",
+   "scene": "スーパー",
+   "replies": [
+    {
+     "en": "Aisle five, on your left.",
+     "ja": "5番通路の左側です。"
+    }
+   ],
+   "note": "aisle（アイル）＝ 通路"
+  },
+  {
+   "id": "shopping-06",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Do you have any hand warmers?",
+   "ja": "使い捨てカイロはありますか？",
+   "scene": "イエローナイフの店",
+   "replies": [
+    {
+     "en": "They're by the checkout.",
+     "ja": "レジの横にあります。"
+    },
+    {
+     "en": "Sorry, we're sold out.",
+     "ja": "すみません、売り切れです。"
+    }
+   ]
+  },
+  {
+   "id": "shopping-07",
+   "cat": "shopping",
+   "who": "them",
+   "en": "Did you find everything okay?",
+   "ja": "お探しのものは見つかりましたか？",
+   "scene": "レジ",
+   "replies": [
+    {
+     "en": "Yes, thank you.",
+     "ja": "はい、ありがとう。"
+    }
+   ],
+   "note": "レジの決まり文句。Yes だけでOK"
+  },
+  {
+   "id": "shopping-08",
+   "cat": "shopping",
+   "who": "them",
+   "en": "Do you have a rewards card with us?",
+   "ja": "当店のポイントカードはお持ちですか？",
+   "scene": "レジ",
+   "replies": [
+    {
+     "en": "No, I don't.",
+     "ja": "いいえ、持っていません。"
+    }
+   ]
+  },
+  {
+   "id": "shopping-09",
+   "cat": "shopping",
+   "who": "them",
+   "en": "Do you need a bag?",
+   "ja": "袋はご利用ですか？",
+   "scene": "レジ",
+   "replies": [
+    {
+     "en": "Yes, please. How much is it?",
+     "ja": "はい。いくらですか？"
+    },
+    {
+     "en": "No, I'm good.",
+     "ja": "いいえ、大丈夫です。"
+    }
+   ]
+  },
+  {
+   "id": "shopping-10",
+   "cat": "shopping",
+   "who": "them",
+   "en": "Credit or debit?",
+   "ja": "クレジットですか、デビットですか？",
+   "scene": "レジ",
+   "replies": [
+    {
+     "en": "Credit, please.",
+     "ja": "クレジットで。"
+    }
+   ]
+  },
+  {
+   "id": "shopping-11",
+   "cat": "shopping",
+   "who": "them",
+   "en": "Tap, insert, or swipe.",
+   "ja": "タッチ、差し込み、またはスライドしてください。",
+   "scene": "レジ・カード端末",
+   "replies": [
+    {
+     "en": "Can I tap?",
+     "ja": "タッチでいいですか？"
+    }
+   ]
+  },
+  {
+   "id": "shopping-12",
+   "cat": "shopping",
+   "who": "them",
+   "en": "It didn't go through. Do you have another card?",
+   "ja": "カードが通りませんでした。別のカードはありますか？",
+   "scene": "レジ・トラブル",
+   "replies": [
+    {
+     "en": "Could you try it again?",
+     "ja": "もう一度試してもらえますか？"
+    },
+    {
+     "en": "Yes, try this one.",
+     "ja": "はい、これでお願いします。"
+    }
+   ]
+  },
+  {
+   "id": "shopping-13",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Does this price include tax?",
+   "ja": "この値段は税込みですか？",
+   "scene": "値段の確認",
+   "replies": [
+    {
+     "en": "No, tax is added at the register.",
+     "ja": "いいえ、レジで税金が加算されます。"
+    }
+   ],
+   "note": "カナダもアメリカも、値札は税抜きが普通"
+  },
+  {
+   "id": "shopping-14",
+   "cat": "shopping",
+   "who": "them",
+   "en": "Would you like your receipt, or should I email it to you?",
+   "ja": "レシートはお渡ししますか、それともメールで送りますか？",
+   "scene": "レジ",
+   "replies": [
+    {
+     "en": "A paper one, please.",
+     "ja": "紙でお願いします。"
+    }
+   ]
+  },
+  {
+   "id": "shopping-15",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Could you wrap this as a gift?",
+   "ja": "プレゼント用に包んでもらえますか？",
+   "scene": "お土産",
+   "replies": [
+    {
+     "en": "We have gift boxes at the counter.",
+     "ja": "カウンターにギフトボックスがあります。"
+    }
+   ]
+  },
+  {
+   "id": "shopping-16",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Can I return this if it doesn't fit?",
+   "ja": "サイズが合わなければ返品できますか？",
+   "scene": "買い物",
+   "replies": [
+    {
+     "en": "Yes, within thirty days with the receipt.",
+     "ja": "はい、レシートがあれば30日以内なら。"
+    },
+    {
+     "en": "Sorry, all sales are final.",
+     "ja": "すみません、返品はできません。"
+    }
+   ],
+   "note": "all sales are final ＝ 返品・交換不可"
+  },
+  {
+   "id": "shopping-17",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Is this made in Canada?",
+   "ja": "これはカナダ製ですか？",
+   "scene": "お土産",
+   "replies": [
+    {
+     "en": "Yes, it's made right here in Yellowknife.",
+     "ja": "はい、ここイエローナイフで作られています。"
+    }
+   ]
+  },
+  {
+   "id": "sights-01",
+   "cat": "sights",
+   "who": "you",
+   "en": "Two adults, please.",
+   "ja": "大人2枚お願いします。",
+   "scene": "チケット売り場",
+   "replies": [
+    {
+     "en": "For what time?",
+     "ja": "何時の回ですか？"
+    },
+    {
+     "en": "That's fifty-eight dollars.",
+     "ja": "58ドルです。"
+    }
+   ]
+  },
+  {
+   "id": "sights-02",
+   "cat": "sights",
+   "who": "them",
+   "en": "Do you have timed tickets, or do you need to buy some?",
+   "ja": "時間指定のチケットはお持ちですか、これからご購入ですか？",
+   "scene": "観光施設の入口",
+   "replies": [
+    {
+     "en": "We have tickets for two o'clock.",
+     "ja": "2時のチケットがあります。"
+    },
+    {
+     "en": "We need two, please.",
+     "ja": "2枚買いたいです。"
+    }
+   ]
+  },
+  {
+   "id": "sights-03",
+   "cat": "sights",
+   "who": "you",
+   "en": "We booked online. Do we need to line up here?",
+   "ja": "オンラインで予約しました。ここに並ぶ必要がありますか？",
+   "scene": "観光施設の入口",
+   "replies": [
+    {
+     "en": "No, go straight to the entrance.",
+     "ja": "いいえ、そのまま入口へどうぞ。"
+    },
+    {
+     "en": "Yes, this is the line for ticket holders.",
+     "ja": "はい、ここがチケットをお持ちの方の列です。"
+    }
+   ],
+   "note": "アメリカでは get in line とも言う"
+  },
+  {
+   "id": "sights-04",
+   "cat": "sights",
+   "who": "them",
+   "en": "Can you turn up the brightness on your phone? It's not scanning.",
+   "ja": "スマホの画面を明るくしてもらえますか？読み取れなくて。",
+   "scene": "チケットの読み取り",
+   "replies": [
+    {
+     "en": "Sure. How about now?",
+     "ja": "はい。これでどうですか？"
+    }
+   ]
+  },
+  {
+   "id": "sights-05",
+   "cat": "sights",
+   "who": "them",
+   "en": "I need to check your bag, please.",
+   "ja": "かばんの中を確認させてください。",
+   "scene": "観光施設・劇場の入口",
+   "replies": [
+    {
+     "en": "Sure, go ahead.",
+     "ja": "はい、どうぞ。"
+    }
+   ]
+  },
+  {
+   "id": "sights-06",
+   "cat": "sights",
+   "who": "you",
+   "en": "What time do you close today?",
+   "ja": "今日は何時に閉まりますか？",
+   "scene": "観光施設",
+   "replies": [
+    {
+     "en": "At five. Last entry is at four-thirty.",
+     "ja": "5時です。最終入場は4時半です。"
+    }
+   ]
+  },
+  {
+   "id": "sights-07",
+   "cat": "sights",
+   "who": "you",
+   "en": "Is it open on New Year's Day?",
+   "ja": "元日は開いていますか？",
+   "scene": "年末年始の観光",
+   "replies": [
+    {
+     "en": "Yes, but with shorter hours.",
+     "ja": "はい、でも時間は短めです。"
+    },
+    {
+     "en": "No, we're closed that day.",
+     "ja": "いいえ、その日は休みです。"
+    }
+   ]
+  },
+  {
+   "id": "sights-08",
+   "cat": "sights",
+   "who": "you",
+   "en": "Which exhibit do you recommend for a first visit?",
+   "ja": "初めてなら、どの展示がおすすめですか？",
+   "scene": "イエローナイフの観光施設・博物館",
+   "replies": [
+    {
+     "en": "Start with the gallery on the left.",
+     "ja": "左の展示室からどうぞ。"
+    }
+   ]
+  },
+  {
+   "id": "sights-09",
+   "cat": "sights",
+   "who": "you",
+   "en": "Is there anything we shouldn't miss?",
+   "ja": "見逃せないものはありますか？",
+   "scene": "観光案内",
+   "replies": [
+    {
+     "en": "You have to see the ice road.",
+     "ja": "アイスロードは絶対見てください。"
+    }
+   ]
+  },
+  {
+   "id": "sights-10",
+   "cat": "sights",
+   "who": "them",
+   "en": "Here are your ponchos. It gets wet down there.",
+   "ja": "ポンチョをどうぞ。下はぬれますよ。",
+   "scene": "ナイアガラ・Journey Behind the Falls",
+   "replies": [
+    {
+     "en": "Thank you. Do we return them?",
+     "ja": "ありがとう。返却しますか？"
+    }
+   ]
+  },
+  {
+   "id": "sights-11",
+   "cat": "sights",
+   "who": "you",
+   "en": "Is the lower observation deck open today?",
+   "ja": "下の展望デッキは今日開いていますか？",
+   "scene": "ナイアガラ・Journey Behind the Falls",
+   "replies": [
+    {
+     "en": "No, it's closed because of the ice.",
+     "ja": "いいえ、氷のため閉まっています。"
+    },
+    {
+     "en": "Yes, just follow the tunnel.",
+     "ja": "はい、トンネルに沿って進んでください。"
+    }
+   ],
+   "note": "冬は一部が閉まることがある"
+  },
+  {
+   "id": "sights-12",
+   "cat": "sights",
+   "who": "them",
+   "en": "Take the elevator down, then follow the tunnels to the left.",
+   "ja": "エレベーターで下りて、トンネルを左へ進んでください。",
+   "scene": "ナイアガラ・Journey Behind the Falls",
+   "replies": [
+    {
+     "en": "How long does it take?",
+     "ja": "どのくらいかかりますか？"
+    }
+   ]
+  },
+  {
+   "id": "sights-13",
+   "cat": "sights",
+   "who": "them",
+   "en": "Would you like to buy the photo we took?",
+   "ja": "先ほど撮ったお写真を購入されますか？",
+   "scene": "CN Towerなどの観光施設",
+   "replies": [
+    {
+     "en": "No, thank you.",
+     "ja": "いいえ、結構です。"
+    },
+    {
+     "en": "How much is it?",
+     "ja": "いくらですか？"
+    }
+   ]
+  },
+  {
+   "id": "sights-14",
+   "cat": "sights",
+   "who": "you",
+   "en": "Where's the line for the elevator up?",
+   "ja": "上りエレベーターの列はどこですか？",
+   "scene": "トロント・CN Tower",
+   "replies": [
+    {
+     "en": "Right this way. It's about a twenty-minute wait.",
+     "ja": "こちらです。20分ほどお待ちいただきます。"
+    }
+   ]
+  },
+  {
+   "id": "sights-15",
+   "cat": "sights",
+   "who": "them",
+   "en": "You'll need to check your backpack. The coat check is over there.",
+   "ja": "リュックは預けていただきます。クロークはあちらです。",
+   "scene": "ニューヨークの美術館",
+   "replies": [
+    {
+     "en": "Is it free?",
+     "ja": "無料ですか？"
+    },
+    {
+     "en": "Can I carry it on my front?",
+     "ja": "前に抱えて持ってもいいですか？"
+    }
+   ],
+   "note": "coat check ＝ クローク"
+  },
+  {
+   "id": "sights-16",
+   "cat": "sights",
+   "who": "them",
+   "en": "No flash, please, and stay behind the line.",
+   "ja": "フラッシュは使わず、線の後ろにいてください。",
+   "scene": "ニューヨークの美術館",
+   "replies": [
+    {
+     "en": "Oh, sorry.",
+     "ja": "あ、すみません。"
+    }
+   ]
+  },
+  {
+   "id": "sights-17",
+   "cat": "sights",
+   "who": "you",
+   "en": "Do you have a map in Japanese?",
+   "ja": "日本語の地図はありますか？",
+   "scene": "美術館・観光案内所",
+   "replies": [
+    {
+     "en": "Yes, right over there.",
+     "ja": "はい、すぐそこです。"
+    },
+    {
+     "en": "We have an audio guide in Japanese.",
+     "ja": "日本語の音声ガイドがあります。"
+    }
+   ]
+  },
+  {
+   "id": "sights-18",
+   "cat": "sights",
+   "who": "you",
+   "en": "Can we leave and come back in?",
+   "ja": "一度出て、また入れますか？",
+   "scene": "美術館・観光施設",
+   "replies": [
+    {
+     "en": "Yes, just keep your ticket.",
+     "ja": "はい、チケットを持っていてください。"
+    },
+    {
+     "en": "Sorry, no re-entry.",
+     "ja": "すみません、再入場はできません。"
+    }
+   ]
+  },
+  {
+   "id": "sights-19",
+   "cat": "sights",
+   "who": "you",
+   "en": "Do you have any discount tickets for tonight's show?",
+   "ja": "今夜の公演の割引チケットはありますか？",
+   "scene": "ニューヨーク・ブロードウェイ",
+   "replies": [
+    {
+     "en": "We have two in the balcony.",
+     "ja": "バルコニー席が2枚あります。"
+    },
+    {
+     "en": "Sorry, we're sold out.",
+     "ja": "すみません、完売です。"
+    }
+   ]
+  },
+  {
+   "id": "sights-20",
+   "cat": "sights",
+   "who": "them",
+   "en": "Your seats are in the mezzanine. Go up the stairs, and an usher will help you.",
+   "ja": "お席は2階席です。階段を上がると係員がご案内します。",
+   "scene": "ニューヨーク・ブロードウェイ",
+   "replies": [
+    {
+     "en": "Thank you. Where is the washroom?",
+     "ja": "ありがとう。お手洗いはどこですか？"
+    }
+   ],
+   "note": "orchestra ＝ 1階席、mezzanine ＝ 2階席"
+  },
+  {
+   "id": "sights-21",
+   "cat": "sights",
+   "who": "them",
+   "en": "Please turn off your phones. There's a fifteen-minute intermission.",
+   "ja": "携帯の電源をお切りください。15分の休憩があります。",
+   "scene": "ニューヨーク・ブロードウェイ",
+   "replies": [
+    {
+     "en": "When is the intermission?",
+     "ja": "休憩はいつですか？"
+    }
+   ]
+  },
+  {
+   "id": "chat-01",
+   "cat": "chat",
+   "who": "them",
+   "en": "How's it going?",
+   "ja": "調子はどう？（あいさつ）",
+   "scene": "店・街中のあいさつ",
+   "replies": [
+    {
+     "en": "Good, thanks. You?",
+     "ja": "いいですよ。あなたは？"
+    }
+   ],
+   "note": "本当に体調を聞いているわけではない。短く返す"
+  },
+  {
+   "id": "chat-02",
+   "cat": "chat",
+   "who": "them",
+   "en": "Where are you guys from?",
+   "ja": "おふたりはどちらから？",
+   "scene": "初対面の人と",
+   "replies": [
+    {
+     "en": "We're from Japan.",
+     "ja": "日本から来ました。"
+    }
+   ]
+  },
+  {
+   "id": "chat-03",
+   "cat": "chat",
+   "who": "them",
+   "en": "What brings you to Yellowknife?",
+   "ja": "どうしてイエローナイフに？",
+   "scene": "イエローナイフで話しかけられる",
+   "replies": [
+    {
+     "en": "We're here to see the northern lights.",
+     "ja": "オーロラを見に来ました。"
+    },
+    {
+     "en": "We're on our honeymoon.",
+     "ja": "新婚旅行です。"
+    }
+   ]
+  },
+  {
+   "id": "chat-04",
+   "cat": "chat",
+   "who": "them",
+   "en": "Congratulations! How long have you been married?",
+   "ja": "おめでとう！結婚してどのくらいですか？",
+   "scene": "新婚旅行と伝えたあと",
+   "replies": [
+    {
+     "en": "Thank you! We just got married.",
+     "ja": "ありがとう！結婚したばかりです。"
+    }
+   ]
+  },
+  {
+   "id": "chat-05",
+   "cat": "chat",
+   "who": "them",
+   "en": "Cold enough for you?",
+   "ja": "寒いですね！（定番の冗談）",
+   "scene": "イエローナイフのあいさつ",
+   "replies": [
+    {
+     "en": "It's freezing!",
+     "ja": "凍えそうです！"
+    },
+    {
+     "en": "We're not used to this!",
+     "ja": "こんな寒さは慣れてないです！"
+    }
+   ],
+   "note": "答えを求める質問ではなく、寒い日のあいさつ"
+  },
+  {
+   "id": "chat-06",
+   "cat": "chat",
+   "who": "them",
+   "en": "Did you see the lights last night?",
+   "ja": "昨日の夜、オーロラ見た？",
+   "scene": "イエローナイフで話しかけられる",
+   "replies": [
+    {
+     "en": "Yes, they were beautiful!",
+     "ja": "はい、きれいでした！"
+    },
+    {
+     "en": "No, it was too cloudy.",
+     "ja": "いいえ、曇っていて。"
+    }
+   ]
+  },
+  {
+   "id": "chat-07",
+   "cat": "chat",
+   "who": "them",
+   "en": "Is this your first time here?",
+   "ja": "ここは初めてですか？",
+   "scene": "初対面の人と",
+   "replies": [
+    {
+     "en": "Yes, and we love it.",
+     "ja": "はい、とても気に入っています。"
+    }
+   ]
+  },
+  {
+   "id": "chat-08",
+   "cat": "chat",
+   "who": "them",
+   "en": "Where are you headed next?",
+   "ja": "次はどこへ行くんですか？",
+   "scene": "旅の話",
+   "replies": [
+    {
+     "en": "We're going to Toronto, then New York.",
+     "ja": "トロント、そのあとニューヨークです。"
+    }
+   ]
+  },
+  {
+   "id": "chat-09",
+   "cat": "chat",
+   "who": "them",
+   "en": "Any plans for New Year's Eve?",
+   "ja": "大みそかの予定は？",
+   "scene": "年末の会話",
+   "replies": [
+    {
+     "en": "Not yet. Any ideas?",
+     "ja": "まだです。何かおすすめはありますか？"
+    },
+    {
+     "en": "We'll watch the fireworks.",
+     "ja": "花火を見ます。"
+    }
+   ]
+  },
+  {
+   "id": "chat-10",
+   "cat": "chat",
+   "who": "you",
+   "en": "Happy New Year!",
+   "ja": "あけましておめでとう！",
+   "scene": "年末年始のあいさつ",
+   "replies": [
+    {
+     "en": "Happy New Year! You too!",
+     "ja": "あけましておめでとう！あなたもね！"
+    }
+   ],
+   "note": "北米では大みそかの前から別れ際にも使う"
+  },
+  {
+   "id": "chat-11",
+   "cat": "chat",
+   "who": "them",
+   "en": "Have a good one!",
+   "ja": "よい一日を！",
+   "scene": "別れ際",
+   "replies": [
+    {
+     "en": "Thanks, you too!",
+     "ja": "ありがとう、あなたも！"
+    }
+   ]
+  },
+  {
+   "id": "chat-12",
+   "cat": "chat",
+   "who": "them",
+   "en": "Sorry, is anyone sitting here?",
+   "ja": "すみません、ここは空いていますか？",
+   "scene": "カフェ・待合室",
+   "replies": [
+    {
+     "en": "No, go ahead.",
+     "ja": "いいえ、どうぞ。"
+    },
+    {
+     "en": "Sorry, it's taken.",
+     "ja": "すみません、います。"
+    }
+   ]
+  },
+  {
+   "id": "chat-13",
+   "cat": "chat",
+   "who": "you",
+   "en": "Excuse me, could you take a picture of us?",
+   "ja": "すみません、写真を撮っていただけますか？",
+   "scene": "観光地",
+   "replies": [
+    {
+     "en": "Sure! Do you want the building in it?",
+     "ja": "もちろん！建物も入れますか？"
+    }
+   ],
+   "note": "人混みでスマホを渡す相手は、家族連れや自分から写真を頼んできた人だと安心"
+  },
+  {
+   "id": "chat-14",
+   "cat": "chat",
+   "who": "you",
+   "en": "I love your hat! Where did you get it?",
+   "ja": "すてきな帽子ですね！どこで買ったんですか？",
+   "scene": "雑談のきっかけ",
+   "replies": [
+    {
+     "en": "Thanks! At a shop downtown.",
+     "ja": "ありがとう！ダウンタウンのお店です。"
+    }
+   ]
+  },
+  {
+   "id": "chat-15",
+   "cat": "chat",
+   "who": "them",
+   "en": "You guys should check out the market while you're here.",
+   "ja": "こっちにいる間に、ぜひマーケットに行ってみて。",
+   "scene": "おすすめを教えてもらう",
+   "replies": [
+    {
+     "en": "That sounds fun. Where is it?",
+     "ja": "楽しそう。どこですか？"
+    }
+   ]
+  },
+  {
+   "id": "chat-16",
+   "cat": "chat",
+   "who": "you",
+   "en": "Is it within walking distance?",
+   "ja": "歩いて行ける距離ですか？",
+   "scene": "道案内",
+   "replies": [
+    {
+     "en": "It's a ten-minute walk, but it's cold.",
+     "ja": "歩いて10分ですが、寒いですよ。"
+    },
+    {
+     "en": "You'd better take a taxi.",
+     "ja": "タクシーのほうがいいですよ。"
+    }
+   ]
+  },
+  {
+   "id": "chat-17",
+   "cat": "chat",
+   "who": "them",
+   "en": "Go two blocks, make a left, and it's on the corner.",
+   "ja": "2ブロック進んで左に曲がると、角にあります。",
+   "scene": "ニューヨーク・道案内",
+   "replies": [
+    {
+     "en": "Two blocks, then left. Thank you!",
+     "ja": "2ブロック進んで左ですね。ありがとう！"
+    }
+   ]
+  },
+  {
+   "id": "chat-18",
+   "cat": "chat",
+   "who": "you",
+   "en": "Which way is north?",
+   "ja": "北はどちらですか？",
+   "scene": "ニューヨーク・道案内",
+   "replies": [
+    {
+     "en": "That way, toward the park.",
+     "ja": "あっち、公園のほうです。"
+    }
+   ]
+  },
+  {
+   "id": "chat-19",
+   "cat": "chat",
+   "who": "you",
+   "en": "Thank you for your help.",
+   "ja": "助けてくださってありがとうございます。",
+   "scene": "お礼",
+   "replies": [
+    {
+     "en": "No worries.",
+     "ja": "いいんですよ。"
+    },
+    {
+     "en": "My pleasure.",
+     "ja": "どういたしまして。"
+    }
+   ]
+  },
+  {
+   "id": "trouble-01",
+   "cat": "trouble",
+   "who": "you",
+   "en": "Could you say that again?",
+   "ja": "もう一度言っていただけますか？",
+   "scene": "聞き返し",
+   "replies": [
+    {
+     "en": "Sure. I said the bus leaves at nine.",
+     "ja": "はい。バスは9時に出ると言いました。"
+    }
+   ],
+   "note": "Sorry? だけでも伝わる"
+  },
+  {
+   "id": "trouble-02",
+   "cat": "trouble",
+   "who": "you",
+   "en": "Could you speak a little more slowly?",
+   "ja": "もう少しゆっくり話していただけますか？",
+   "scene": "聞き返し",
+   "replies": [
+    {
+     "en": "Oh, sorry. Of course.",
+     "ja": "あ、すみません。もちろんです。"
+    }
+   ]
+  },
+  {
+   "id": "trouble-03",
+   "cat": "trouble",
+   "who": "you",
+   "en": "Do you mean we should wait here?",
+   "ja": "ここで待てばいい、ということですか？",
+   "scene": "理解の確認",
+   "replies": [
+    {
+     "en": "Yes, right here.",
+     "ja": "はい、ここで。"
+    },
+    {
+     "en": "No, wait inside.",
+     "ja": "いいえ、中で待ってください。"
+    }
+   ],
+   "note": "Do you mean ＋ 聞き取れた内容 で確認できる"
+  },
+  {
+   "id": "trouble-04",
+   "cat": "trouble",
+   "who": "you",
+   "en": "Fifteen or fifty?",
+   "ja": "15ですか、50ですか？",
+   "scene": "数字の聞き返し",
+   "replies": [
+    {
+     "en": "Fifteen. One-five.",
+     "ja": "15です。いち、ご。"
+    }
+   ]
+  },
+  {
+   "id": "trouble-05",
+   "cat": "trouble",
+   "who": "you",
+   "en": "Could you show me?",
+   "ja": "やって見せてもらえますか？",
+   "scene": "指示がわからないとき",
+   "replies": [
+    {
+     "en": "Sure, like this.",
+     "ja": "はい、こうです。"
+    }
+   ]
+  },
+  {
+   "id": "trouble-06",
+   "cat": "trouble",
+   "who": "you",
+   "en": "Could you write it down, please?",
+   "ja": "書いていただけますか？",
+   "scene": "聞き返し・住所や時刻",
+   "replies": [
+    {
+     "en": "Sure. Do you have a pen?",
+     "ja": "はい。ペンはありますか？"
+    }
+   ]
+  },
+  {
+   "id": "trouble-07",
+   "cat": "trouble",
+   "who": "you",
+   "en": "Sorry, my English isn't very good.",
+   "ja": "すみません、英語があまり得意ではありません。",
+   "scene": "会話に困ったとき",
+   "replies": [
+    {
+     "en": "You're doing great!",
+     "ja": "とても上手ですよ！"
+    }
+   ]
+  },
+  {
+   "id": "trouble-08",
+   "cat": "trouble",
+   "who": "them",
+   "en": "Does that make sense?",
+   "ja": "わかりましたか？（説明のあとに）",
+   "scene": "説明のあと",
+   "replies": [
+    {
+     "en": "Yes, I got it.",
+     "ja": "はい、わかりました。"
+    },
+    {
+     "en": "Not really. Could you say it more simply?",
+     "ja": "あまり。もっと簡単に言ってもらえますか？"
+    }
+   ]
+  },
+  {
+   "id": "trouble-09",
+   "cat": "trouble",
+   "who": "them",
+   "en": "Are you okay? You look really cold.",
+   "ja": "大丈夫？すごく寒そうだよ。",
+   "scene": "イエローナイフ・寒さ",
+   "replies": [
+    {
+     "en": "I need to warm up.",
+     "ja": "暖まりたいです。"
+    },
+    {
+     "en": "I'm okay, thank you.",
+     "ja": "大丈夫です、ありがとう。"
+    }
+   ]
+  },
+  {
+   "id": "trouble-10",
+   "cat": "trouble",
+   "who": "you",
+   "en": "My toes are numb.",
+   "ja": "足の指の感覚がありません。",
+   "scene": "イエローナイフ・寒さ",
+   "replies": [
+    {
+     "en": "Let's get you inside right away.",
+     "ja": "すぐ中に入りましょう。"
+    }
+   ],
+   "note": "感覚がなくなったら我慢せず、すぐガイドに伝える"
+  },
+  {
+   "id": "trouble-11",
+   "cat": "trouble",
+   "who": "you",
+   "en": "I can't feel my fingers. Can I go inside?",
+   "ja": "手の指の感覚がありません。中に入ってもいいですか？",
+   "scene": "イエローナイフ・寒さ",
+   "replies": [
+    {
+     "en": "Yes, go now. I'll come with you.",
+     "ja": "はい、すぐ行って。一緒に行きます。"
+    }
+   ],
+   "note": "すぐ伝える。冷えた指はこすらない"
+  },
+  {
+   "id": "trouble-12",
+   "cat": "trouble",
+   "who": "you",
+   "en": "Where is the washroom?",
+   "ja": "お手洗いはどこですか？",
+   "scene": "どこでも",
+   "replies": [
+    {
+     "en": "Down the hall, on your right.",
+     "ja": "廊下の先の右側です。"
+    },
+    {
+     "en": "You need a code. It's on your receipt.",
+     "ja": "暗証番号が必要です。レシートに書いてあります。"
+    }
+   ],
+   "note": "カナダは washroom、アメリカは restroom / bathroom が一般的"
+  },
+  {
+   "id": "trouble-13",
+   "cat": "trouble",
+   "who": "you",
+   "en": "We're lost. Could you help us?",
+   "ja": "道に迷いました。助けていただけますか？",
+   "scene": "道に迷ったとき",
+   "replies": [
+    {
+     "en": "Where are you trying to go?",
+     "ja": "どこに行きたいんですか？"
+    }
+   ]
+  },
+  {
+   "id": "trouble-14",
+   "cat": "trouble",
+   "who": "you",
+   "en": "I lost my phone.",
+   "ja": "スマホをなくしました。",
+   "scene": "紛失",
+   "replies": [
+    {
+     "en": "Where did you last have it?",
+     "ja": "最後に持っていたのはどこですか？"
+    },
+    {
+     "en": "Check with lost and found.",
+     "ja": "忘れ物センターに聞いてみてください。"
+    }
+   ]
+  },
+  {
+   "id": "trouble-15",
+   "cat": "trouble",
+   "who": "you",
+   "en": "I left my bag on the bus.",
+   "ja": "バスにかばんを忘れました。",
+   "scene": "忘れ物",
+   "replies": [
+    {
+     "en": "What does it look like?",
+     "ja": "どんなかばんですか？"
+    },
+    {
+     "en": "Which bus were you on?",
+     "ja": "どのバスに乗っていましたか？"
+    }
+   ]
+  },
+  {
+   "id": "trouble-16",
+   "cat": "trouble",
+   "who": "you",
+   "en": "My passport is missing.",
+   "ja": "パスポートが見当たりません。",
+   "scene": "紛失・盗難",
+   "replies": [
+    {
+     "en": "You should contact your embassy or consulate.",
+     "ja": "大使館か領事館に連絡してください。"
+    }
+   ]
+  },
+  {
+   "id": "trouble-17",
+   "cat": "trouble",
+   "who": "you",
+   "en": "I don't feel well.",
+   "ja": "気分が悪いです。",
+   "scene": "体調",
+   "replies": [
+    {
+     "en": "Do you need a doctor?",
+     "ja": "お医者さんが必要ですか？"
+    },
+    {
+     "en": "Do you want to sit down?",
+     "ja": "座りますか？"
+    }
+   ]
+  },
+  {
+   "id": "trouble-18",
+   "cat": "trouble",
+   "who": "you",
+   "en": "Is there a pharmacy near here?",
+   "ja": "この近くに薬局はありますか？",
+   "scene": "体調",
+   "replies": [
+    {
+     "en": "There's one on the next corner.",
+     "ja": "次の角にあります。"
+    }
+   ],
+   "note": "drugstore でも通じる"
+  },
+  {
+   "id": "trouble-19",
+   "cat": "trouble",
+   "who": "you",
+   "en": "We need help! Please call 911.",
+   "ja": "助けてください！911に電話してください。",
+   "scene": "緊急時",
+   "replies": [
+    {
+     "en": "What's happening?",
+     "ja": "どうしましたか？"
+    },
+    {
+     "en": "Help is on the way.",
+     "ja": "助けが向かっています。"
+    }
+   ],
+   "note": "カナダもアメリカも、警察・消防・救急は911"
+  },
+  {
+   "id": "trouble-20",
+   "cat": "trouble",
+   "who": "them",
+   "en": "911. Do you need police, fire, or ambulance?",
+   "ja": "911です。警察、消防、救急のどれが必要ですか？",
+   "scene": "緊急時の電話",
+   "replies": [
+    {
+     "en": "Ambulance, please.",
+     "ja": "救急車をお願いします。"
+    },
+    {
+     "en": "Police, please.",
+     "ja": "警察をお願いします。"
+    },
+    {
+     "en": "Japanese, please.",
+     "ja": "日本語でお願いします。"
+    }
+   ],
+   "note": "最初に場所を伝える：We're at ＋ 場所"
+  }
+ ]
+}
