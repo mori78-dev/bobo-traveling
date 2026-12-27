@@ -64,7 +64,8 @@
      "en": "We're flying to New York.",
      "ja": "ニューヨークへ行きます。"
     }
-   ]
+   ],
+   "note": "行き先を聞く決まり文句。都市名だけ答えればOK。"
   },
   {
    "id": "airport-02",
@@ -78,7 +79,8 @@
      "en": "Here you go.",
      "ja": "はい、どうぞ。"
     }
-   ]
+   ],
+   "note": "Can I see 〜? は「〜を見せて」の定番。渡すときは Here you go."
   },
   {
    "id": "airport-03",
@@ -130,7 +132,8 @@
      "en": "How much is the extra fee?",
      "ja": "追加料金はいくらですか？"
     }
-   ]
+   ],
+   "note": "overweight ＝ 重量オーバー。a little は「少し」。"
   },
   {
    "id": "airport-06",
@@ -148,7 +151,8 @@
      "en": "I'm sorry, the flight is full.",
      "ja": "申し訳ありません、満席です。"
     }
-   ]
+   ],
+   "note": "sit together ＝ 隣同士で座る。please を付けるとていねい。"
   },
   {
    "id": "airport-07",
@@ -185,7 +189,8 @@
      "en": "Go up the escalator and turn left.",
      "ja": "エスカレーターを上がって左です。"
     }
-   ]
+   ],
+   "note": "connecting flight ＝ 乗り継ぎ便。We have 〜 で状況を先に伝えると早い。"
   },
   {
    "id": "airport-09",
@@ -203,7 +208,8 @@
      "en": "We'll put you on the next flight.",
      "ja": "次の便に振り替えます。"
     }
-   ]
+   ],
+   "note": "make a connection ＝ 乗り継ぎに間に合う。"
   },
   {
    "id": "airport-10",
@@ -221,7 +227,8 @@
      "en": "Sightseeing.",
      "ja": "観光です。"
     }
-   ]
+   ],
+   "note": "purpose ＝ 目的。Sightseeing.（観光）の一言でも通じる。"
   },
   {
    "id": "airport-11",
@@ -273,7 +280,8 @@
      "en": "Yes, we're together.",
      "ja": "はい、一緒です。"
     }
-   ]
+   ],
+   "note": "together ＝ 一緒に。夫婦なら Yes, we're married. で十分。"
   },
   {
    "id": "airport-14",
@@ -291,7 +299,8 @@
      "en": "We're visiting Toronto and Niagara Falls.",
      "ja": "トロントとナイアガラの滝を観光します。"
     }
-   ]
+   ],
+   "note": "具体的な地名と、すること（see / visit）を答える。"
   },
   {
    "id": "airport-15",
@@ -324,7 +333,8 @@
      "en": "Yes. Here it is.",
      "ja": "はい。これです。"
     }
-   ]
+   ],
+   "note": "return ticket ＝ 帰りの航空券。画面をすぐ見せられるように。"
   },
   {
    "id": "airport-17",
@@ -357,7 +367,8 @@
      "en": "Just some snacks and souvenirs.",
      "ja": "お菓子とお土産だけです。"
     }
-   ]
+   ],
+   "note": "declare ＝ 申告する。なければ No, nothing."
   },
   {
    "id": "airport-19",
@@ -394,7 +405,8 @@
      "en": "Okay.",
      "ja": "はい。"
     }
-   ]
+   ],
+   "note": "liquids ＝ 液体物。out of your bag ＝ かばんから出して。"
   },
   {
    "id": "airport-21",
@@ -408,7 +420,8 @@
      "en": "Yes, it's mine. Go ahead.",
      "ja": "はい、私のです。どうぞ。"
     }
-   ]
+   ],
+   "note": "take a look ＝ ちょっと見る。Go ahead. で「どうぞ」。"
   },
   {
    "id": "airport-22",
@@ -422,7 +435,8 @@
      "en": "Is this the line for group three?",
      "ja": "これは3番グループの列ですか？"
     }
-   ]
+   ],
+   "note": "board ＝ 搭乗する。搭乗券の group / zone の番号を確認。"
   },
   {
    "id": "airport-23",
@@ -436,7 +450,8 @@
      "en": "Gate twenty-four? Thank you.",
      "ja": "24番ゲートですね？ありがとう。"
     }
-   ]
+   ],
+   "note": "gate change ＝ ゲート変更。番号を言い返すと安心。"
   },
   {
    "id": "airport-24",
@@ -454,7 +469,8 @@
      "en": "Please fill out this form.",
      "ja": "この用紙に記入してください。"
     }
-   ]
+   ],
+   "note": "come out ＝ （ベルトに）出てくる。荷物の控えを用意しておく。"
   },
   {
    "id": "airport-25",
@@ -468,7 +484,8 @@
      "en": "Downstairs, just past the escalator.",
      "ja": "下の階の、エスカレーターを過ぎたところです。"
     }
-   ]
+   ],
+   "note": "baggage claim ＝ 手荷物受取所。Where is 〜? は場所を聞く基本形。"
   },
   {
    "id": "hotel-01",
@@ -501,7 +518,8 @@
      "en": "Sure. M, O, R, I.",
      "ja": "はい。M、O、R、Iです。"
     }
-   ]
+   ],
+   "note": "spell ＝ つづりを言う。1文字ずつゆっくり言う。"
   },
   {
    "id": "hotel-03",
@@ -538,7 +556,8 @@
      "en": "Is there any chance of early check-in?",
      "ja": "早めにチェックインできる可能性はありますか？"
     }
-   ]
+   ],
+   "note": "ready ＝ 準備できた。続けて荷物を預けられるか聞くとよい。"
   },
   {
    "id": "hotel-05",
@@ -556,7 +575,8 @@
      "en": "There's a small fee per bag.",
      "ja": "1つにつき少し料金がかかります。"
     }
-   ]
+   ],
+   "note": "hold ＝ 預かる。until ＋ 時間 で「〜まで」。"
   },
   {
    "id": "hotel-06",
@@ -570,7 +590,8 @@
      "en": "Sure. How many bags?",
      "ja": "はい。いくつですか？"
     }
-   ]
+   ],
+   "note": "leave ＝ 置いておく。チェックアウト後も預かってくれる宿が多い。"
   },
   {
    "id": "hotel-07",
@@ -584,7 +605,8 @@
      "en": "Do you have your ticket?",
      "ja": "引換券はお持ちですか？"
     }
-   ]
+   ],
+   "note": "pick up ＝ 受け取る。We'd like to 〜 は「〜したいのですが」。"
   },
   {
    "id": "hotel-08",
@@ -602,7 +624,8 @@
      "en": "Great, thank you.",
      "ja": "わかりました、ありがとう。"
     }
-   ]
+   ],
+   "note": "just off 〜 ＝ 〜のすぐそば。時間と場所を聞き取る。"
   },
   {
    "id": "hotel-09",
@@ -616,7 +639,8 @@
      "en": "It's on your key card sleeve.",
      "ja": "カードキーのケースに書いてあります。"
     }
-   ]
+   ],
+   "note": "What's 〜? だけで聞ける。Wi-Fi は「ワイファイ」で通じる。"
   },
   {
    "id": "hotel-10",
@@ -630,7 +654,8 @@
      "en": "We'll send them right up.",
      "ja": "すぐお部屋にお持ちします。"
     }
-   ]
+   ],
+   "note": "two more ＝ あと2つ。数を変えて使える。"
   },
   {
    "id": "hotel-11",
@@ -667,7 +692,8 @@
      "en": "Would you like to change rooms?",
      "ja": "お部屋を替えましょうか？"
     }
-   ]
+   ],
+   "note": "isn't working ＝ 動かない・効かない。どの機械にも使える。"
   },
   {
    "id": "hotel-13",
@@ -685,7 +711,8 @@
      "en": "I'm sorry about that. We'll take a look.",
      "ja": "申し訳ありません。確認します。"
     }
-   ]
+   ],
+   "note": "There's no 〜 ＝ 〜がない・出ない。"
   },
   {
    "id": "hotel-14",
@@ -699,7 +726,8 @@
      "en": "No problem. What's your room number?",
      "ja": "大丈夫ですよ。お部屋番号は？"
     }
-   ]
+   ],
+   "note": "lock oneself out ＝ 鍵を中に置いて締め出される。よくあることなので大丈夫。"
   },
   {
    "id": "hotel-15",
@@ -736,7 +764,8 @@
      "en": "Thanks for letting me know.",
      "ja": "知らせてくれてありがとう。"
     }
-   ]
+   ],
+   "note": "delayed ＝ 遅れている。We'll be there around 〜 で到着時刻を伝える。"
   },
   {
    "id": "hotel-17",
@@ -750,7 +779,8 @@
      "en": "Of course.",
      "ja": "もちろんです。"
     }
-   ]
+   ],
+   "note": "take off ＝ 脱ぐ。北の町では玄関で脱ぐ家が多い。"
   },
   {
    "id": "hotel-18",
@@ -764,7 +794,8 @@
      "en": "It was great, thank you.",
      "ja": "とてもよかったです、ありがとう。"
     }
-   ]
+   ],
+   "note": "stay ＝ 滞在。It was great! の一言でOK。"
   },
   {
    "id": "hotel-19",
@@ -782,7 +813,8 @@
      "en": "Would you like a receipt?",
      "ja": "領収書はご入り用ですか？"
     }
-   ]
+   ],
+   "note": "check out のあとに please で十分ていねい。"
   },
   {
    "id": "hotel-20",
@@ -800,7 +832,8 @@
      "en": "Let me check that for you.",
      "ja": "確認しますね。"
     }
-   ]
+   ],
+   "note": "charge ＝ 請求・料金。明細を指さしながら言う。"
   },
   {
    "id": "transport-01",
@@ -818,7 +851,8 @@
      "en": "Where are you headed?",
      "ja": "どちらまで行かれますか？"
     }
-   ]
+   ],
+   "note": "call a taxi for us ＝ 私たちにタクシーを呼ぶ。"
   },
   {
    "id": "transport-02",
@@ -851,7 +885,8 @@
      "en": "About fifteen minutes, depending on traffic.",
      "ja": "道の混み具合によりますが、15分くらいです。"
     }
-   ]
+   ],
+   "note": "How long does it take? は所要時間を聞く定番。"
   },
   {
    "id": "transport-04",
@@ -869,7 +904,8 @@
      "en": "Watch the ice when you get out.",
      "ja": "降りるとき氷に気をつけて。"
     }
-   ]
+   ],
+   "note": "drop off ＝ 降ろす。Here is fine. でも通じる。"
   },
   {
    "id": "transport-05",
@@ -887,7 +923,8 @@
      "en": "Sorry, the machine's down. Cash only.",
      "ja": "すみません、機械が故障中で現金のみです。"
     }
-   ]
+   ],
+   "note": "Do you take 〜? ＝ 〜は使えますか？ 乗る前に聞くと安心。"
   },
   {
    "id": "transport-06",
@@ -901,7 +938,8 @@
      "en": "Okay, thanks.",
      "ja": "はい、ありがとう。"
     }
-   ]
+   ],
+   "note": "tap ＝ カードを軽くタッチする。"
   },
   {
    "id": "transport-07",
@@ -938,7 +976,8 @@
      "en": "No, you want the other platform.",
      "ja": "いいえ、反対側のホームです。"
     }
-   ]
+   ],
+   "note": "Does this train go to 〜? 駅名を変えて使える。"
   },
   {
    "id": "transport-09",
@@ -952,7 +991,8 @@
      "en": "At the machine over there, or you can just tap your card.",
      "ja": "あそこの機械か、カードをタッチするだけでも乗れます。"
     }
-   ]
+   ],
+   "note": "Where can I 〜? ＝ どこで〜できますか？"
   },
   {
    "id": "transport-10",
@@ -970,7 +1010,8 @@
      "en": "With those bags, I'd take a taxi.",
      "ja": "その荷物ならタクシーがいいですよ。"
     }
-   ]
+   ],
+   "note": "the best way to get to 〜 ＝ 〜への一番いい行き方。"
   },
   {
    "id": "transport-11",
@@ -1033,7 +1074,8 @@
      "en": "Yes, two more stops.",
      "ja": "はい、あと2駅です。"
     }
-   ]
+   ],
+   "note": "stop at 〜 ＝ 〜に止まる。急行（express）は飛ばす駅がある。"
   },
   {
    "id": "transport-15",
@@ -1076,7 +1118,8 @@
      "en": "No, go ahead.",
      "ja": "いいえ、お先にどうぞ。"
     }
-   ]
+   ],
+   "note": "get off ＝ （電車・バスを）降りる。乗るは get on。"
   },
   {
    "id": "transport-18",
@@ -1090,7 +1133,8 @@
      "en": "Yes. It's free, just walk on.",
      "ja": "はい。無料なので、そのまま乗ってください。"
     }
-   ]
+   ],
+   "note": "the line for 〜 ＝ 〜の列。並ぶ前に確認する。"
   },
   {
    "id": "transport-19",
@@ -1104,7 +1148,8 @@
      "en": "Where should we wait?",
      "ja": "どこで待てばいいですか？"
     }
-   ]
+   ],
+   "note": "in twenty minutes ＝ 20分後に。「20分以内」ではない。"
   },
   {
    "id": "transport-20",
@@ -1137,7 +1182,8 @@
      "en": "No, that one leaves from the front entrance.",
      "ja": "いいえ、それは正面玄関から出ます。"
     }
-   ]
+   ],
+   "note": "meeting point ＝ 集合場所。"
   },
   {
    "id": "tour-02",
@@ -1151,7 +1197,8 @@
      "en": "Between nine and nine-fifteen. Wait in the lobby.",
      "ja": "9時から9時15分の間です。ロビーで待っていてください。"
     }
-   ]
+   ],
+   "note": "pick up ＝ 迎えに来る。What time 〜? で時刻を聞く。"
   },
   {
    "id": "tour-03",
@@ -1184,7 +1231,8 @@
      "en": "What hotel are you at?",
      "ja": "どちらのホテルですか？"
     }
-   ]
+   ],
+   "note": "check for us ＝ 私たちの代わりに確認する。フロントで使える。"
   },
   {
    "id": "tour-05",
@@ -1202,7 +1250,8 @@
      "en": "What happens if we don't see the lights?",
      "ja": "オーロラが見られなかったらどうなりますか？"
     }
-   ]
+   ],
+   "note": "The tour is on ＝ ツアーは行われる。farther ＝ もっと遠く。"
   },
   {
    "id": "tour-06",
@@ -1220,7 +1269,8 @@
      "en": "Can I try these on?",
      "ja": "これを試着してもいいですか？"
     }
-   ]
+   ],
+   "note": "日本のサイズは通じないことが多い。履いて試すのが確実。"
   },
   {
    "id": "tour-07",
@@ -1234,7 +1284,8 @@
      "en": "Sure, try these. You want room for thick socks.",
      "ja": "はい、これをどうぞ。厚い靴下の分の余裕が必要ですから。"
     }
-   ]
+   ],
+   "note": "tight ＝ きつい。ゆるいは loose。寒い場所では少し余裕がいる。"
   },
   {
    "id": "tour-08",
@@ -1252,7 +1303,8 @@
      "en": "Okay, all of it.",
      "ja": "はい、全部ですね。"
     }
-   ]
+   ],
+   "note": "You'll want 〜 ＝ 〜が必要ですよ。mitts ＝ ミトン。"
   },
   {
    "id": "tour-09",
@@ -1266,7 +1318,8 @@
      "en": "Just leave them at the front desk on your last day.",
      "ja": "最終日にフロントに預けてください。"
     }
-   ]
+   ],
+   "note": "return ＝ 返す。When and where で時と場所を一度に聞ける。"
   },
   {
    "id": "tour-10",
@@ -1280,7 +1333,8 @@
      "en": "Okay. Is my face covered enough?",
      "ja": "はい。顔はこれで十分覆えていますか？"
     }
-   ]
+   ],
+   "note": "minus thirty-five ＝ マイナス35度。cover ＝ 覆う。"
   },
   {
    "id": "tour-11",
@@ -1294,7 +1348,8 @@
      "en": "Good to know. Thanks.",
      "ja": "知りませんでした。ありがとう。"
     }
-   ]
+   ],
+   "note": "die ＝ （電池が）切れる。寒いと電池の減りが早い。"
   },
   {
    "id": "tour-12",
@@ -1312,7 +1367,8 @@
      "en": "No, that's just a cloud.",
      "ja": "いいえ、あれはただの雲です。"
     }
-   ]
+   ],
+   "note": "look like 〜 ＝ 〜のように見える。"
   },
   {
    "id": "tour-13",
@@ -1326,7 +1382,8 @@
      "en": "Sure. Hold still for five seconds.",
      "ja": "はい。5秒間動かないでください。"
     }
-   ]
+   ],
+   "note": "take our picture ＝ 私たちの写真を撮る。"
   },
   {
    "id": "tour-14",
@@ -1344,7 +1401,8 @@
      "en": "We'll stop for photos later.",
      "ja": "あとで写真のために止まりますよ。"
     }
-   ]
+   ],
+   "note": "Is there time for 〜? ＝ 〜の時間はありますか？"
   },
   {
    "id": "tour-15",
@@ -1373,7 +1431,8 @@
      "en": "Perfect. Your musher will take care of everything.",
      "ja": "わかりました。全部マッシャーにお任せください。"
     }
-   ]
+   ],
+   "note": "ride-along ＝ 同乗プラン。We won't be driving. で操縦しないとはっきり伝わる。"
   },
   {
    "id": "tour-17",
@@ -1391,7 +1450,8 @@
      "en": "Like this?",
      "ja": "こうですか？"
     }
-   ]
+   ],
+   "note": "one in front of the other ＝ 前後に並んで。tuck ＝ （毛布で）くるむ。"
   },
   {
    "id": "tour-18",
@@ -1420,7 +1480,8 @@
      "en": "Sure, but not that one. He's shy.",
      "ja": "どうぞ。でもあの子はやめてね、怖がりなので。"
     }
-   ]
+   ],
+   "note": "pet ＝ なでる。必ず聞いてから触る。"
   },
   {
    "id": "tour-20",
@@ -1434,7 +1495,8 @@
      "en": "Two-thirty, right here?",
      "ja": "2時半に、ここですね？"
     }
-   ]
+   ],
+   "note": "Be back by 〜 ＝ 〜までに戻って。時刻を言い返して確認。"
   },
   {
    "id": "tour-21",
@@ -1452,7 +1514,8 @@
      "en": "No, yours is the white one over there.",
      "ja": "いいえ、あそこの白いバスです。"
     }
-   ]
+   ],
+   "note": "the bus for 〜 ＝ 〜行き・〜用のバス。"
   },
   {
    "id": "tour-22",
@@ -1466,7 +1529,8 @@
      "en": "About two hours of free time.",
      "ja": "自由時間は2時間ほどです。"
     }
-   ]
+   ],
+   "note": "自由時間の長さを聞く言い方。What time should we be back? も便利。"
   },
   {
    "id": "food-01",
@@ -1484,7 +1548,8 @@
      "en": "Just the two of us.",
      "ja": "2人だけです。"
     }
-   ]
+   ],
+   "note": "How many? は人数のこと。Two, please. で答える。"
   },
   {
    "id": "food-02",
@@ -1502,7 +1567,8 @@
      "en": "No, we don't. Is that okay?",
      "ja": "いいえ。大丈夫ですか？"
     }
-   ]
+   ],
+   "note": "reservation ＝ 予約。under ＋ 名前 で答える。"
   },
   {
    "id": "food-03",
@@ -1520,7 +1586,8 @@
      "en": "That's okay, we'll come back later.",
      "ja": "大丈夫です、またあとで来ます。"
     }
-   ]
+   ],
+   "note": "wait ＝ 待ち時間。名前を伝えて、呼ばれるのを待つ。"
   },
   {
    "id": "food-04",
@@ -1572,7 +1639,8 @@
      "en": "Yes, we're ready.",
      "ja": "はい、決まりました。"
     }
-   ]
+   ],
+   "note": "ready to order ＝ 注文が決まった。迷っていたら A few more minutes, please."
   },
   {
    "id": "food-07",
@@ -1590,7 +1658,8 @@
      "en": "Do you like spicy food?",
      "ja": "辛いものはお好きですか？"
     }
-   ]
+   ],
+   "note": "recommend ＝ すすめる。What's good here? でもOK。"
   },
   {
    "id": "food-08",
@@ -1604,7 +1673,8 @@
      "en": "Sure, I'll bring an extra plate.",
      "ja": "はい、取り皿をお持ちします。"
     }
-   ]
+   ],
+   "note": "share ＝ 分け合う。量が多いのでよく使う。"
   },
   {
    "id": "food-09",
@@ -1622,7 +1692,8 @@
      "en": "Medium rare, please.",
      "ja": "ミディアムレアで。"
     }
-   ]
+   ],
+   "note": "rare（生に近い）→ medium（中間）→ well-done（よく焼く）。"
   },
   {
    "id": "food-10",
@@ -1636,7 +1707,8 @@
      "en": "Salad, please.",
      "ja": "サラダでお願いします。"
     }
-   ]
+   ],
+   "note": "come with 〜 ＝ 〜が付いてくる。どちらか選んで答える。"
   },
   {
    "id": "food-11",
@@ -1654,7 +1726,8 @@
      "en": "Does this have nuts in it?",
      "ja": "これにナッツは入っていますか？"
     }
-   ]
+   ],
+   "note": "allergy の発音は「アラジー」に近い。"
   },
   {
    "id": "food-12",
@@ -1672,7 +1745,8 @@
      "en": "Sorry, we're out of that tonight.",
      "ja": "すみません、今夜は品切れです。"
     }
-   ]
+   ],
+   "note": "I'd like 〜, please. は注文の基本形。料理名を変えて使う。"
   },
   {
    "id": "food-13",
@@ -1705,7 +1779,8 @@
      "en": "I'm so sorry. Let me fix that.",
      "ja": "申し訳ありません。すぐ直します。"
     }
-   ]
+   ],
+   "note": "what I ordered ＝ 私が注文したもの。Excuse me で始めるとやわらかい。"
   },
   {
    "id": "food-15",
@@ -1757,7 +1832,8 @@
      "en": "Together, please.",
      "ja": "一緒でお願いします。"
     }
-   ]
+   ],
+   "note": "separate ＝ 別々に。"
   },
   {
    "id": "food-18",
@@ -1809,7 +1885,8 @@
      "en": "To go, please.",
      "ja": "持ち帰りで。"
     }
-   ]
+   ],
+   "note": "to go ＝ 持ち帰り。イギリスなどでは take away。"
   },
   {
    "id": "food-21",
@@ -1823,7 +1900,8 @@
      "en": "Medium, please. It's Mori.",
      "ja": "Mサイズで。モリです。"
     }
-   ]
+   ],
+   "note": "size と name の2つを聞かれている。名前は短く言う。"
   },
   {
    "id": "food-22",
@@ -1841,7 +1919,8 @@
      "en": "No, black is fine.",
      "ja": "いいえ、ブラックで大丈夫です。"
     }
-   ]
+   ],
+   "note": "room ＝ ここでは「余裕・すき間」。部屋のことではない。"
   },
   {
    "id": "shopping-01",
@@ -1859,7 +1938,8 @@
      "en": "Yes, I'm looking for gloves.",
      "ja": "はい、手袋を探しています。"
     }
-   ]
+   ],
+   "note": "声をかけられたら無視せず I'm just looking, thanks."
   },
   {
    "id": "shopping-02",
@@ -1877,7 +1957,8 @@
      "en": "That's the last one, sorry.",
      "ja": "すみません、それが最後の1つです。"
     }
-   ]
+   ],
+   "note": "in a smaller size ＝ もっと小さいサイズで。大きいは bigger。"
   },
   {
    "id": "shopping-03",
@@ -1895,7 +1976,8 @@
      "en": "How many items?",
      "ja": "何点ですか？"
     }
-   ]
+   ],
+   "note": "try on ＝ 試着する。服にも靴にも使える。"
   },
   {
    "id": "shopping-04",
@@ -1913,7 +1995,8 @@
      "en": "It's a little too big.",
      "ja": "少し大きすぎます。"
     }
-   ]
+   ],
+   "note": "work out ＝ うまくいく。試着の感想を聞いている。"
   },
   {
    "id": "shopping-05",
@@ -1946,7 +2029,8 @@
      "en": "Sorry, we're sold out.",
      "ja": "すみません、売り切れです。"
     }
-   ]
+   ],
+   "note": "hand warmer ＝ カイロ。Do you have any 〜? で商品を探せる。"
   },
   {
    "id": "shopping-07",
@@ -1975,7 +2059,8 @@
      "en": "No, I don't.",
      "ja": "いいえ、持っていません。"
     }
-   ]
+   ],
+   "note": "rewards card ＝ ポイントカード。No, I don't. で終わり。"
   },
   {
    "id": "shopping-09",
@@ -1993,7 +2078,8 @@
      "en": "No, I'm good.",
      "ja": "いいえ、大丈夫です。"
     }
-   ]
+   ],
+   "note": "有料の店が多い。いらなければ I'm good."
   },
   {
    "id": "shopping-10",
@@ -2007,7 +2093,8 @@
      "en": "Credit, please.",
      "ja": "クレジットで。"
     }
-   ]
+   ],
+   "note": "日本のクレジットカードなら Credit."
   },
   {
    "id": "shopping-11",
@@ -2021,7 +2108,8 @@
      "en": "Can I tap?",
      "ja": "タッチでいいですか？"
     }
-   ]
+   ],
+   "note": "tap ＝ タッチ、insert ＝ 差し込む、swipe ＝ スライドする。"
   },
   {
    "id": "shopping-12",
@@ -2039,7 +2127,8 @@
      "en": "Yes, try this one.",
      "ja": "はい、これでお願いします。"
     }
-   ]
+   ],
+   "note": "go through ＝ （支払いが）通る。"
   },
   {
    "id": "shopping-13",
@@ -2068,7 +2157,8 @@
      "en": "A paper one, please.",
      "ja": "紙でお願いします。"
     }
-   ]
+   ],
+   "note": "receipt の p は読まない。「リシート」に近い。"
   },
   {
    "id": "shopping-15",
@@ -2082,7 +2172,8 @@
      "en": "We have gift boxes at the counter.",
      "ja": "カウンターにギフトボックスがあります。"
     }
-   ]
+   ],
+   "note": "wrap ＝ 包む。as a gift ＝ 贈り物として。"
   },
   {
    "id": "shopping-16",
@@ -2115,7 +2206,8 @@
      "en": "Yes, it's made right here in Yellowknife.",
      "ja": "はい、ここイエローナイフで作られています。"
     }
-   ]
+   ],
+   "note": "made in 〜 ＝ 〜製。"
   },
   {
    "id": "sights-01",
@@ -2133,7 +2225,8 @@
      "en": "That's fifty-eight dollars.",
      "ja": "58ドルです。"
     }
-   ]
+   ],
+   "note": "adult ＝ 大人。人数＋adults, please. で買える。"
   },
   {
    "id": "sights-02",
@@ -2151,7 +2244,8 @@
      "en": "We need two, please.",
      "ja": "2枚買いたいです。"
     }
-   ]
+   ],
+   "note": "timed ticket ＝ 入場時間が決まったチケット。"
   },
   {
    "id": "sights-03",
@@ -2184,7 +2278,8 @@
      "en": "Sure. How about now?",
      "ja": "はい。これでどうですか？"
     }
-   ]
+   ],
+   "note": "turn up ＝ （明るさ・音を）上げる。scan ＝ 読み取る。"
   },
   {
    "id": "sights-05",
@@ -2198,7 +2293,8 @@
      "en": "Sure, go ahead.",
      "ja": "はい、どうぞ。"
     }
-   ]
+   ],
+   "note": "安全のための確認。かばんを開けて見せるだけでOK。"
   },
   {
    "id": "sights-06",
@@ -2212,7 +2308,8 @@
      "en": "At five. Last entry is at four-thirty.",
      "ja": "5時です。最終入場は4時半です。"
     }
-   ]
+   ],
+   "note": "close ＝ 閉まる。last entry（最終入場）も確認すると安心。"
   },
   {
    "id": "sights-07",
@@ -2230,7 +2327,8 @@
      "en": "No, we're closed that day.",
      "ja": "いいえ、その日は休みです。"
     }
-   ]
+   ],
+   "note": "open の部分を変えず、日付だけ変えて使える。"
   },
   {
    "id": "sights-08",
@@ -2244,7 +2342,8 @@
      "en": "Start with the gallery on the left.",
      "ja": "左の展示室からどうぞ。"
     }
-   ]
+   ],
+   "note": "exhibit ＝ 展示。for a first visit ＝ 初めてなら。"
   },
   {
    "id": "sights-09",
@@ -2258,7 +2357,8 @@
      "en": "You have to see the ice road.",
      "ja": "アイスロードは絶対見てください。"
     }
-   ]
+   ],
+   "note": "miss ＝ 見逃す。おすすめを聞くときの自然な言い方。"
   },
   {
    "id": "sights-10",
@@ -2272,7 +2372,8 @@
      "en": "Thank you. Do we return them?",
      "ja": "ありがとう。返却しますか？"
     }
-   ]
+   ],
+   "note": "poncho ＝ かぶる雨具。get wet ＝ ぬれる。"
   },
   {
    "id": "sights-11",
@@ -2305,7 +2406,8 @@
      "en": "How long does it take?",
      "ja": "どのくらいかかりますか？"
     }
-   ]
+   ],
+   "note": "take the elevator down ＝ エレベーターで下りる。then のあとが次の行動。"
   },
   {
    "id": "sights-13",
@@ -2323,7 +2425,8 @@
      "en": "How much is it?",
      "ja": "いくらですか？"
     }
-   ]
+   ],
+   "note": "買う義務はない。No, thank you. で断れる。"
   },
   {
    "id": "sights-14",
@@ -2337,7 +2440,8 @@
      "en": "Right this way. It's about a twenty-minute wait.",
      "ja": "こちらです。20分ほどお待ちいただきます。"
     }
-   ]
+   ],
+   "note": "the elevator up ＝ 上りのエレベーター。"
   },
   {
    "id": "sights-15",
@@ -2370,7 +2474,8 @@
      "en": "Oh, sorry.",
      "ja": "あ、すみません。"
     }
-   ]
+   ],
+   "note": "stay behind 〜 ＝ 〜の後ろにいる。"
   },
   {
    "id": "sights-17",
@@ -2388,7 +2493,8 @@
      "en": "We have an audio guide in Japanese.",
      "ja": "日本語の音声ガイドがあります。"
     }
-   ]
+   ],
+   "note": "in Japanese ＝ 日本語の。map を audio guide に変えても使える。"
   },
   {
    "id": "sights-18",
@@ -2406,7 +2512,8 @@
      "en": "Sorry, no re-entry.",
      "ja": "すみません、再入場はできません。"
     }
-   ]
+   ],
+   "note": "再入場できるか聞く言い方。re-entry ＝ 再入場。"
   },
   {
    "id": "sights-19",
@@ -2424,7 +2531,8 @@
      "en": "Sorry, we're sold out.",
      "ja": "すみません、完売です。"
     }
-   ]
+   ],
+   "note": "tonight's show ＝ 今夜の公演。discount ＝ 割引。"
   },
   {
    "id": "sights-20",
@@ -2453,7 +2561,8 @@
      "en": "When is the intermission?",
      "ja": "休憩はいつですか？"
     }
-   ]
+   ],
+   "note": "intermission ＝ 休憩。turn off ＝ 電源を切る。"
   },
   {
    "id": "chat-01",
@@ -2482,7 +2591,8 @@
      "en": "We're from Japan.",
      "ja": "日本から来ました。"
     }
-   ]
+   ],
+   "note": "you guys ＝ おふたり・みなさん。気軽な言い方。"
   },
   {
    "id": "chat-03",
@@ -2500,7 +2610,8 @@
      "en": "We're on our honeymoon.",
      "ja": "新婚旅行です。"
     }
-   ]
+   ],
+   "note": "直訳は「何があなたをここへ連れてきた？」＝ 来た理由は？"
   },
   {
    "id": "chat-04",
@@ -2514,7 +2625,8 @@
      "en": "Thank you! We just got married.",
      "ja": "ありがとう！結婚したばかりです。"
     }
-   ]
+   ],
+   "note": "Congratulations! ＝ おめでとう。最後に s が付く。"
   },
   {
    "id": "chat-05",
@@ -2551,7 +2663,8 @@
      "en": "No, it was too cloudy.",
      "ja": "いいえ、曇っていて。"
     }
-   ]
+   ],
+   "note": "the lights ＝ ここではオーロラのこと。"
   },
   {
    "id": "chat-07",
@@ -2565,7 +2678,8 @@
      "en": "Yes, and we love it.",
      "ja": "はい、とても気に入っています。"
     }
-   ]
+   ],
+   "note": "first time ＝ 初めて。Yes だけで終わらず、感想を足すと話が続く。"
   },
   {
    "id": "chat-08",
@@ -2579,7 +2693,8 @@
      "en": "We're going to Toronto, then New York.",
      "ja": "トロント、そのあとニューヨークです。"
     }
-   ]
+   ],
+   "note": "be headed 〜 ＝ 〜へ向かう。next ＝ 次に。"
   },
   {
    "id": "chat-09",
@@ -2597,7 +2712,8 @@
      "en": "We'll watch the fireworks.",
      "ja": "花火を見ます。"
     }
-   ]
+   ],
+   "note": "plans ＝ 予定。New Year's Eve ＝ 大みそか。"
   },
   {
    "id": "chat-10",
@@ -2626,7 +2742,8 @@
      "en": "Thanks, you too!",
      "ja": "ありがとう、あなたも！"
     }
-   ]
+   ],
+   "note": "Have a good day. の気軽な形。You too! で返す。"
   },
   {
    "id": "chat-12",
@@ -2644,7 +2761,8 @@
      "en": "Sorry, it's taken.",
      "ja": "すみません、います。"
     }
-   ]
+   ],
+   "note": "空いていれば No。日本語の「はい、どうぞ」につられて Yes と言わない。"
   },
   {
    "id": "chat-13",
@@ -2673,7 +2791,8 @@
      "en": "Thanks! At a shop downtown.",
      "ja": "ありがとう！ダウンタウンのお店です。"
     }
-   ]
+   ],
+   "note": "持ち物をほめるのは自然な雑談のきっかけ。"
   },
   {
    "id": "chat-15",
@@ -2687,7 +2806,8 @@
      "en": "That sounds fun. Where is it?",
      "ja": "楽しそう。どこですか？"
     }
-   ]
+   ],
+   "note": "check out ＝ ここでは「見に行ってみる」。ホテルのチェックアウトとは別。"
   },
   {
    "id": "chat-16",
@@ -2705,7 +2825,8 @@
      "en": "You'd better take a taxi.",
      "ja": "タクシーのほうがいいですよ。"
     }
-   ]
+   ],
+   "note": "within walking distance ＝ 歩ける距離に。"
   },
   {
    "id": "chat-17",
@@ -2719,7 +2840,8 @@
      "en": "Two blocks, then left. Thank you!",
      "ja": "2ブロック進んで左ですね。ありがとう！"
     }
-   ]
+   ],
+   "note": "make a left ＝ 左に曲がる。on the corner ＝ 角に。"
   },
   {
    "id": "chat-18",
@@ -2733,7 +2855,8 @@
      "en": "That way, toward the park.",
      "ja": "あっち、公園のほうです。"
     }
-   ]
+   ],
+   "note": "Which way is 〜? ＝ 〜はどちらの方向？"
   },
   {
    "id": "chat-19",
@@ -2751,7 +2874,8 @@
      "en": "My pleasure.",
      "ja": "どういたしまして。"
     }
-   ]
+   ],
+   "note": "Thank you for 〜 で、何に感謝しているか伝わる。"
   },
   {
    "id": "trouble-01",
@@ -2780,7 +2904,8 @@
      "en": "Oh, sorry. Of course.",
      "ja": "あ、すみません。もちろんです。"
     }
-   ]
+   ],
+   "note": "a little を入れるとやわらかい。Slowly, please. でも通じる。"
   },
   {
    "id": "trouble-03",
@@ -2813,7 +2938,8 @@
      "en": "Fifteen. One-five.",
      "ja": "15です。いち、ご。"
     }
-   ]
+   ],
+   "note": "15は後ろ（-TEEN）、50は前（FIF-）を強く言う。"
   },
   {
    "id": "trouble-05",
@@ -2827,7 +2953,8 @@
      "en": "Sure, like this.",
      "ja": "はい、こうです。"
     }
-   ]
+   ],
+   "note": "言葉でわからないときの切り札。動作で見せてもらう。"
   },
   {
    "id": "trouble-06",
@@ -2841,7 +2968,8 @@
      "en": "Sure. Do you have a pen?",
      "ja": "はい。ペンはありますか？"
     }
-   ]
+   ],
+   "note": "write down ＝ 書き留める。住所や時刻の確認に。"
   },
   {
    "id": "trouble-07",
@@ -2855,7 +2983,8 @@
      "en": "You're doing great!",
      "ja": "とても上手ですよ！"
     }
-   ]
+   ],
+   "note": "言ったあとに Could you speak slowly? を足すと助けてもらいやすい。"
   },
   {
    "id": "trouble-08",
@@ -2873,7 +3002,8 @@
      "en": "Not really. Could you say it more simply?",
      "ja": "あまり。もっと簡単に言ってもらえますか？"
     }
-   ]
+   ],
+   "note": "make sense ＝ 意味が通る。わからなければ Not really."
   },
   {
    "id": "trouble-09",
@@ -2891,7 +3021,8 @@
      "en": "I'm okay, thank you.",
      "ja": "大丈夫です、ありがとう。"
     }
-   ]
+   ],
+   "note": "look cold ＝ 寒そうに見える。無理せず正直に答える。"
   },
   {
    "id": "trouble-10",
@@ -2954,7 +3085,8 @@
      "en": "Where are you trying to go?",
      "ja": "どこに行きたいんですか？"
     }
-   ]
+   ],
+   "note": "be lost ＝ 道に迷っている。地図を見せながら言う。"
   },
   {
    "id": "trouble-14",
@@ -2972,7 +3104,8 @@
      "en": "Check with lost and found.",
      "ja": "忘れ物センターに聞いてみてください。"
     }
-   ]
+   ],
+   "note": "lose の過去形が lost。盗まれたなら My phone was stolen."
   },
   {
    "id": "trouble-15",
@@ -2990,7 +3123,8 @@
      "en": "Which bus were you on?",
      "ja": "どのバスに乗っていましたか？"
     }
-   ]
+   ],
+   "note": "leave（置いてくる）の過去形が left。「忘れた」は forgot より left が自然。"
   },
   {
    "id": "trouble-16",
@@ -3004,7 +3138,8 @@
      "en": "You should contact your embassy or consulate.",
      "ja": "大使館か領事館に連絡してください。"
     }
-   ]
+   ],
+   "note": "missing ＝ 見当たらない。まず警察への届け出と大使館・領事館への連絡。"
   },
   {
    "id": "trouble-17",
@@ -3022,7 +3157,8 @@
      "en": "Do you want to sit down?",
      "ja": "座りますか？"
     }
-   ]
+   ],
+   "note": "feel well ＝ 体調がよい。痛いときは My stomach hurts. のように言う。"
   },
   {
    "id": "trouble-18",
@@ -3094,7 +3230,8 @@
      "ja": "お持ちしますね。"
     }
    ],
-   "kw": "寒い 布団 掛け布団 追加"
+   "kw": "寒い 布団 掛け布団 追加",
+   "note": "another ＝ もう1つ。Could we get 〜? は頼むときの万能の形。"
   },
   {
    "id": "hotel-22",
@@ -3109,7 +3246,8 @@
      "ja": "はい。何時ごろがいいですか？"
     }
    ],
-   "kw": "清掃 そうじ"
+   "kw": "清掃 そうじ",
+   "note": "clean ＝ 掃除する。Could you 〜, please? でていねいに頼む。"
   },
   {
    "id": "hotel-23",
@@ -3124,7 +3262,8 @@
      "ja": "わかりました。タオルは要りますか？"
     }
    ],
-   "kw": "清掃 不要 いらない"
+   "kw": "清掃 不要 いらない",
+   "note": "We don't need 〜 ＝ 〜は必要ない。"
   },
   {
    "id": "hotel-24",
@@ -3139,7 +3278,8 @@
      "ja": "すぐお届けします。"
     }
    ],
-   "kw": "紙 切れた ない"
+   "kw": "紙 切れた ない",
+   "note": "be out of 〜 ＝ 〜を切らしている。"
   },
   {
    "id": "hotel-25",
@@ -3154,7 +3294,8 @@
      "ja": "壁のダイヤルを回してください。"
     }
    ],
-   "kw": "温度 下げる 暑い エアコン"
+   "kw": "温度 下げる 暑い エアコン",
+   "note": "turn down ＝ 下げる、turn up ＝ 上げる。"
   },
   {
    "id": "hotel-26",
@@ -3169,7 +3310,8 @@
      "ja": "申し訳ありません。注意します。"
     }
    ],
-   "kw": "騒音 音 静か"
+   "kw": "騒音 音 静か",
+   "note": "loud ＝ うるさい。the people next door ＝ 隣の人たち。"
   },
   {
    "id": "hotel-27",
@@ -3184,7 +3326,8 @@
      "ja": "空きを確認しますね。"
     }
    ],
-   "kw": "変更 変える 移る"
+   "kw": "変更 変える 移る",
+   "note": "change rooms ＝ 部屋を替える。rooms と複数にする。"
   },
   {
    "id": "hotel-28",
@@ -3199,7 +3342,8 @@
      "ja": "係の者を行かせます。"
     }
    ],
-   "kw": "流れない つまる"
+   "kw": "流れない つまる",
+   "note": "clogged ＝ 詰まった。洗面台なら The sink is clogged."
   },
   {
    "id": "hotel-29",
@@ -3214,7 +3358,8 @@
      "ja": "新しいのをお作りします。"
     }
    ],
-   "kw": "鍵 開かない ドア"
+   "kw": "鍵 開かない ドア",
+   "note": "key card ＝ カードキー。日本語と順番が逆。"
   },
   {
    "id": "hotel-30",
@@ -3229,7 +3374,8 @@
      "ja": "スマホを再起動してみてください。"
     }
    ],
-   "kw": "ネット 遅い つながらない"
+   "kw": "ネット 遅い つながらない",
+   "note": "isn't working のあとに場所（in our room）を足すと伝わりやすい。"
   },
   {
    "id": "hotel-31",
@@ -3244,7 +3390,8 @@
      "ja": "はい、地下です。小銭が要ります。"
     }
    ],
-   "kw": "洗濯 ランドリー 乾燥機 コインランドリー"
+   "kw": "洗濯 ランドリー 乾燥機 コインランドリー",
+   "note": "laundry room ＝ 洗濯室。we can use ＝ 私たちが使える。"
   },
   {
    "id": "hotel-32",
@@ -3259,7 +3406,8 @@
      "ja": "製氷機の横にあります。"
     }
    ],
-   "kw": "温める レンジ"
+   "kw": "温める レンジ",
+   "note": "microwave ＝ 電子レンジ。「レンジ」では通じない。"
   },
   {
    "id": "hotel-33",
@@ -3274,7 +3422,8 @@
      "ja": "はい。お部屋にケトルもありますよ。"
     }
    ],
-   "kw": "お湯 ポット カップ麺 ケトル"
+   "kw": "お湯 ポット カップ麺 ケトル",
+   "note": "hot water ＝ お湯。for tea と用途を言うと熱いお湯をもらえる。"
   },
   {
    "id": "hotel-34",
@@ -3289,7 +3438,8 @@
      "ja": "正午まで大丈夫ですよ。"
     }
    ],
-   "kw": "延長 レイト 遅い"
+   "kw": "延長 レイト 遅い",
+   "note": "a little later ＝ 少し遅く。late check-out でも通じる。"
   },
   {
    "id": "hotel-35",
@@ -3304,7 +3454,8 @@
      "ja": "はい、でもカードキーで開きます。"
     }
    ],
-   "kw": "夜中 深夜 帰り 鍵"
+   "kw": "夜中 深夜 帰り 鍵",
+   "note": "locked ＝ 鍵がかかっている。"
   },
   {
    "id": "hotel-36",
@@ -3319,7 +3470,8 @@
      "ja": "持ち帰り用にご用意できますよ。"
     }
    ],
-   "kw": "朝ごはん 早朝 弁当"
+   "kw": "朝ごはん 早朝 弁当",
+   "note": "get breakfast early ＝ 早めに朝食をとる。"
   },
   {
    "id": "hotel-37",
@@ -3334,7 +3486,8 @@
      "ja": "朝6時ですね。わかりました。"
     }
    ],
-   "kw": "起こして 目覚まし"
+   "kw": "起こして 目覚まし",
+   "note": "wake-up call ＝ モーニングコール。morning call は通じにくい。"
   },
   {
    "id": "hotel-38",
@@ -3349,7 +3502,8 @@
      "ja": "はい。このアドレスに送ってください。"
     }
    ],
-   "kw": "プリント チケット 搭乗券"
+   "kw": "プリント チケット 搭乗券",
+   "note": "print ＝ 印刷する。this を指さしながら言う。"
   },
   {
    "id": "hotel-39",
@@ -3364,7 +3518,8 @@
      "ja": "どんな料理がお好きですか？"
     }
    ],
-   "kw": "ご飯 食事 おすすめ 店"
+   "kw": "ご飯 食事 おすすめ 店",
+   "note": "a good place to eat ＝ 食事にいい店。near here ＝ この近くに。"
   },
   {
    "id": "hotel-40",
@@ -3379,7 +3534,8 @@
      "ja": "キングベッドの部屋が空いています。"
     }
    ],
-   "kw": "ダブル ツイン ベッド"
+   "kw": "ダブル ツイン ベッド",
+   "note": "one big bed ＝ 大きいベッド1つ。king / queen もベッドの大きさ。"
   },
   {
    "id": "hotel-41",
@@ -3394,7 +3550,8 @@
      "ja": "確認します。お部屋番号は？"
     }
    ],
-   "kw": "届く 伝言 メッセージ"
+   "kw": "届く 伝言 メッセージ",
+   "note": "arrive for us ＝ 私たち宛てに届く。"
   },
   {
    "id": "hotel-42",
@@ -3409,7 +3566,8 @@
      "ja": "何をお忘れですか？"
     }
    ],
-   "kw": "忘れた 忘れ物"
+   "kw": "忘れた 忘れ物",
+   "note": "leave ＝ 置き忘れる。I think を付けるとやわらかい。"
   },
   {
    "id": "hotel-43",
@@ -3424,7 +3582,8 @@
      "ja": "いくつかあります。どのタイプですか？"
     }
    ],
-   "kw": "ケーブル 充電 アダプター"
+   "kw": "ケーブル 充電 アダプター",
+   "note": "borrow ＝ 借りる。charger ＝ 充電器。"
   },
   {
    "id": "hotel-44",
@@ -3439,7 +3598,8 @@
      "ja": "浴室にあるはずですよ。"
     }
    ],
-   "kw": "髪 乾かす 貸して ない"
+   "kw": "髪 乾かす 貸して ない",
+   "note": "hair dryer ＝ ドライヤー。dryer だけだと乾燥機のことも。"
   },
   {
    "id": "hotel-45",
@@ -3454,7 +3614,8 @@
      "ja": "お持ちしますね。"
     }
    ],
-   "kw": "貸して しわ 服"
+   "kw": "貸して しわ 服",
+   "note": "iron の発音は「アイアン」に近い。"
   },
   {
    "id": "shopping-18",
@@ -3469,7 +3630,8 @@
      "ja": "はい、どうぞ。"
     }
    ],
-   "kw": "袋 不要 いらない そのまま"
+   "kw": "袋 不要 いらない そのまま",
+   "note": "don't need ＝ いらない。I'm good. だけでも断れる。"
   },
   {
    "id": "shopping-19",
@@ -3484,7 +3646,8 @@
      "ja": "ご予算は？"
     }
    ],
-   "kw": "プレゼント おみやげ"
+   "kw": "プレゼント おみやげ",
+   "note": "look for 〜 ＝ 〜を探す。gift のあとに for ＋ 相手。"
   },
   {
    "id": "shopping-20",
@@ -3499,7 +3662,8 @@
      "ja": "メープルクッキーはすぐ売り切れますよ。"
     }
    ],
-   "kw": "売れ筋 おすすめ 有名"
+   "kw": "売れ筋 おすすめ 有名",
+   "note": "popular ＝ 人気がある。"
   },
   {
    "id": "shopping-21",
@@ -3514,7 +3678,8 @@
      "ja": "これは地元の作家さんの作品です。"
     }
    ],
-   "kw": "限定 地元 名物"
+   "kw": "限定 地元 名物",
+   "note": "you can only get here ＝ ここでしか手に入らない。"
   },
   {
    "id": "shopping-22",
@@ -3529,7 +3694,8 @@
      "ja": "これですか？"
     }
    ],
-   "kw": "見たい 取って 棚 ショーケース"
+   "kw": "見たい 取って 棚 ショーケース",
+   "note": "that one ＝ あれ。棚の商品を指さして言う。"
   },
   {
    "id": "shopping-23",
@@ -3544,7 +3710,8 @@
      "ja": "もちろん、どうぞ。"
     }
    ],
-   "kw": "触る さわる"
+   "kw": "触る さわる",
+   "note": "pick up ＝ 手に取る。壊れやすい物は先に聞く。"
   },
   {
    "id": "shopping-24",
@@ -3559,7 +3726,8 @@
      "ja": "黒と青があります。"
     }
    ],
-   "kw": "別の色 カラー"
+   "kw": "別の色 カラー",
+   "note": "colour はカナダのつづり。アメリカでは color。"
   },
   {
    "id": "shopping-25",
@@ -3574,7 +3742,8 @@
      "ja": "裏を見てきます。"
     }
    ],
-   "kw": "在庫 新品"
+   "kw": "在庫 新品",
+   "note": "display ＝ 展示品。"
   },
   {
    "id": "shopping-26",
@@ -3589,7 +3758,8 @@
      "ja": "こちらです。本物のダウンです。"
     }
    ],
-   "kw": "比べる 違い 暖かさ"
+   "kw": "比べる 違い 暖かさ",
+   "note": "Which one is 〜er? で2つを比べられる。軽いのは lighter。"
   },
   {
    "id": "shopping-27",
@@ -3604,7 +3774,8 @@
      "ja": "こちらは防水です。"
     }
    ],
-   "kw": "比べる 違い"
+   "kw": "比べる 違い",
+   "note": "difference between 〜 ＝ 〜の違い。"
   },
   {
    "id": "shopping-28",
@@ -3619,7 +3790,8 @@
      "ja": "ウール100%です。"
     }
    ],
-   "kw": "素材 材料"
+   "kw": "素材 材料",
+   "note": "be made of 〜 ＝ 〜でできている。"
   },
   {
    "id": "shopping-29",
@@ -3634,7 +3806,8 @@
      "ja": "1つ上のサイズを試しますか？"
     }
    ],
-   "kw": "小さい サイズ きつい"
+   "kw": "小さい サイズ きつい",
+   "note": "around here ＝ このあたり。きつい所を触りながら言う。"
   },
   {
    "id": "shopping-30",
@@ -3649,7 +3822,8 @@
      "ja": "よかった！こちらでお会計しますね。"
     }
    ],
-   "kw": "買います ちょうどいい"
+   "kw": "買います ちょうどいい",
+   "note": "fit ＝ サイズが合う。I'll take it. ＝ これを買います。"
   },
   {
    "id": "shopping-31",
@@ -3664,7 +3838,8 @@
      "ja": "もちろん、ごゆっくり。"
     }
    ],
-   "kw": "迷う 検討 やめる 断る"
+   "kw": "迷う 検討 やめる 断る",
+   "note": "買わずに離れるときのやわらかい言い方。"
   },
   {
    "id": "shopping-32",
@@ -3679,7 +3854,8 @@
      "ja": "こちらにセール品がありますよ。"
     }
    ],
-   "kw": "高い 値段"
+   "kw": "高い 値段",
+   "note": "over our budget ＝ 予算オーバー。expensive と言うよりやわらかい。"
   },
   {
    "id": "shopping-33",
@@ -3694,7 +3870,8 @@
      "ja": "これは半額です。"
     }
    ],
-   "kw": "高い 安い"
+   "kw": "高い 安い",
+   "note": "anything cheaper ＝ もっと安いもの。"
   },
   {
    "id": "shopping-34",
@@ -3709,7 +3886,8 @@
      "ja": "はい、30%引きです。"
     }
    ],
-   "kw": "割引 値引き"
+   "kw": "割引 値引き",
+   "note": "on sale ＝ 割引中。for sale は「売り物」で意味が違う。"
   },
   {
    "id": "shopping-35",
@@ -3724,7 +3902,8 @@
      "ja": "24ドル99セントです。"
     }
    ],
-   "kw": "値段 価格 いくら"
+   "kw": "値段 価格 いくら",
+   "note": "複数なら How much are these?"
   },
   {
    "id": "shopping-36",
@@ -3739,7 +3918,8 @@
      "ja": "ほかにありますか？"
     }
    ],
-   "kw": "ください 買う 個"
+   "kw": "ください 買う 個",
+   "note": "I'll take 〜 ＝ 〜をください。数を変えて使える。"
   },
   {
    "id": "shopping-37",
@@ -3754,7 +3934,8 @@
      "ja": "はい、大丈夫ですよ。"
     }
    ],
-   "kw": "小分け 袋"
+   "kw": "小分け 袋",
+   "note": "separate ＝ 別々の。お土産を分けるときに便利。"
   },
   {
    "id": "shopping-38",
@@ -3769,7 +3950,8 @@
      "ja": "大丈夫ですよ。取り消しますね。"
     }
    ],
-   "kw": "キャンセル いらない やめる"
+   "kw": "キャンセル いらない やめる",
+   "note": "レジで1つやめるときの言い方。sorry を付けるとやわらかい。"
   },
   {
    "id": "shopping-39",
@@ -3784,7 +3966,8 @@
      "ja": "レシートを見せてください。"
     }
    ],
-   "kw": "間違い 会計 レシート"
+   "kw": "間違い 会計 レシート",
+   "note": "be charged ＝ 請求される。twice ＝ 2回。"
   },
   {
    "id": "shopping-40",
@@ -3799,7 +3982,8 @@
      "ja": "レシートはお持ちですか？"
     }
    ],
-   "kw": "返す 払い戻し"
+   "kw": "返す 払い戻し",
+   "note": "return ＝ 返品する。レシートを一緒に出す。"
   },
   {
    "id": "shopping-41",
@@ -3814,7 +3998,8 @@
      "ja": "はい、あるか見てみますね。"
     }
    ],
-   "kw": "取り替え サイズ"
+   "kw": "取り替え サイズ",
+   "note": "exchange A for B ＝ AをBに交換する。"
   },
   {
    "id": "shopping-42",
@@ -3829,7 +4014,8 @@
      "ja": "シロップは預け荷物に入れてください。"
     }
    ],
-   "kw": "機内 液体 メープルシロップ"
+   "kw": "機内 液体 メープルシロップ",
+   "note": "液体は機内持ち込みに制限がある。シロップやジャムは預け荷物へ。"
   },
   {
    "id": "shopping-43",
@@ -3844,7 +4030,8 @@
      "ja": "開けなければ3か月くらいです。"
     }
    ],
-   "kw": "賞味期限 保存"
+   "kw": "賞味期限 保存",
+   "note": "keep ＝ （食べ物が）もつ。"
   },
   {
    "id": "food-23",
@@ -3859,7 +4046,8 @@
      "ja": "はい、こちらへどうぞ。"
     }
    ],
-   "kw": "席 窓際"
+   "kw": "席 窓際",
+   "note": "by the window ＝ 窓のそばに。"
   },
   {
    "id": "food-24",
@@ -3874,7 +4062,8 @@
      "ja": "もちろんです。あちらはどうですか？"
     }
    ],
-   "kw": "移動 変える ドア"
+   "kw": "移動 変える ドア",
+   "note": "move to 〜 ＝ 〜へ移る。理由を一言足すと頼みやすい。"
   },
   {
    "id": "food-25",
@@ -3889,7 +4078,8 @@
      "ja": "牛肉と玉ねぎとチーズです。"
     }
    ],
-   "kw": "材料 中身"
+   "kw": "材料 中身",
+   "note": "What's in 〜? ＝ 〜には何が入っている？"
   },
   {
    "id": "food-26",
@@ -3904,7 +4094,8 @@
      "ja": "ええ、すごく大きいですよ。"
     }
    ],
-   "kw": "量 サイズ シェア"
+   "kw": "量 サイズ シェア",
+   "note": "enough for two ＝ 2人に十分。"
   },
   {
    "id": "food-27",
@@ -3919,7 +4110,8 @@
      "ja": "はい、玉ねぎ抜きですね。"
     }
    ],
-   "kw": "なし 抜く 苦手"
+   "kw": "なし 抜く 苦手",
+   "note": "without 〜 ＝ 〜なしで。No onions, please. でもOK。"
   },
   {
    "id": "food-28",
@@ -3934,7 +4126,8 @@
      "ja": "もちろんです。"
     }
    ],
-   "kw": "ドレッシング 別 かけない"
+   "kw": "ドレッシング 別 かけない",
+   "note": "on the side ＝ 別の器で添えて。"
   },
   {
    "id": "food-29",
@@ -3949,7 +4142,8 @@
      "ja": "それを2つですね。"
     }
    ],
-   "kw": "一緒"
+   "kw": "一緒",
+   "note": "the same ＝ 同じもの。相手の注文のあとにすぐ使える。"
   },
   {
    "id": "food-30",
@@ -3964,7 +4158,8 @@
      "ja": "マイルドにしますね。"
     }
    ],
-   "kw": "辛い 控えめ"
+   "kw": "辛い 控えめ",
+   "note": "Not too 〜 ＝ 〜すぎないように。"
   },
   {
    "id": "food-31",
@@ -3979,7 +4174,8 @@
      "ja": "はい、どうぞ。"
     }
    ],
-   "kw": "ティッシュ 紙"
+   "kw": "ティッシュ 紙",
+   "note": "extra ＝ 追加の。napkin ＝ 紙ナプキン。"
   },
   {
    "id": "food-32",
@@ -3994,7 +4190,8 @@
      "ja": "厨房に確認しますね。"
     }
    ],
-   "kw": "遅い まだ 来ない"
+   "kw": "遅い まだ 来ない",
+   "note": "for a while ＝ しばらく。責めずに確認する言い方。"
   },
   {
    "id": "food-33",
@@ -4009,7 +4206,8 @@
      "ja": "すみません。すぐに。"
     }
    ],
-   "kw": "冷たい ぬるい"
+   "kw": "冷たい ぬるい",
+   "note": "warm up ＝ 温め直す。"
   },
   {
    "id": "food-34",
@@ -4024,7 +4222,8 @@
      "ja": "箱をお持ちします。"
     }
    ],
-   "kw": "テイクアウト 残り 包む"
+   "kw": "テイクアウト 残り 包む",
+   "note": "to go ＝ 持ち帰りで。残した料理にも使える。"
   },
   {
    "id": "food-35",
@@ -4039,7 +4238,8 @@
      "ja": "気に入ってもらえてよかった！"
     }
    ],
-   "kw": "満腹 ごちそうさま"
+   "kw": "満腹 ごちそうさま",
+   "note": "full ＝ おなかいっぱい。but のあとにほめると感じがよい。"
   },
   {
    "id": "food-36",
@@ -4054,7 +4254,8 @@
      "ja": "確認しますね。"
     }
    ],
-   "kw": "間違い 請求 違う"
+   "kw": "間違い 請求 違う",
+   "note": "mistake ＝ 間違い。I think を付けて、責めない言い方に。"
   },
   {
    "id": "food-37",
@@ -4069,7 +4270,8 @@
      "ja": "厨房は9時に閉まります。"
     }
    ],
-   "kw": "閉店 何時まで"
+   "kw": "閉店 何時まで",
+   "note": "last order は通じないことも。When does the kitchen close? が確実。"
   },
   {
    "id": "food-38",
@@ -4084,7 +4286,8 @@
      "ja": "何時がよろしいですか？"
     }
    ],
-   "kw": "予約 席"
+   "kw": "予約 席",
+   "note": "make a reservation ＝ 予約する。for ＋ 人数。"
   }
  ]
 }
