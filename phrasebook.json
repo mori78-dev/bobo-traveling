@@ -45,6 +45,11 @@
    "id": "trouble",
    "icon": "🆘",
    "name": "困ったとき・聞き返し"
+  },
+  {
+   "id": "bnb",
+   "icon": "🏡",
+   "name": "B&B・ホスト"
   }
  ],
  "phrases": [
@@ -4288,6 +4293,1027 @@
    ],
    "kw": "予約 席",
    "note": "make a reservation ＝ 予約する。for ＋ 人数。"
+  },
+  {
+   "id": "hotel-46",
+   "cat": "hotel",
+   "who": "you",
+   "en": "We're checking out now. Could you keep our bags until this afternoon?",
+   "ja": "今チェックアウトします。午後まで荷物を預かってもらえますか？",
+   "scene": "チェックアウト",
+   "replies": [
+    {
+     "en": "Sure. What time will you be back?",
+     "ja": "はい。何時ごろ戻りますか？"
+    }
+   ],
+   "note": "keep our bags ＝ 荷物を預かる。until this afternoon ＝ 今日の午後まで。",
+   "kw": "スーツケース 荷物預けたい 預ける 預かってほしい"
+  },
+  {
+   "id": "hotel-47",
+   "cat": "hotel",
+   "who": "you",
+   "en": "We'll be back around two to pick them up.",
+   "ja": "2時ごろ取りに戻ります。",
+   "scene": "荷物の預かり",
+   "replies": [
+    {
+     "en": "Perfect. Just show us this ticket.",
+     "ja": "わかりました。この札を見せてください。"
+    }
+   ],
+   "note": "around two ＝ 2時ごろ。時間を変えて使える。",
+   "kw": "受け取り 戻る"
+  },
+  {
+   "id": "hotel-48",
+   "cat": "hotel",
+   "who": "you",
+   "en": "We have two suitcases and one backpack.",
+   "ja": "スーツケース2つとリュック1つです。",
+   "scene": "荷物の預かり",
+   "replies": [
+    {
+     "en": "Okay, three pieces in total.",
+     "ja": "はい、全部で3つですね。"
+    }
+   ],
+   "note": "数は指でも見せると確実。",
+   "kw": "個数 いくつ"
+  },
+  {
+   "id": "hotel-49",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Is there a charge for storing our bags?",
+   "ja": "荷物の預かりは有料ですか？",
+   "scene": "荷物の預かり",
+   "replies": [
+    {
+     "en": "No, it's free for our guests.",
+     "ja": "いいえ、宿泊のお客様は無料です。"
+    }
+   ],
+   "note": "charge ＝ 料金。store ＝ 保管する。",
+   "kw": "無料 いくら お金"
+  },
+  {
+   "id": "hotel-50",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Is it okay to leave our laptop in the bag?",
+   "ja": "ノートパソコンを入れたまま預けても大丈夫ですか？",
+   "scene": "荷物の預かり",
+   "replies": [
+    {
+     "en": "I'd keep valuables with you.",
+     "ja": "貴重品はお持ちになったほうがいいですよ。"
+    }
+   ],
+   "note": "valuables ＝ 貴重品。パスポートと現金も手元に。",
+   "kw": "貴重品 パソコン"
+  },
+  {
+   "id": "hotel-51",
+   "cat": "hotel",
+   "who": "them",
+   "en": "Can I put your name and room number on the tag?",
+   "ja": "札にお名前とお部屋番号を書いてもいいですか？",
+   "scene": "荷物の預かり",
+   "replies": [
+    {
+     "en": "Sure. It's Mori, room 305.",
+     "ja": "はい。モリ、305号室です。"
+    }
+   ],
+   "note": "tag ＝ 荷札。部屋番号は実際の番号に変えて言う。"
+  },
+  {
+   "id": "hotel-52",
+   "cat": "hotel",
+   "who": "them",
+   "en": "The luggage room is locked, so please ask at the front desk.",
+   "ja": "荷物部屋は鍵がかかっているので、フロントに声をかけてください。",
+   "scene": "荷物の預かり",
+   "replies": [
+    {
+     "en": "Okay, we will.",
+     "ja": "はい、そうします。"
+    }
+   ],
+   "note": "luggage ＝ 荷物。数えられないので s は付けない。"
+  },
+  {
+   "id": "hotel-53",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Could you call a taxi for us when we come back?",
+   "ja": "戻ってきたら、タクシーを呼んでもらえますか？",
+   "scene": "荷物の受け取り",
+   "replies": [
+    {
+     "en": "Of course. Where are you going?",
+     "ja": "もちろんです。どちらへ？"
+    }
+   ],
+   "note": "when we come back ＝ 戻ってきたら。",
+   "kw": "移動"
+  },
+  {
+   "id": "sights-22",
+   "cat": "sights",
+   "who": "you",
+   "en": "Hi, we'd like to do the audio tour, please.",
+   "ja": "こんにちは、音声ガイドを使いたいのですが。",
+   "scene": "議事堂の受付",
+   "replies": [
+    {
+     "en": "Sure. You can use this device, or the app.",
+     "ja": "はい。この機械か、アプリで聞けます。"
+    }
+   ],
+   "note": "do the tour ＝ 見学する。take でもOK。",
+   "kw": "オーディオ ガイド 借りる"
+  },
+  {
+   "id": "sights-23",
+   "cat": "sights",
+   "who": "you",
+   "en": "Is the audio tour available in Japanese?",
+   "ja": "音声ガイドは日本語もありますか？",
+   "scene": "議事堂・博物館の受付",
+   "replies": [
+    {
+     "en": "Let me check for you.",
+     "ja": "確認しますね。"
+    }
+   ],
+   "note": "available ＝ 利用できる。",
+   "kw": "日本語 オーディオ"
+  },
+  {
+   "id": "sights-24",
+   "cat": "sights",
+   "who": "you",
+   "en": "How long does the audio tour take?",
+   "ja": "音声ガイドはどのくらいかかりますか？",
+   "scene": "議事堂の受付",
+   "replies": [
+    {
+     "en": "About forty-five minutes.",
+     "ja": "45分くらいです。"
+    }
+   ],
+   "note": "take ＝ （時間が）かかる。",
+   "kw": "時間 所要"
+  },
+  {
+   "id": "sights-25",
+   "cat": "sights",
+   "who": "you",
+   "en": "We finished the audio tour. Could we get the pins, please?",
+   "ja": "音声ガイドを聞き終わりました。ピンバッジをもらえますか？",
+   "scene": "議事堂・ピンバッジ",
+   "replies": [
+    {
+     "en": "Great! Here you go, one for each of you.",
+     "ja": "すばらしい！どうぞ、おひとり1つずつです。"
+    }
+   ],
+   "note": "小さなバッジは pin。badge だと名札や身分証に聞こえることも。",
+   "kw": "バッジ ピンズ もらう 記念"
+  },
+  {
+   "id": "sights-26",
+   "cat": "sights",
+   "who": "you",
+   "en": "We heard we can get a pin and a postcard after the tour. Is that right?",
+   "ja": "見学のあとにピンバッジと絵はがきをもらえると聞きました。合っていますか？",
+   "scene": "議事堂・ピンバッジ",
+   "replies": [
+    {
+     "en": "Yes, just come back here when you're done.",
+     "ja": "はい、終わったらここに戻ってきてください。"
+    }
+   ],
+   "note": "We heard 〜 ＝ 〜と聞きました。確認したいときに便利。",
+   "kw": "バッジ ポストカード"
+  },
+  {
+   "id": "sights-27",
+   "cat": "sights",
+   "who": "you",
+   "en": "Could we have one each?",
+   "ja": "1人1つずつもらえますか？",
+   "scene": "議事堂・ピンバッジ",
+   "replies": [
+    {
+     "en": "Of course.",
+     "ja": "もちろん。"
+    }
+   ],
+   "note": "one each ＝ 1人1つずつ。",
+   "kw": "2つ 二人分 バッジ"
+  },
+  {
+   "id": "sights-28",
+   "cat": "sights",
+   "who": "them",
+   "en": "What was your favourite part of the tour?",
+   "ja": "見学でどこがいちばんよかったですか？",
+   "scene": "議事堂・見学のあと",
+   "replies": [
+    {
+     "en": "The big round room. It was beautiful.",
+     "ja": "大きな丸い部屋です。きれいでした。"
+    },
+    {
+     "en": "I liked the art.",
+     "ja": "美術品がよかったです。"
+    }
+   ],
+   "note": "favourite part ＝ いちばん気に入ったところ。"
+  },
+  {
+   "id": "sights-29",
+   "cat": "sights",
+   "who": "them",
+   "en": "Did you find the answer in the audio tour?",
+   "ja": "音声ガイドの中に答えは見つかりましたか？",
+   "scene": "議事堂・ピンバッジ",
+   "replies": [
+    {
+     "en": "Yes, we listened to the end.",
+     "ja": "はい、最後まで聞きました。"
+    },
+    {
+     "en": "Sorry, could you give us a hint?",
+     "ja": "すみません、ヒントをもらえますか？"
+    }
+   ],
+   "note": "クイズや合言葉を聞かれたとき用。listen to the end ＝ 最後まで聞く。"
+  },
+  {
+   "id": "sights-30",
+   "cat": "sights",
+   "who": "them",
+   "en": "Could you sign the guest book, please?",
+   "ja": "来館者名簿に記入してもらえますか？",
+   "scene": "議事堂・博物館の受付",
+   "replies": [
+    {
+     "en": "Sure. Do we write our country, too?",
+     "ja": "はい。国名も書きますか？"
+    }
+   ],
+   "note": "guest book ＝ 来館者が名前や国を書くノート。"
+  },
+  {
+   "id": "sights-31",
+   "cat": "sights",
+   "who": "you",
+   "en": "Can we go inside the main chamber?",
+   "ja": "議場の中に入れますか？",
+   "scene": "議事堂の見学",
+   "replies": [
+    {
+     "en": "You can look from the gallery.",
+     "ja": "傍聴席から見られますよ。"
+    }
+   ],
+   "note": "chamber ＝ 議場。gallery ＝ ここでは傍聴席。",
+   "kw": "入る 会議"
+  },
+  {
+   "id": "sights-32",
+   "cat": "sights",
+   "who": "you",
+   "en": "Is it okay to take pictures in here?",
+   "ja": "この中で写真を撮っても大丈夫ですか？",
+   "scene": "議事堂・博物館",
+   "replies": [
+    {
+     "en": "Yes, but no flash, please.",
+     "ja": "はい、でもフラッシュはなしで。"
+    }
+   ],
+   "note": "in here ＝ この中で。",
+   "kw": "撮影 写真"
+  },
+  {
+   "id": "sights-33",
+   "cat": "sights",
+   "who": "you",
+   "en": "Is there an entrance fee?",
+   "ja": "入場料はありますか？",
+   "scene": "博物館の受付",
+   "replies": [
+    {
+     "en": "No, it's free. Donations are welcome.",
+     "ja": "いいえ、無料です。寄付は歓迎です。"
+    }
+   ],
+   "note": "donation ＝ 寄付。任意なので、しなくてもよい。",
+   "kw": "無料 いくら 料金"
+  },
+  {
+   "id": "sights-34",
+   "cat": "sights",
+   "who": "you",
+   "en": "Is there somewhere we can leave our coats?",
+   "ja": "コートを置ける場所はありますか？",
+   "scene": "博物館の受付",
+   "replies": [
+    {
+     "en": "There are hooks by the door.",
+     "ja": "ドアの横に掛けるところがあります。"
+    }
+   ],
+   "note": "somewhere we can 〜 ＝ 〜できる場所。",
+   "kw": "上着 ロッカー クローク"
+  },
+  {
+   "id": "sights-35",
+   "cat": "sights",
+   "who": "you",
+   "en": "What is this made from?",
+   "ja": "これは何から作られていますか？",
+   "scene": "博物館の展示",
+   "replies": [
+    {
+     "en": "It's made from moose hide.",
+     "ja": "ヘラジカの皮からできています。"
+    }
+   ],
+   "note": "hide ＝ 動物の皮。moose ＝ ヘラジカ。",
+   "kw": "素材 展示"
+  },
+  {
+   "id": "sights-36",
+   "cat": "sights",
+   "who": "you",
+   "en": "How old is this?",
+   "ja": "これはどのくらい古いものですか？",
+   "scene": "博物館の展示",
+   "replies": [
+    {
+     "en": "It's about a hundred years old.",
+     "ja": "100年くらい前のものです。"
+    }
+   ],
+   "note": "How old は人の年齢だけでなく物にも使える。",
+   "kw": "何年 古い"
+  },
+  {
+   "id": "sights-37",
+   "cat": "sights",
+   "who": "you",
+   "en": "Could you tell us more about this?",
+   "ja": "これについてもう少し教えてもらえますか？",
+   "scene": "博物館の展示",
+   "replies": [
+    {
+     "en": "Sure. This is a traditional boat.",
+     "ja": "はい。これは伝統的な舟です。"
+    }
+   ],
+   "note": "tell us more about 〜 ＝ 〜について詳しく教える。",
+   "kw": "説明 展示"
+  },
+  {
+   "id": "sights-38",
+   "cat": "sights",
+   "who": "you",
+   "en": "Is there a gift shop here?",
+   "ja": "ここにお土産屋さんはありますか？",
+   "scene": "博物館",
+   "replies": [
+    {
+     "en": "Yes, it's by the entrance.",
+     "ja": "はい、入口の横です。"
+    }
+   ],
+   "note": "gift shop ＝ 売店・お土産店。",
+   "kw": "売店 おみやげ"
+  },
+  {
+   "id": "sights-39",
+   "cat": "sights",
+   "who": "you",
+   "en": "Can we walk to the museum from here?",
+   "ja": "ここから博物館まで歩いて行けますか？",
+   "scene": "議事堂から博物館へ",
+   "replies": [
+    {
+     "en": "Yes, it's a short walk along the path.",
+     "ja": "はい、小道を歩いてすぐです。"
+    }
+   ],
+   "note": "walk to 〜 ＝ 〜へ歩いて行く。寒い日は無理をしない。",
+   "kw": "徒歩 行き方"
+  },
+  {
+   "id": "bnb-01",
+   "cat": "bnb",
+   "who": "you",
+   "en": "Hi, we're your guests from Japan. It's so nice to meet you.",
+   "ja": "こんにちは、日本から来た宿泊客です。お会いできてうれしいです。",
+   "scene": "ホストに会ったとき",
+   "replies": [
+    {
+     "en": "Welcome! Come on in, it's cold out there.",
+     "ja": "ようこそ！入って、外は寒いから。"
+    }
+   ],
+   "note": "続けて I'm ＋ 名前 で名乗ると話が進みやすい。",
+   "kw": "はじめまして 自己紹介 挨拶"
+  },
+  {
+   "id": "bnb-02",
+   "cat": "bnb",
+   "who": "you",
+   "en": "Thank you for letting us check in early.",
+   "ja": "早めにチェックインさせてくれてありがとうございます。",
+   "scene": "ホストに会ったとき",
+   "replies": [
+    {
+     "en": "No problem at all.",
+     "ja": "全然いいですよ。"
+    }
+   ],
+   "note": "let us 〜 ＝ 私たちに〜させてくれる。",
+   "kw": "早い お礼"
+  },
+  {
+   "id": "bnb-03",
+   "cat": "bnb",
+   "who": "you",
+   "en": "Your place is beautiful.",
+   "ja": "すてきなおうちですね。",
+   "scene": "ホストとの雑談",
+   "replies": [
+    {
+     "en": "Thank you! We just finished it.",
+     "ja": "ありがとう！完成したばかりなんです。"
+    }
+   ],
+   "note": "place ＝ ここでは家・部屋。",
+   "kw": "部屋 きれい ほめる"
+  },
+  {
+   "id": "bnb-04",
+   "cat": "bnb",
+   "who": "you",
+   "en": "We read the house rules. We'll be careful with the water.",
+   "ja": "ハウスルールを読みました。水は大事に使います。",
+   "scene": "ハウスルール",
+   "replies": [
+    {
+     "en": "Thank you. We only get water twice a week.",
+     "ja": "ありがとう。水が届くのは週2回だけなんです。"
+    }
+   ],
+   "note": "be careful with 〜 ＝ 〜に気をつける。",
+   "kw": "節水 ルール"
+  },
+  {
+   "id": "bnb-05",
+   "cat": "bnb",
+   "who": "you",
+   "en": "How long is okay for a shower?",
+   "ja": "シャワーは何分くらいまで大丈夫ですか？",
+   "scene": "ハウスルール・水",
+   "replies": [
+    {
+     "en": "Five minutes or so is great.",
+     "ja": "5分くらいだと助かります。"
+    }
+   ],
+   "note": "水をトラックで運ぶ地域なので、先に聞くと親切。",
+   "kw": "水 風呂 時間"
+  },
+  {
+   "id": "bnb-06",
+   "cat": "bnb",
+   "who": "you",
+   "en": "Which switch is for the fan?",
+   "ja": "換気扇のスイッチはどれですか？",
+   "scene": "ハウスルール・換気",
+   "replies": [
+    {
+     "en": "It's the button on the bathroom wall.",
+     "ja": "浴室の壁のボタンです。"
+    }
+   ],
+   "note": "fan ＝ 換気扇・扇風機。料理やシャワーのときに使う。",
+   "kw": "換気 ボタン 湿気"
+  },
+  {
+   "id": "bnb-07",
+   "cat": "bnb",
+   "who": "you",
+   "en": "How do we turn on the fireplace?",
+   "ja": "暖炉はどうやってつけますか？",
+   "scene": "ハウスルール・暖房",
+   "replies": [
+    {
+     "en": "Just press this button.",
+     "ja": "このボタンを押すだけです。"
+    }
+   ],
+   "note": "turn on ＝ つける、turn off ＝ 消す。",
+   "kw": "暖房 寒い 点ける"
+  },
+  {
+   "id": "bnb-08",
+   "cat": "bnb",
+   "who": "you",
+   "en": "Is it safe to leave the fireplace on at night?",
+   "ja": "夜も暖炉をつけたままで大丈夫ですか？",
+   "scene": "ハウスルール・暖房",
+   "replies": [
+    {
+     "en": "Please turn it off before you go to bed.",
+     "ja": "寝る前に消してください。"
+    }
+   ],
+   "note": "leave 〜 on ＝ 〜をつけたままにする。",
+   "kw": "寝る 暖房 消す"
+  },
+  {
+   "id": "bnb-09",
+   "cat": "bnb",
+   "who": "you",
+   "en": "We won't touch the heat panel. Is there another way to warm up the room?",
+   "ja": "温度パネルには触りません。ほかに部屋を暖める方法はありますか？",
+   "scene": "ハウスルール・暖房",
+   "replies": [
+    {
+     "en": "Yes, use the fireplace. It works fast.",
+     "ja": "はい、暖炉を使ってください。すぐ暖まりますよ。"
+    }
+   ],
+   "note": "warm up ＝ 暖める。",
+   "kw": "寒い 温度 パネル"
+  },
+  {
+   "id": "bnb-10",
+   "cat": "bnb",
+   "who": "you",
+   "en": "Where are the hot pads for the kettle?",
+   "ja": "ケトルの下に敷く鍋敷きはどこですか？",
+   "scene": "ハウスルール・キッチン",
+   "replies": [
+    {
+     "en": "They're in the drawer by the stove.",
+     "ja": "コンロの横の引き出しです。"
+    }
+   ],
+   "note": "hot pad / trivet ＝ 鍋敷き。熱いものを直接置かない。",
+   "kw": "鍋敷き 台所 コルク"
+  },
+  {
+   "id": "bnb-11",
+   "cat": "bnb",
+   "who": "you",
+   "en": "We can't find the forks and spoons.",
+   "ja": "フォークとスプーンが見つかりません。",
+   "scene": "キッチン",
+   "replies": [
+    {
+     "en": "Open the drawer. There's another drawer inside.",
+     "ja": "引き出しを開けてください。中にもう1つ引き出しがあります。"
+    }
+   ],
+   "note": "utensils ＝ 調理器具や食器類。",
+   "kw": "食器 箸 引き出し"
+  },
+  {
+   "id": "bnb-12",
+   "cat": "bnb",
+   "who": "you",
+   "en": "Where should we put the garbage?",
+   "ja": "ゴミはどこに捨てればいいですか？",
+   "scene": "ハウスルール・ゴミ",
+   "replies": [
+    {
+     "en": "In the big grey bin out front.",
+     "ja": "家の前の大きな灰色のゴミ箱です。"
+    }
+   ],
+   "note": "garbage ＝ ゴミ。アメリカでは trash もよく使う。",
+   "kw": "ごみ 捨てる"
+  },
+  {
+   "id": "bnb-13",
+   "cat": "bnb",
+   "who": "you",
+   "en": "Does this go in the recycling?",
+   "ja": "これはリサイクルに入れますか？",
+   "scene": "ハウスルール・ゴミ",
+   "replies": [
+    {
+     "en": "Yes, in the small green one.",
+     "ja": "はい、小さい緑のほうです。"
+    }
+   ],
+   "note": "go in 〜 ＝ 〜に入れるもの。現物を見せながら言う。",
+   "kw": "分別 ペットボトル 段ボール"
+  },
+  {
+   "id": "bnb-14",
+   "cat": "bnb",
+   "who": "you",
+   "en": "Should we take our shoes off here?",
+   "ja": "靴はここで脱ぎますか？",
+   "scene": "玄関",
+   "replies": [
+    {
+     "en": "Yes, please. Just leave them on the mat.",
+     "ja": "はい、お願いします。マットの上に置いてください。"
+    }
+   ],
+   "note": "take off ＝ 脱ぐ。",
+   "kw": "玄関 ブーツ"
+  },
+  {
+   "id": "bnb-15",
+   "cat": "bnb",
+   "who": "you",
+   "en": "The door code isn't working. Could you help us?",
+   "ja": "ドアの暗証番号がうまくいきません。助けてもらえますか？",
+   "scene": "玄関・トラブル",
+   "replies": [
+    {
+     "en": "Pull the door toward you a little, then try again.",
+     "ja": "ドアを少し手前に引いて、もう一度試してください。"
+    }
+   ],
+   "note": "code ＝ 暗証番号。番号は人前で声に出さない。",
+   "kw": "鍵 開かない 入れない"
+  },
+  {
+   "id": "bnb-16",
+   "cat": "bnb",
+   "who": "you",
+   "en": "The front door won't close. I think it's frozen.",
+   "ja": "玄関のドアが閉まりません。凍っていると思います。",
+   "scene": "玄関・トラブル",
+   "replies": [
+    {
+     "en": "I'll be right there.",
+     "ja": "すぐ行きますね。"
+    }
+   ],
+   "note": "won't 〜 ＝ どうしても〜しない。",
+   "kw": "霜 凍る ドア"
+  },
+  {
+   "id": "bnb-17",
+   "cat": "bnb",
+   "who": "you",
+   "en": "We'll be out late tonight for an aurora tour.",
+   "ja": "今夜はオーロラツアーで遅くなります。",
+   "scene": "ホストに予定を伝える",
+   "replies": [
+    {
+     "en": "Have fun! Just lock the door behind you.",
+     "ja": "楽しんで！出るとき鍵をかけてね。"
+    }
+   ],
+   "note": "be out late ＝ 遅くまで出かける。",
+   "kw": "帰り 夜 予定"
+  },
+  {
+   "id": "bnb-18",
+   "cat": "bnb",
+   "who": "you",
+   "en": "The tour bus will pick us up here at nine. Is that okay?",
+   "ja": "ツアーのバスが9時にここへ迎えに来ます。大丈夫ですか？",
+   "scene": "ホストに予定を伝える",
+   "replies": [
+    {
+     "en": "Sure. Wait inside until you see it.",
+     "ja": "はい。見えるまで中で待っていてね。"
+    }
+   ],
+   "note": "pick us up ＝ 迎えに来る。時間は当日のものに変える。",
+   "kw": "送迎 ピックアップ"
+  },
+  {
+   "id": "bnb-19",
+   "cat": "bnb",
+   "who": "you",
+   "en": "Where should we wait for the pick-up?",
+   "ja": "迎えはどこで待てばいいですか？",
+   "scene": "ホストに聞く",
+   "replies": [
+    {
+     "en": "At the bottom of the stairs.",
+     "ja": "階段の下で。"
+    }
+   ],
+   "note": "pick-up ＝ お迎え。",
+   "kw": "待つ 送迎"
+  },
+  {
+   "id": "bnb-20",
+   "cat": "bnb",
+   "who": "you",
+   "en": "Can we see the northern lights from here?",
+   "ja": "ここからオーロラは見えますか？",
+   "scene": "ホストとの雑談",
+   "replies": [
+    {
+     "en": "Yes, if you go out on the ice.",
+     "ja": "はい、氷の上に出れば。"
+    }
+   ],
+   "note": "from here ＝ ここから。",
+   "kw": "オーロラ 見える"
+  },
+  {
+   "id": "bnb-21",
+   "cat": "bnb",
+   "who": "you",
+   "en": "Is it safe to walk on the lake?",
+   "ja": "湖の上を歩いても安全ですか？",
+   "scene": "ホストに聞く",
+   "replies": [
+    {
+     "en": "Stay on the marked trail.",
+     "ja": "目印のある道から出ないでね。"
+    }
+   ],
+   "note": "氷の厚さは場所で違う。必ず地元の人に聞く。",
+   "kw": "氷 凍った"
+  },
+  {
+   "id": "bnb-22",
+   "cat": "bnb",
+   "who": "you",
+   "en": "Is there a grocery store nearby?",
+   "ja": "近くに食料品店はありますか？",
+   "scene": "ホストに聞く",
+   "replies": [
+    {
+     "en": "The closest one is downtown.",
+     "ja": "いちばん近いのはダウンタウンです。"
+    }
+   ],
+   "note": "grocery store ＝ 食料品店。",
+   "kw": "スーパー 買い物"
+  },
+  {
+   "id": "bnb-23",
+   "cat": "bnb",
+   "who": "you",
+   "en": "How long have you lived here?",
+   "ja": "ここにはどのくらい住んでいるんですか？",
+   "scene": "ホストとの雑談",
+   "replies": [
+    {
+     "en": "Almost fifteen years now.",
+     "ja": "もうすぐ15年です。"
+    }
+   ],
+   "note": "雑談の定番。続けて Do you like it? と聞ける。",
+   "kw": "住む 雑談"
+  },
+  {
+   "id": "bnb-24",
+   "cat": "bnb",
+   "who": "you",
+   "en": "What do you do when it's really cold?",
+   "ja": "すごく寒いときは何をして過ごすんですか？",
+   "scene": "ホストとの雑談",
+   "replies": [
+    {
+     "en": "We stay in and make soup!",
+     "ja": "家にこもってスープを作ります！"
+    }
+   ],
+   "note": "地元の暮らしを聞くと話が広がる。",
+   "kw": "冬 過ごし方 雑談"
+  },
+  {
+   "id": "bnb-25",
+   "cat": "bnb",
+   "who": "you",
+   "en": "We brought you a small gift from Japan.",
+   "ja": "日本から小さなお土産を持ってきました。",
+   "scene": "ホストに渡す",
+   "replies": [
+    {
+     "en": "Oh, you shouldn't have! Thank you!",
+     "ja": "まあ、気を使わなくてよかったのに！ありがとう！"
+    }
+   ],
+   "note": "You shouldn't have! は「わざわざありがとう」という喜びの言葉。",
+   "kw": "プレゼント おみやげ"
+  },
+  {
+   "id": "bnb-26",
+   "cat": "bnb",
+   "who": "them",
+   "en": "Did you find the place okay?",
+   "ja": "場所はすぐわかりましたか？",
+   "scene": "ホストに会ったとき",
+   "replies": [
+    {
+     "en": "Yes, it was easy to find.",
+     "ja": "はい、すぐわかりました。"
+    },
+    {
+     "en": "We got a little lost.",
+     "ja": "少し迷いました。"
+    }
+   ],
+   "note": "the place ＝ この家。到着したときの決まり文句。"
+  },
+  {
+   "id": "bnb-27",
+   "cat": "bnb",
+   "who": "them",
+   "en": "Let me show you around.",
+   "ja": "中を案内しますね。",
+   "scene": "ホストに会ったとき",
+   "replies": [
+    {
+     "en": "That would be great.",
+     "ja": "ぜひお願いします。"
+    }
+   ],
+   "note": "show around ＝ 案内して回る。"
+  },
+  {
+   "id": "bnb-28",
+   "cat": "bnb",
+   "who": "them",
+   "en": "Did you get a chance to read the house rules?",
+   "ja": "ハウスルールは読んでもらえましたか？",
+   "scene": "ハウスルール",
+   "replies": [
+    {
+     "en": "Yes, we read all of them.",
+     "ja": "はい、全部読みました。"
+    },
+    {
+     "en": "Yes, but I have one question.",
+     "ja": "はい、でも1つ質問があります。"
+    }
+   ],
+   "note": "get a chance to 〜 ＝ 〜する機会がある。やわらかい聞き方。"
+  },
+  {
+   "id": "bnb-29",
+   "cat": "bnb",
+   "who": "them",
+   "en": "Please don't leave the water running.",
+   "ja": "水を出しっぱなしにしないでくださいね。",
+   "scene": "ハウスルール・水",
+   "replies": [
+    {
+     "en": "Of course. We'll be careful.",
+     "ja": "もちろんです。気をつけます。"
+    }
+   ],
+   "note": "leave 〜 running ＝ 〜を流しっぱなしにする。"
+  },
+  {
+   "id": "bnb-30",
+   "cat": "bnb",
+   "who": "them",
+   "en": "Please keep the fan on when you cook or shower.",
+   "ja": "料理やシャワーのときは換気扇をつけておいてください。",
+   "scene": "ハウスルール・換気",
+   "replies": [
+    {
+     "en": "Okay. This button, right?",
+     "ja": "はい。このボタンですね？"
+    }
+   ],
+   "note": "keep 〜 on ＝ 〜をつけておく。"
+  },
+  {
+   "id": "bnb-31",
+   "cat": "bnb",
+   "who": "them",
+   "en": "If you need anything, just send me a message.",
+   "ja": "何かあれば、気軽にメッセージをください。",
+   "scene": "ホストとの会話",
+   "replies": [
+    {
+     "en": "Thank you. We will.",
+     "ja": "ありがとう。そうします。"
+    }
+   ],
+   "note": "If you need anything ＝ 何か必要なら。"
+  },
+  {
+   "id": "bnb-32",
+   "cat": "bnb",
+   "who": "them",
+   "en": "What are your plans while you're here?",
+   "ja": "こちらにいる間の予定は？",
+   "scene": "ホストとの雑談",
+   "replies": [
+    {
+     "en": "We're going on an aurora tour tonight.",
+     "ja": "今夜オーロラツアーに行きます。"
+    },
+    {
+     "en": "We're going dog sledding.",
+     "ja": "犬ぞりに行きます。"
+    }
+   ],
+   "note": "plans ＝ 予定。"
   }
- ]
+ ],
+ "set": {
+  "title": "荷物預け → 議事堂・博物館 → B&B",
+  "steps": [
+   {
+    "title": "ホテルで荷物を預ける",
+    "ids": [
+     "hotel-46",
+     "hotel-47",
+     "hotel-48",
+     "hotel-49",
+     "hotel-50",
+     "hotel-51",
+     "hotel-52",
+     "hotel-53",
+     "hotel-07"
+    ]
+   },
+   {
+    "title": "議事堂・博物館",
+    "ids": [
+     "sights-22",
+     "sights-23",
+     "sights-24",
+     "sights-25",
+     "sights-26",
+     "sights-27",
+     "sights-28",
+     "sights-29",
+     "sights-30",
+     "sights-31",
+     "sights-32",
+     "sights-33",
+     "sights-34",
+     "sights-35",
+     "sights-36",
+     "sights-37",
+     "sights-38",
+     "sights-39"
+    ]
+   },
+   {
+    "title": "B&B・ホストと話す",
+    "ids": [
+     "bnb-01",
+     "bnb-02",
+     "bnb-03",
+     "bnb-04",
+     "bnb-05",
+     "bnb-06",
+     "bnb-07",
+     "bnb-08",
+     "bnb-09",
+     "bnb-10",
+     "bnb-11",
+     "bnb-12",
+     "bnb-13",
+     "bnb-14",
+     "bnb-15",
+     "bnb-16",
+     "bnb-17",
+     "bnb-18",
+     "bnb-19",
+     "bnb-20",
+     "bnb-21",
+     "bnb-22",
+     "bnb-23",
+     "bnb-24",
+     "bnb-25",
+     "bnb-26",
+     "bnb-27",
+     "bnb-28",
+     "bnb-29",
+     "bnb-30",
+     "bnb-31",
+     "bnb-32"
+    ]
+   }
+  ],
+  "talks": [
+   "talk-11",
+   "talk-12",
+   "talk-13",
+   "talk-14"
+  ]
+ }
 }

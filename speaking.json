@@ -1265,6 +1265,412 @@
      ]
     }
    ]
+  },
+  {
+   "id": "talk-11",
+   "cat": "hotel",
+   "title": "チェックアウトして荷物を預ける",
+   "place": "ホテルのフロント",
+   "turns": [
+    {
+     "them": {
+      "en": "Good morning! Are you checking out today?",
+      "ja": "おはようございます！今日チェックアウトですか？"
+     },
+     "goal": "チェックアウトと、荷物の預かりを頼む",
+     "you": [
+      {
+       "en": "Yes. Could you keep our bags until this afternoon?",
+       "ja": "はい。午後まで荷物を預かってもらえますか？"
+      },
+      {
+       "en": "Yes, please. Can we leave our bags here?",
+       "ja": "はい、お願いします。ここに荷物を置いていけますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Of course. How many pieces do you have?",
+      "ja": "もちろんです。いくつありますか？"
+     },
+     "goal": "スーツケース2つとリュック1つだと伝える",
+     "you": [
+      {
+       "en": "Two suitcases and one backpack.",
+       "ja": "スーツケース2つとリュック1つです。"
+      },
+      {
+       "en": "Three in total.",
+       "ja": "全部で3つです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Okay. What time will you be back?",
+      "ja": "はい。何時ごろ戻りますか？"
+     },
+     "goal": "2時ごろと伝え、有料か聞く",
+     "you": [
+      {
+       "en": "Around two. Is there a charge?",
+       "ja": "2時ごろです。有料ですか？"
+      },
+      {
+       "en": "We'll be back around two. Is it free?",
+       "ja": "2時ごろ戻ります。無料ですか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "No charge. Here's your ticket. Please keep any valuables with you.",
+      "ja": "無料です。こちらが引換券です。貴重品はお持ちください。"
+     },
+     "goal": "わかったと伝え、議事堂への行き方を聞く",
+     "you": [
+      {
+       "en": "Okay. How do we get to the Legislative Assembly?",
+       "ja": "わかりました。議事堂へはどう行けばいいですか？"
+      },
+      {
+       "en": "Got it. Can we walk to the Legislative Assembly?",
+       "ja": "わかりました。議事堂まで歩けますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "It's about a ten-minute walk, but it's really cold today.",
+      "ja": "歩いて10分くらいですが、今日はとても寒いですよ。"
+     },
+     "goal": "タクシーを呼んでもらう",
+     "you": [
+      {
+       "en": "Could you call a taxi for us, please?",
+       "ja": "タクシーを呼んでもらえますか？"
+      },
+      {
+       "en": "Then we'll take a taxi. Could you call one?",
+       "ja": "ではタクシーで行きます。呼んでもらえますか？"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-12",
+   "cat": "sights",
+   "title": "音声ガイドを聞いてピンバッジをもらう",
+   "place": "議事堂の受付",
+   "turns": [
+    {
+     "them": {
+      "en": "Hello, welcome! Are you here to look around?",
+      "ja": "こんにちは、ようこそ！見学ですか？"
+     },
+     "goal": "音声ガイドを使いたいと伝える",
+     "you": [
+      {
+       "en": "Yes. We'd like to do the audio tour, please.",
+       "ja": "はい。音声ガイドを使いたいです。"
+      },
+      {
+       "en": "Hi. Can we do the audio tour?",
+       "ja": "こんにちは。音声ガイドを使えますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Sure. Which language would you like?",
+      "ja": "はい。何語がいいですか？"
+     },
+     "goal": "日本語があるか聞く",
+     "you": [
+      {
+       "en": "Do you have Japanese?",
+       "ja": "日本語はありますか？"
+      },
+      {
+       "en": "Is it available in Japanese?",
+       "ja": "日本語でも聞けますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Let me check. ... If not, English is fine for you?",
+      "ja": "確認しますね。……なければ、英語でも大丈夫ですか？"
+     },
+     "goal": "英語で大丈夫、時間を聞く",
+     "you": [
+      {
+       "en": "English is fine. How long does it take?",
+       "ja": "英語で大丈夫です。どのくらいかかりますか？"
+      },
+      {
+       "en": "That's okay. About how long is it?",
+       "ja": "大丈夫です。だいたい何分ですか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "About forty-five minutes. Come back and see me when you're done!",
+      "ja": "45分くらいです。終わったら戻ってきてくださいね！"
+     },
+     "goal": "（見学後）聞き終わった、ピンバッジがほしいと伝える",
+     "you": [
+      {
+       "en": "We're done! Could we get the pins, please?",
+       "ja": "終わりました！ピンバッジをもらえますか？"
+      },
+      {
+       "en": "We listened to the end. Can we have a pin?",
+       "ja": "最後まで聞きました。ピンをもらえますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Great job! What was your favourite part?",
+      "ja": "すばらしい！どこがいちばんよかったですか？"
+     },
+     "goal": "気に入ったところを一言で言う",
+     "you": [
+      {
+       "en": "The big round room. It was beautiful.",
+       "ja": "大きな丸い部屋です。きれいでした。"
+      },
+      {
+       "en": "I liked the art on the walls.",
+       "ja": "壁の美術品がよかったです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "I love that, too. Here's a pin and a postcard.",
+      "ja": "私も好きです。ピンと絵はがきをどうぞ。"
+     },
+     "goal": "1人1つずつもらえるか聞き、お礼を言う",
+     "you": [
+      {
+       "en": "Could we have one each? Thank you so much!",
+       "ja": "1人1つずつもらえますか？本当にありがとう！"
+      },
+      {
+       "en": "Thank you! Can my partner have one, too?",
+       "ja": "ありがとう！パートナーにも1つもらえますか？"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-13",
+   "cat": "bnb",
+   "title": "B&Bのホストに会う",
+   "place": "B&Bの玄関",
+   "turns": [
+    {
+     "them": {
+      "en": "Hi, you must be our guests! Did you find the place okay?",
+      "ja": "こんにちは、ご予約の方ですね！場所はすぐわかりましたか？"
+     },
+     "goal": "すぐわかったと言い、早めの入室のお礼を言う",
+     "you": [
+      {
+       "en": "Yes, it was easy. Thank you for letting us in early.",
+       "ja": "はい、すぐでした。早めに入れてくれてありがとう。"
+      },
+      {
+       "en": "Yes! It's so nice to meet you.",
+       "ja": "はい！お会いできてうれしいです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Of course! Come in. You can leave your boots here.",
+      "ja": "もちろん！入って。ブーツはここに置いてね。"
+     },
+     "goal": "家をほめる",
+     "you": [
+      {
+       "en": "Thank you. Your place is beautiful.",
+       "ja": "ありがとう。すてきなおうちですね。"
+      },
+      {
+       "en": "Wow, it's so warm and cozy.",
+       "ja": "わあ、暖かくて居心地がいいですね。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Thanks! Did you get a chance to read the house rules?",
+      "ja": "ありがとう！ハウスルールは読めた？"
+     },
+     "goal": "読んだ、水に気をつけると伝える",
+     "you": [
+      {
+       "en": "Yes, we did. We'll be careful with the water.",
+       "ja": "はい、読みました。水に気をつけます。"
+      },
+      {
+       "en": "Yes, all of them. We won't leave the water running.",
+       "ja": "はい、全部。水を出しっぱなしにしません。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Great, thank you. Do you have any questions?",
+      "ja": "よかった、ありがとう。何か質問はある？"
+     },
+     "goal": "暖炉のつけ方を聞く",
+     "you": [
+      {
+       "en": "Yes. How do we turn on the fireplace?",
+       "ja": "はい。暖炉はどうやってつけますか？"
+      },
+      {
+       "en": "Could you show us how to use the fireplace?",
+       "ja": "暖炉の使い方を見せてもらえますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Just press this button. And please keep the fan on when you shower.",
+      "ja": "このボタンを押すだけ。シャワーのときは換気扇をつけてね。"
+     },
+     "goal": "換気扇のスイッチの場所を聞く",
+     "you": [
+      {
+       "en": "Okay. Where is the switch for the fan?",
+       "ja": "はい。換気扇のスイッチはどこですか？"
+      },
+      {
+       "en": "Got it. Which button is the fan?",
+       "ja": "わかりました。換気扇はどのボタンですか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "It's on the bathroom wall. So, what are your plans tonight?",
+      "ja": "浴室の壁よ。それで、今夜の予定は？"
+     },
+     "goal": "オーロラツアーで遅くなると伝える",
+     "you": [
+      {
+       "en": "We're going on an aurora tour, so we'll be back late.",
+       "ja": "オーロラツアーに行くので、帰りは遅いです。"
+      },
+      {
+       "en": "An aurora tour! A bus will pick us up tonight.",
+       "ja": "オーロラツアーです！今夜バスが迎えに来ます。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-14",
+   "cat": "bnb",
+   "title": "困ったことをホストに相談する",
+   "place": "B&B",
+   "turns": [
+    {
+     "them": {
+      "en": "Hi! Is everything okay in the suite?",
+      "ja": "こんにちは！お部屋は大丈夫？"
+     },
+     "goal": "だいたい大丈夫だが、少し寒いと伝える",
+     "you": [
+      {
+       "en": "Yes, but it's a little cold.",
+       "ja": "はい、でも少し寒いです。"
+      },
+      {
+       "en": "It's great, but we feel a bit cold at night.",
+       "ja": "とてもいいです、でも夜は少し寒いです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Did you try the fireplace? Please don't change the heat panel.",
+      "ja": "暖炉は使ってみた？温度パネルは変えないでね。"
+     },
+     "goal": "パネルは触っていない、夜つけたままでいいか聞く",
+     "you": [
+      {
+       "en": "We didn't touch it. Can we leave the fireplace on at night?",
+       "ja": "触っていません。夜も暖炉をつけたままでいいですか？"
+      },
+      {
+       "en": "Okay. Is it safe to leave the fireplace on?",
+       "ja": "はい。暖炉をつけたままで安全ですか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Turn it off when you sleep. I'll bring you another blanket.",
+      "ja": "寝るときは消してね。毛布をもう1枚持っていくわ。"
+     },
+     "goal": "お礼を言い、食器の場所を聞く",
+     "you": [
+      {
+       "en": "Thank you! And where are the forks and spoons?",
+       "ja": "ありがとう！フォークとスプーンはどこですか？"
+      },
+      {
+       "en": "That's so kind. We can't find the utensils.",
+       "ja": "ご親切に。食器類が見つかりません。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Oh, there's a drawer inside the drawer! Anything else?",
+      "ja": "ああ、引き出しの中に引き出しがあるの！ほかには？"
+     },
+     "goal": "ゴミの捨て場所を聞く",
+     "you": [
+      {
+       "en": "Where should we put the garbage?",
+       "ja": "ゴミはどこに捨てればいいですか？"
+      },
+      {
+       "en": "Which bin is for garbage?",
+       "ja": "ゴミ用はどの箱ですか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "The big grey one out front. Enjoy your evening!",
+      "ja": "家の前の大きい灰色のよ。よい夜を！"
+     },
+     "goal": "お礼を言って別れる",
+     "you": [
+      {
+       "en": "Thank you for everything. You too!",
+       "ja": "いろいろありがとう。あなたも！"
+      },
+      {
+       "en": "Thanks for your help. Have a good night!",
+       "ja": "助かりました。おやすみなさい！"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
