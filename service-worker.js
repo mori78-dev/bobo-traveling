@@ -1,8 +1,8 @@
 /* 教材やアプリを更新したら、VERSION の数字を1つ上げてください */
-const VERSION='v3';
+const VERSION='v4';
 const PREFIX='bobo-traveling-';
 const CACHE=PREFIX+VERSION;
-const CORE=['./','./index.html','./curriculum.json','./phrasebook.json','./manifest.webmanifest'];
+const CORE=['./','./index.html','./curriculum.json','./phrasebook.json','./speaking.json','./manifest.webmanifest'];
 const EXTRA=['./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const c=await caches.open(CACHE);

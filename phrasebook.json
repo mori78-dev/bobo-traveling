@@ -3080,6 +3080,1011 @@
     }
    ],
    "note": "最初に場所を伝える：We're at ＋ 場所"
+  },
+  {
+   "id": "hotel-21",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Could we get another blanket?",
+   "ja": "毛布をもう1枚もらえますか？",
+   "scene": "部屋で頼む",
+   "replies": [
+    {
+     "en": "I'll bring one up.",
+     "ja": "お持ちしますね。"
+    }
+   ],
+   "kw": "寒い 布団 掛け布団 追加"
+  },
+  {
+   "id": "hotel-22",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Could you clean our room today, please?",
+   "ja": "今日、部屋の掃除をお願いできますか？",
+   "scene": "部屋で頼む",
+   "replies": [
+    {
+     "en": "Sure. Around what time?",
+     "ja": "はい。何時ごろがいいですか？"
+    }
+   ],
+   "kw": "清掃 そうじ"
+  },
+  {
+   "id": "hotel-23",
+   "cat": "hotel",
+   "who": "you",
+   "en": "We don't need our room cleaned today.",
+   "ja": "今日は掃除しなくて大丈夫です。",
+   "scene": "部屋で頼む",
+   "replies": [
+    {
+     "en": "No problem. Do you need towels?",
+     "ja": "わかりました。タオルは要りますか？"
+    }
+   ],
+   "kw": "清掃 不要 いらない"
+  },
+  {
+   "id": "hotel-24",
+   "cat": "hotel",
+   "who": "you",
+   "en": "We're out of toilet paper.",
+   "ja": "トイレットペーパーがなくなりました。",
+   "scene": "部屋で頼む",
+   "replies": [
+    {
+     "en": "I'll send some up right away.",
+     "ja": "すぐお届けします。"
+    }
+   ],
+   "kw": "紙 切れた ない"
+  },
+  {
+   "id": "hotel-25",
+   "cat": "hotel",
+   "who": "you",
+   "en": "The room is too hot. How do I turn down the heat?",
+   "ja": "部屋が暑すぎます。暖房はどうやって弱めますか？",
+   "scene": "部屋の困りごと",
+   "replies": [
+    {
+     "en": "Use the dial on the wall.",
+     "ja": "壁のダイヤルを回してください。"
+    }
+   ],
+   "kw": "温度 下げる 暑い エアコン"
+  },
+  {
+   "id": "hotel-26",
+   "cat": "hotel",
+   "who": "you",
+   "en": "The people next door are really loud.",
+   "ja": "隣の部屋がとてもうるさいです。",
+   "scene": "部屋の困りごと",
+   "replies": [
+    {
+     "en": "I'm sorry. I'll talk to them.",
+     "ja": "申し訳ありません。注意します。"
+    }
+   ],
+   "kw": "騒音 音 静か"
+  },
+  {
+   "id": "hotel-27",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Could we change rooms, please?",
+   "ja": "部屋を替えてもらえますか？",
+   "scene": "部屋の困りごと",
+   "replies": [
+    {
+     "en": "Let me see what's available.",
+     "ja": "空きを確認しますね。"
+    }
+   ],
+   "kw": "変更 変える 移る"
+  },
+  {
+   "id": "hotel-28",
+   "cat": "hotel",
+   "who": "you",
+   "en": "The toilet is clogged.",
+   "ja": "トイレが詰まりました。",
+   "scene": "部屋の困りごと",
+   "replies": [
+    {
+     "en": "I'll send someone up.",
+     "ja": "係の者を行かせます。"
+    }
+   ],
+   "kw": "流れない つまる"
+  },
+  {
+   "id": "hotel-29",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Our key card isn't working.",
+   "ja": "カードキーが使えません。",
+   "scene": "部屋の困りごと",
+   "replies": [
+    {
+     "en": "I'll make you a new one.",
+     "ja": "新しいのをお作りします。"
+    }
+   ],
+   "kw": "鍵 開かない ドア"
+  },
+  {
+   "id": "hotel-30",
+   "cat": "hotel",
+   "who": "you",
+   "en": "The Wi-Fi isn't working in our room.",
+   "ja": "部屋でWi-Fiがつながりません。",
+   "scene": "部屋の困りごと",
+   "replies": [
+    {
+     "en": "Try restarting your phone.",
+     "ja": "スマホを再起動してみてください。"
+    }
+   ],
+   "kw": "ネット 遅い つながらない"
+  },
+  {
+   "id": "hotel-31",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Is there a laundry room we can use?",
+   "ja": "使える洗濯機はありますか？",
+   "scene": "設備を聞く",
+   "replies": [
+    {
+     "en": "Yes, it's in the basement. You'll need coins.",
+     "ja": "はい、地下です。小銭が要ります。"
+    }
+   ],
+   "kw": "洗濯 ランドリー 乾燥機 コインランドリー"
+  },
+  {
+   "id": "hotel-32",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Is there a microwave we can use?",
+   "ja": "使える電子レンジはありますか？",
+   "scene": "設備を聞く",
+   "replies": [
+    {
+     "en": "There's one by the ice machine.",
+     "ja": "製氷機の横にあります。"
+    }
+   ],
+   "kw": "温める レンジ"
+  },
+  {
+   "id": "hotel-33",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Could we get some hot water for tea?",
+   "ja": "お茶用にお湯をもらえますか？",
+   "scene": "部屋で頼む",
+   "replies": [
+    {
+     "en": "Sure. There's also a kettle in your room.",
+     "ja": "はい。お部屋にケトルもありますよ。"
+    }
+   ],
+   "kw": "お湯 ポット カップ麺 ケトル"
+  },
+  {
+   "id": "hotel-34",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Can we check out a little later?",
+   "ja": "チェックアウトを少し遅くできますか？",
+   "scene": "チェックアウト",
+   "replies": [
+    {
+     "en": "I can give you until noon.",
+     "ja": "正午まで大丈夫ですよ。"
+    }
+   ],
+   "kw": "延長 レイト 遅い"
+  },
+  {
+   "id": "hotel-35",
+   "cat": "hotel",
+   "who": "you",
+   "en": "We'll be back late tonight. Is the front door locked?",
+   "ja": "今夜は遅く帰ります。玄関は閉まりますか？",
+   "scene": "オーロラツアーの夜",
+   "replies": [
+    {
+     "en": "Yes, but your key card opens it.",
+     "ja": "はい、でもカードキーで開きます。"
+    }
+   ],
+   "kw": "夜中 深夜 帰り 鍵"
+  },
+  {
+   "id": "hotel-36",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Can we get breakfast early tomorrow?",
+   "ja": "明日、早めに朝食をもらえますか？",
+   "scene": "フロントで聞く",
+   "replies": [
+    {
+     "en": "We can pack you something to go.",
+     "ja": "持ち帰り用にご用意できますよ。"
+    }
+   ],
+   "kw": "朝ごはん 早朝 弁当"
+  },
+  {
+   "id": "hotel-37",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Could you give us a wake-up call at six?",
+   "ja": "6時にモーニングコールをお願いできますか？",
+   "scene": "フロントで頼む",
+   "replies": [
+    {
+     "en": "Six a.m. Got it.",
+     "ja": "朝6時ですね。わかりました。"
+    }
+   ],
+   "kw": "起こして 目覚まし"
+  },
+  {
+   "id": "hotel-38",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Could you print this for us?",
+   "ja": "これを印刷してもらえますか？",
+   "scene": "フロントで頼む",
+   "replies": [
+    {
+     "en": "Sure. Email it to this address.",
+     "ja": "はい。このアドレスに送ってください。"
+    }
+   ],
+   "kw": "プリント チケット 搭乗券"
+  },
+  {
+   "id": "hotel-39",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Is there a good place to eat near here?",
+   "ja": "この近くにいいレストランはありますか？",
+   "scene": "フロントで聞く",
+   "replies": [
+    {
+     "en": "What kind of food do you like?",
+     "ja": "どんな料理がお好きですか？"
+    }
+   ],
+   "kw": "ご飯 食事 おすすめ 店"
+  },
+  {
+   "id": "hotel-40",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Could we have a room with one big bed?",
+   "ja": "大きいベッド1つの部屋にできますか？",
+   "scene": "チェックイン",
+   "replies": [
+    {
+     "en": "I have a king room available.",
+     "ja": "キングベッドの部屋が空いています。"
+    }
+   ],
+   "kw": "ダブル ツイン ベッド"
+  },
+  {
+   "id": "hotel-41",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Has a package or message arrived for us?",
+   "ja": "私たち宛ての荷物か伝言は届いていますか？",
+   "scene": "フロントで聞く",
+   "replies": [
+    {
+     "en": "Let me check. What's your room number?",
+     "ja": "確認します。お部屋番号は？"
+    }
+   ],
+   "kw": "届く 伝言 メッセージ"
+  },
+  {
+   "id": "hotel-42",
+   "cat": "hotel",
+   "who": "you",
+   "en": "I think I left something in the room.",
+   "ja": "部屋に忘れ物をしたと思います。",
+   "scene": "チェックアウト後",
+   "replies": [
+    {
+     "en": "What did you leave?",
+     "ja": "何をお忘れですか？"
+    }
+   ],
+   "kw": "忘れた 忘れ物"
+  },
+  {
+   "id": "hotel-43",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Can we borrow a phone charger?",
+   "ja": "スマホの充電器を借りられますか？",
+   "scene": "フロントで頼む",
+   "replies": [
+    {
+     "en": "We have a few here. Which type?",
+     "ja": "いくつかあります。どのタイプですか？"
+    }
+   ],
+   "kw": "ケーブル 充電 アダプター"
+  },
+  {
+   "id": "hotel-44",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Could we borrow a hair dryer?",
+   "ja": "ドライヤーを借りられますか？",
+   "scene": "フロントで頼む",
+   "replies": [
+    {
+     "en": "There should be one in the bathroom.",
+     "ja": "浴室にあるはずですよ。"
+    }
+   ],
+   "kw": "髪 乾かす 貸して ない"
+  },
+  {
+   "id": "hotel-45",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Could we borrow an iron?",
+   "ja": "アイロンを借りられますか？",
+   "scene": "フロントで頼む",
+   "replies": [
+    {
+     "en": "I'll send one up.",
+     "ja": "お持ちしますね。"
+    }
+   ],
+   "kw": "貸して しわ 服"
+  },
+  {
+   "id": "shopping-18",
+   "cat": "shopping",
+   "who": "you",
+   "en": "I don't need a bag, thanks.",
+   "ja": "袋はいりません。",
+   "scene": "レジ",
+   "replies": [
+    {
+     "en": "Okay, here you go.",
+     "ja": "はい、どうぞ。"
+    }
+   ],
+   "kw": "袋 不要 いらない そのまま"
+  },
+  {
+   "id": "shopping-19",
+   "cat": "shopping",
+   "who": "you",
+   "en": "I'm looking for a gift for my family.",
+   "ja": "家族へのお土産を探しています。",
+   "scene": "お土産を選ぶ",
+   "replies": [
+    {
+     "en": "What's your budget?",
+     "ja": "ご予算は？"
+    }
+   ],
+   "kw": "プレゼント おみやげ"
+  },
+  {
+   "id": "shopping-20",
+   "cat": "shopping",
+   "who": "you",
+   "en": "What's popular here?",
+   "ja": "ここで人気のものは何ですか？",
+   "scene": "お土産を選ぶ",
+   "replies": [
+    {
+     "en": "The maple cookies sell out fast.",
+     "ja": "メープルクッキーはすぐ売り切れますよ。"
+    }
+   ],
+   "kw": "売れ筋 おすすめ 有名"
+  },
+  {
+   "id": "shopping-21",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Is there anything you can only get here?",
+   "ja": "ここでしか買えないものはありますか？",
+   "scene": "お土産を選ぶ",
+   "replies": [
+    {
+     "en": "These are made by local artists.",
+     "ja": "これは地元の作家さんの作品です。"
+    }
+   ],
+   "kw": "限定 地元 名物"
+  },
+  {
+   "id": "shopping-22",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Can I see that one, please?",
+   "ja": "あれを見せてもらえますか？",
+   "scene": "商品を見る",
+   "replies": [
+    {
+     "en": "This one?",
+     "ja": "これですか？"
+    }
+   ],
+   "kw": "見たい 取って 棚 ショーケース"
+  },
+  {
+   "id": "shopping-23",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Can I pick it up?",
+   "ja": "手に取ってもいいですか？",
+   "scene": "商品を見る",
+   "replies": [
+    {
+     "en": "Of course, go ahead.",
+     "ja": "もちろん、どうぞ。"
+    }
+   ],
+   "kw": "触る さわる"
+  },
+  {
+   "id": "shopping-24",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Do you have this in another colour?",
+   "ja": "これの色違いはありますか？",
+   "scene": "商品を選ぶ",
+   "replies": [
+    {
+     "en": "We have it in black and blue.",
+     "ja": "黒と青があります。"
+    }
+   ],
+   "kw": "別の色 カラー"
+  },
+  {
+   "id": "shopping-25",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Do you have a new one, not the display?",
+   "ja": "展示品ではなく、新しいものはありますか？",
+   "scene": "商品を選ぶ",
+   "replies": [
+    {
+     "en": "Let me check in the back.",
+     "ja": "裏を見てきます。"
+    }
+   ],
+   "kw": "在庫 新品"
+  },
+  {
+   "id": "shopping-26",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Which one is warmer?",
+   "ja": "どちらのほうが暖かいですか？",
+   "scene": "防寒着を選ぶ",
+   "replies": [
+    {
+     "en": "This one. It's real down.",
+     "ja": "こちらです。本物のダウンです。"
+    }
+   ],
+   "kw": "比べる 違い 暖かさ"
+  },
+  {
+   "id": "shopping-27",
+   "cat": "shopping",
+   "who": "you",
+   "en": "What's the difference between these two?",
+   "ja": "この2つは何が違いますか？",
+   "scene": "商品を選ぶ",
+   "replies": [
+    {
+     "en": "This one is waterproof.",
+     "ja": "こちらは防水です。"
+    }
+   ],
+   "kw": "比べる 違い"
+  },
+  {
+   "id": "shopping-28",
+   "cat": "shopping",
+   "who": "you",
+   "en": "What is this made of?",
+   "ja": "これは何でできていますか？",
+   "scene": "商品を選ぶ",
+   "replies": [
+    {
+     "en": "It's one hundred percent wool.",
+     "ja": "ウール100%です。"
+    }
+   ],
+   "kw": "素材 材料"
+  },
+  {
+   "id": "shopping-29",
+   "cat": "shopping",
+   "who": "you",
+   "en": "It's a little tight around here.",
+   "ja": "このあたりが少しきついです。",
+   "scene": "試着",
+   "replies": [
+    {
+     "en": "Want to try the next size up?",
+     "ja": "1つ上のサイズを試しますか？"
+    }
+   ],
+   "kw": "小さい サイズ きつい"
+  },
+  {
+   "id": "shopping-30",
+   "cat": "shopping",
+   "who": "you",
+   "en": "It fits perfectly. I'll take it.",
+   "ja": "ぴったりです。これにします。",
+   "scene": "試着",
+   "replies": [
+    {
+     "en": "Great! I'll ring you up over here.",
+     "ja": "よかった！こちらでお会計しますね。"
+    }
+   ],
+   "kw": "買います ちょうどいい"
+  },
+  {
+   "id": "shopping-31",
+   "cat": "shopping",
+   "who": "you",
+   "en": "I'd like to think about it.",
+   "ja": "少し考えます。",
+   "scene": "買わないとき",
+   "replies": [
+    {
+     "en": "Of course, take your time.",
+     "ja": "もちろん、ごゆっくり。"
+    }
+   ],
+   "kw": "迷う 検討 やめる 断る"
+  },
+  {
+   "id": "shopping-32",
+   "cat": "shopping",
+   "who": "you",
+   "en": "It's a little over our budget.",
+   "ja": "少し予算オーバーです。",
+   "scene": "買わないとき",
+   "replies": [
+    {
+     "en": "We have some on sale over here.",
+     "ja": "こちらにセール品がありますよ。"
+    }
+   ],
+   "kw": "高い 値段"
+  },
+  {
+   "id": "shopping-33",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Do you have anything cheaper?",
+   "ja": "もう少し安いものはありますか？",
+   "scene": "値段",
+   "replies": [
+    {
+     "en": "These are half price.",
+     "ja": "これは半額です。"
+    }
+   ],
+   "kw": "高い 安い"
+  },
+  {
+   "id": "shopping-34",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Is this on sale?",
+   "ja": "これはセール品ですか？",
+   "scene": "値段",
+   "replies": [
+    {
+     "en": "Yes, it's thirty percent off.",
+     "ja": "はい、30%引きです。"
+    }
+   ],
+   "kw": "割引 値引き"
+  },
+  {
+   "id": "shopping-35",
+   "cat": "shopping",
+   "who": "you",
+   "en": "How much is this?",
+   "ja": "これはいくらですか？",
+   "scene": "値段",
+   "replies": [
+    {
+     "en": "It's twenty-four ninety-nine.",
+     "ja": "24ドル99セントです。"
+    }
+   ],
+   "kw": "値段 価格 いくら"
+  },
+  {
+   "id": "shopping-36",
+   "cat": "shopping",
+   "who": "you",
+   "en": "I'll take two of these.",
+   "ja": "これを2つください。",
+   "scene": "レジ",
+   "replies": [
+    {
+     "en": "Anything else for you?",
+     "ja": "ほかにありますか？"
+    }
+   ],
+   "kw": "ください 買う 個"
+  },
+  {
+   "id": "shopping-37",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Could you put these in separate bags?",
+   "ja": "別々の袋に入れてもらえますか？",
+   "scene": "レジ",
+   "replies": [
+    {
+     "en": "Sure, no problem.",
+     "ja": "はい、大丈夫ですよ。"
+    }
+   ],
+   "kw": "小分け 袋"
+  },
+  {
+   "id": "shopping-38",
+   "cat": "shopping",
+   "who": "you",
+   "en": "I don't need this one, sorry.",
+   "ja": "すみません、これはやめておきます。",
+   "scene": "レジ",
+   "replies": [
+    {
+     "en": "That's fine. I'll take it off.",
+     "ja": "大丈夫ですよ。取り消しますね。"
+    }
+   ],
+   "kw": "キャンセル いらない やめる"
+  },
+  {
+   "id": "shopping-39",
+   "cat": "shopping",
+   "who": "you",
+   "en": "I think I was charged twice.",
+   "ja": "二重に請求されていると思います。",
+   "scene": "会計の困りごと",
+   "replies": [
+    {
+     "en": "Let me look at your receipt.",
+     "ja": "レシートを見せてください。"
+    }
+   ],
+   "kw": "間違い 会計 レシート"
+  },
+  {
+   "id": "shopping-40",
+   "cat": "shopping",
+   "who": "you",
+   "en": "I'd like to return this, please.",
+   "ja": "これを返品したいです。",
+   "scene": "返品・交換",
+   "replies": [
+    {
+     "en": "Do you have the receipt?",
+     "ja": "レシートはお持ちですか？"
+    }
+   ],
+   "kw": "返す 払い戻し"
+  },
+  {
+   "id": "shopping-41",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Can I exchange this for a bigger size?",
+   "ja": "大きいサイズに交換できますか？",
+   "scene": "返品・交換",
+   "replies": [
+    {
+     "en": "Sure, let me see if we have one.",
+     "ja": "はい、あるか見てみますね。"
+    }
+   ],
+   "kw": "取り替え サイズ"
+  },
+  {
+   "id": "shopping-42",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Can we take this on the plane?",
+   "ja": "これは飛行機に持ち込めますか？",
+   "scene": "お土産を選ぶ",
+   "replies": [
+    {
+     "en": "Syrup has to go in your checked bag.",
+     "ja": "シロップは預け荷物に入れてください。"
+    }
+   ],
+   "kw": "機内 液体 メープルシロップ"
+  },
+  {
+   "id": "shopping-43",
+   "cat": "shopping",
+   "who": "you",
+   "en": "How long does this keep?",
+   "ja": "これはどのくらい日持ちしますか？",
+   "scene": "食べ物のお土産",
+   "replies": [
+    {
+     "en": "About three months, unopened.",
+     "ja": "開けなければ3か月くらいです。"
+    }
+   ],
+   "kw": "賞味期限 保存"
+  },
+  {
+   "id": "food-23",
+   "cat": "food",
+   "who": "you",
+   "en": "Could we sit by the window?",
+   "ja": "窓側の席にしてもらえますか？",
+   "scene": "入店",
+   "replies": [
+    {
+     "en": "Sure, right this way.",
+     "ja": "はい、こちらへどうぞ。"
+    }
+   ],
+   "kw": "席 窓際"
+  },
+  {
+   "id": "food-24",
+   "cat": "food",
+   "who": "you",
+   "en": "Could we move to another table? It's cold here.",
+   "ja": "席を替えてもらえますか？ここは寒いです。",
+   "scene": "席",
+   "replies": [
+    {
+     "en": "Of course. How about over there?",
+     "ja": "もちろんです。あちらはどうですか？"
+    }
+   ],
+   "kw": "移動 変える ドア"
+  },
+  {
+   "id": "food-25",
+   "cat": "food",
+   "who": "you",
+   "en": "What's in this?",
+   "ja": "これには何が入っていますか？",
+   "scene": "注文",
+   "replies": [
+    {
+     "en": "Beef, onions, and cheese.",
+     "ja": "牛肉と玉ねぎとチーズです。"
+    }
+   ],
+   "kw": "材料 中身"
+  },
+  {
+   "id": "food-26",
+   "cat": "food",
+   "who": "you",
+   "en": "How big is it? Is it enough for two?",
+   "ja": "どのくらいの量ですか？2人で足りますか？",
+   "scene": "注文",
+   "replies": [
+    {
+     "en": "Oh yeah, it's huge.",
+     "ja": "ええ、すごく大きいですよ。"
+    }
+   ],
+   "kw": "量 サイズ シェア"
+  },
+  {
+   "id": "food-27",
+   "cat": "food",
+   "who": "you",
+   "en": "Could I get it without onions?",
+   "ja": "玉ねぎ抜きにできますか？",
+   "scene": "注文",
+   "replies": [
+    {
+     "en": "Sure, no onions.",
+     "ja": "はい、玉ねぎ抜きですね。"
+    }
+   ],
+   "kw": "なし 抜く 苦手"
+  },
+  {
+   "id": "food-28",
+   "cat": "food",
+   "who": "you",
+   "en": "Could I get the sauce on the side?",
+   "ja": "ソースを別添えにできますか？",
+   "scene": "注文",
+   "replies": [
+    {
+     "en": "Of course.",
+     "ja": "もちろんです。"
+    }
+   ],
+   "kw": "ドレッシング 別 かけない"
+  },
+  {
+   "id": "food-29",
+   "cat": "food",
+   "who": "you",
+   "en": "I'll have the same, please.",
+   "ja": "同じものをお願いします。",
+   "scene": "注文",
+   "replies": [
+    {
+     "en": "Two of those. Got it.",
+     "ja": "それを2つですね。"
+    }
+   ],
+   "kw": "一緒"
+  },
+  {
+   "id": "food-30",
+   "cat": "food",
+   "who": "you",
+   "en": "Not too spicy, please.",
+   "ja": "あまり辛くしないでください。",
+   "scene": "注文",
+   "replies": [
+    {
+     "en": "We'll make it mild.",
+     "ja": "マイルドにしますね。"
+    }
+   ],
+   "kw": "辛い 控えめ"
+  },
+  {
+   "id": "food-31",
+   "cat": "food",
+   "who": "you",
+   "en": "Could we get some extra napkins?",
+   "ja": "紙ナプキンを少し多めにもらえますか？",
+   "scene": "食事中",
+   "replies": [
+    {
+     "en": "Here you go.",
+     "ja": "はい、どうぞ。"
+    }
+   ],
+   "kw": "ティッシュ 紙"
+  },
+  {
+   "id": "food-32",
+   "cat": "food",
+   "who": "you",
+   "en": "We've been waiting for a while. Is our food coming soon?",
+   "ja": "しばらく待っています。料理はもうすぐ来ますか？",
+   "scene": "食事中",
+   "replies": [
+    {
+     "en": "Let me check with the kitchen.",
+     "ja": "厨房に確認しますね。"
+    }
+   ],
+   "kw": "遅い まだ 来ない"
+  },
+  {
+   "id": "food-33",
+   "cat": "food",
+   "who": "you",
+   "en": "This is a little cold. Could you warm it up?",
+   "ja": "少し冷めています。温めてもらえますか？",
+   "scene": "食事中",
+   "replies": [
+    {
+     "en": "I'm sorry. Right away.",
+     "ja": "すみません。すぐに。"
+    }
+   ],
+   "kw": "冷たい ぬるい"
+  },
+  {
+   "id": "food-34",
+   "cat": "food",
+   "who": "you",
+   "en": "Could we get this to go?",
+   "ja": "これを持ち帰りにできますか？",
+   "scene": "食べきれないとき",
+   "replies": [
+    {
+     "en": "I'll grab you a box.",
+     "ja": "箱をお持ちします。"
+    }
+   ],
+   "kw": "テイクアウト 残り 包む"
+  },
+  {
+   "id": "food-35",
+   "cat": "food",
+   "who": "you",
+   "en": "We're full, but it was delicious.",
+   "ja": "おなかいっぱいですが、とてもおいしかったです。",
+   "scene": "食事の終わり",
+   "replies": [
+    {
+     "en": "I'm glad you liked it!",
+     "ja": "気に入ってもらえてよかった！"
+    }
+   ],
+   "kw": "満腹 ごちそうさま"
+  },
+  {
+   "id": "food-36",
+   "cat": "food",
+   "who": "you",
+   "en": "I think there's a mistake on the bill.",
+   "ja": "お会計が間違っていると思います。",
+   "scene": "会計",
+   "replies": [
+    {
+     "en": "Let me take a look.",
+     "ja": "確認しますね。"
+    }
+   ],
+   "kw": "間違い 請求 違う"
+  },
+  {
+   "id": "food-37",
+   "cat": "food",
+   "who": "you",
+   "en": "What time is your last order?",
+   "ja": "ラストオーダーは何時ですか？",
+   "scene": "入店・予約",
+   "replies": [
+    {
+     "en": "The kitchen closes at nine.",
+     "ja": "厨房は9時に閉まります。"
+    }
+   ],
+   "kw": "閉店 何時まで"
+  },
+  {
+   "id": "food-38",
+   "cat": "food",
+   "who": "you",
+   "en": "I'd like to make a reservation for two tonight.",
+   "ja": "今夜2人で予約したいです。",
+   "scene": "予約",
+   "replies": [
+    {
+     "en": "What time would you like?",
+     "ja": "何時がよろしいですか？"
+    }
+   ],
+   "kw": "予約 席"
   }
  ]
 }

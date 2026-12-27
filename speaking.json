@@ -1,0 +1,1270 @@
+{
+ "version": 1,
+ "patterns": [
+  {
+   "ja": "〜をもらえますか？",
+   "en": "Could we get {}, please?",
+   "jaT": "{}をもらえますか？",
+   "note": "何かを頼む。いちばん使える形",
+   "slots": [
+    {
+     "ja": "水",
+     "en": "some water"
+    },
+    {
+     "ja": "お湯",
+     "en": "some hot water"
+    },
+    {
+     "ja": "タオルをあと2枚",
+     "en": "two more towels"
+    },
+    {
+     "ja": "毛布をもう1枚",
+     "en": "another blanket"
+    },
+    {
+     "ja": "袋",
+     "en": "a bag"
+    },
+    {
+     "ja": "レシート",
+     "en": "a receipt"
+    },
+    {
+     "ja": "お会計",
+     "en": "the bill"
+    },
+    {
+     "ja": "取り皿",
+     "en": "an extra plate"
+    },
+    {
+     "ja": "持ち帰り用の箱",
+     "en": "a box to go"
+    },
+    {
+     "ja": "フォーク",
+     "en": "a fork"
+    },
+    {
+     "ja": "塩",
+     "en": "some salt"
+    },
+    {
+     "ja": "メニュー",
+     "en": "a menu"
+    }
+   ]
+  },
+  {
+   "ja": "〜はありますか？",
+   "en": "Do you have {}?",
+   "jaT": "{}はありますか？",
+   "note": "店やフロントで、あるか聞く",
+   "slots": [
+    {
+     "ja": "もっと小さいサイズ",
+     "en": "a smaller size"
+    },
+    {
+     "ja": "もっと大きいサイズ",
+     "en": "a bigger size"
+    },
+    {
+     "ja": "ほかの色",
+     "en": "any other colours"
+    },
+    {
+     "ja": "もっと安いもの",
+     "en": "anything cheaper"
+    },
+    {
+     "ja": "カイロ",
+     "en": "any hand warmers"
+    },
+    {
+     "ja": "厚い靴下",
+     "en": "any thick socks"
+    },
+    {
+     "ja": "絵はがき",
+     "en": "any postcards"
+    },
+    {
+     "ja": "充電器",
+     "en": "a phone charger"
+    },
+    {
+     "ja": "日本語のメニュー",
+     "en": "a menu in Japanese"
+    },
+    {
+     "ja": "今夜の空席",
+     "en": "a table for tonight"
+    }
+   ]
+  },
+  {
+   "ja": "〜してもいいですか？",
+   "en": "Can we {}?",
+   "jaT": "{}もいいですか？",
+   "note": "許可をもらう",
+   "slots": [
+    {
+     "ja": "ここに座って",
+     "en": "sit here"
+    },
+    {
+     "ja": "写真を撮って",
+     "en": "take pictures here"
+    },
+    {
+     "ja": "これを試着して",
+     "en": "try this on"
+    },
+    {
+     "ja": "荷物をここに置いて",
+     "en": "leave our bags here"
+    },
+    {
+     "ja": "中で待って",
+     "en": "wait inside"
+    },
+    {
+     "ja": "カードで払って",
+     "en": "pay by card"
+    },
+    {
+     "ja": "2人で分けて",
+     "en": "share this"
+    },
+    {
+     "ja": "あとで払って",
+     "en": "pay later"
+    }
+   ]
+  },
+  {
+   "ja": "〜していただけますか？",
+   "en": "Could you {}, please?",
+   "jaT": "{}いただけますか？",
+   "note": "相手に何かしてもらう",
+   "slots": [
+    {
+     "ja": "もう一度言って",
+     "en": "say that again"
+    },
+    {
+     "ja": "ゆっくり話して",
+     "en": "speak more slowly"
+    },
+    {
+     "ja": "書いて",
+     "en": "write it down"
+    },
+    {
+     "ja": "タクシーを呼んで",
+     "en": "call a taxi for us"
+    },
+    {
+     "ja": "写真を撮って",
+     "en": "take our picture"
+    },
+    {
+     "ja": "これを包んで",
+     "en": "wrap this"
+    },
+    {
+     "ja": "これを温めて",
+     "en": "warm this up"
+    },
+    {
+     "ja": "手伝って",
+     "en": "help us"
+    },
+    {
+     "ja": "住所を見せて",
+     "en": "show me the address"
+    },
+    {
+     "ja": "部屋を確認して",
+     "en": "check our room"
+    }
+   ]
+  },
+  {
+   "ja": "〜はどこですか？",
+   "en": "Where is {}?",
+   "jaT": "{}はどこですか？",
+   "note": "場所を聞く",
+   "slots": [
+    {
+     "ja": "お手洗い",
+     "en": "the washroom"
+    },
+    {
+     "ja": "エレベーター",
+     "en": "the elevator"
+    },
+    {
+     "ja": "レジ",
+     "en": "the checkout"
+    },
+    {
+     "ja": "試着室",
+     "en": "the fitting room"
+    },
+    {
+     "ja": "入口",
+     "en": "the entrance"
+    },
+    {
+     "ja": "いちばん近い薬局",
+     "en": "the nearest pharmacy"
+    },
+    {
+     "ja": "バス停",
+     "en": "the bus stop"
+    },
+    {
+     "ja": "朝食の会場",
+     "en": "the breakfast room"
+    }
+   ]
+  },
+  {
+   "ja": "〜を探しています",
+   "en": "I'm looking for {}.",
+   "jaT": "{}を探しています。",
+   "note": "店員さんに声をかけられたとき",
+   "slots": [
+    {
+     "ja": "お土産",
+     "en": "a gift"
+    },
+    {
+     "ja": "手袋",
+     "en": "gloves"
+    },
+    {
+     "ja": "暖かい帽子",
+     "en": "a warm hat"
+    },
+    {
+     "ja": "メープルシロップ",
+     "en": "maple syrup"
+    },
+    {
+     "ja": "リップクリーム",
+     "en": "lip balm"
+    },
+    {
+     "ja": "風邪薬",
+     "en": "cold medicine"
+    },
+    {
+     "ja": "両親へのプレゼント",
+     "en": "something for my parents"
+    },
+    {
+     "ja": "小さくて軽いもの",
+     "en": "something small and light"
+    }
+   ]
+  },
+  {
+   "ja": "〜が動きません・使えません",
+   "en": "{} isn't working.",
+   "jaT": "{}が動きません（使えません）。",
+   "note": "部屋や機械のトラブル",
+   "slots": [
+    {
+     "ja": "暖房",
+     "en": "The heater"
+    },
+    {
+     "ja": "シャワー",
+     "en": "The shower"
+    },
+    {
+     "ja": "Wi-Fi",
+     "en": "The Wi-Fi"
+    },
+    {
+     "ja": "カードキー",
+     "en": "Our key card"
+    },
+    {
+     "ja": "テレビ",
+     "en": "The TV"
+    },
+    {
+     "ja": "電気",
+     "en": "The light"
+    },
+    {
+     "ja": "ケトル",
+     "en": "The kettle"
+    },
+    {
+     "ja": "この機械",
+     "en": "This machine"
+    }
+   ]
+  },
+  {
+   "ja": "〜したいです",
+   "en": "We'd like to {}.",
+   "jaT": "{}たいです。",
+   "note": "希望を伝える",
+   "slots": [
+    {
+     "ja": "チェックインし",
+     "en": "check in"
+    },
+    {
+     "ja": "チェックアウトし",
+     "en": "check out"
+    },
+    {
+     "ja": "予約し",
+     "en": "make a reservation"
+    },
+    {
+     "ja": "部屋を替え",
+     "en": "change rooms"
+    },
+    {
+     "ja": "これを返品し",
+     "en": "return this"
+    },
+    {
+     "ja": "もう1泊し",
+     "en": "stay one more night"
+    },
+    {
+     "ja": "荷物を受け取り",
+     "en": "pick up our bags"
+    },
+    {
+     "ja": "注文し",
+     "en": "order"
+    }
+   ]
+  },
+  {
+   "ja": "〜抜きでお願いします",
+   "en": "No {}, please.",
+   "jaT": "{}抜きでお願いします。",
+   "note": "食べ物・飲み物の注文",
+   "slots": [
+    {
+     "ja": "玉ねぎ",
+     "en": "onions"
+    },
+    {
+     "ja": "氷",
+     "en": "ice"
+    },
+    {
+     "ja": "砂糖",
+     "en": "sugar"
+    },
+    {
+     "ja": "マヨネーズ",
+     "en": "mayo"
+    },
+    {
+     "ja": "チーズ",
+     "en": "cheese"
+    },
+    {
+     "ja": "ピクルス",
+     "en": "pickles"
+    }
+   ]
+  }
+ ],
+ "talks": [
+  {
+   "id": "talk-01",
+   "cat": "hotel",
+   "title": "早く着いた。荷物を預けたい",
+   "place": "ホテルのフロント",
+   "turns": [
+    {
+     "them": {
+      "en": "Hi, welcome! Are you checking in?",
+      "ja": "こんにちは、ようこそ！チェックインですか？"
+     },
+     "goal": "予約の名前を伝える",
+     "you": [
+      {
+       "en": "Yes. We have a reservation under Mori.",
+       "ja": "はい。モリで予約しています。"
+      },
+      {
+       "en": "Hi, it's under Mori, for two.",
+       "ja": "こんにちは、モリで2名です。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "I'm sorry, your room isn't ready yet. It'll be about two hours.",
+      "ja": "すみません、お部屋がまだ準備できていません。2時間くらいかかります。"
+     },
+     "goal": "荷物を預けられるか聞く",
+     "you": [
+      {
+       "en": "Can we leave our bags here?",
+       "ja": "ここに荷物を預けられますか？"
+      },
+      {
+       "en": "Could you hold our bags until then?",
+       "ja": "それまで荷物を預かってもらえますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Of course. How many bags do you have?",
+      "ja": "もちろんです。いくつありますか？"
+     },
+     "goal": "2つ。1つは壊れ物が入っていると伝える",
+     "you": [
+      {
+       "en": "Two. This one has something fragile in it.",
+       "ja": "2つです。こちらは壊れ物が入っています。"
+      },
+      {
+       "en": "Two bags. Please be careful with this one.",
+       "ja": "2つです。こちらは気をつけてください。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Got it. Here's your ticket. Anything else I can help you with?",
+      "ja": "わかりました。こちらが引換券です。ほかに何かありますか？"
+     },
+     "goal": "待つ間に食事できる所を聞く",
+     "you": [
+      {
+       "en": "Is there a good place to eat near here?",
+       "ja": "この近くに食事できるいい所はありますか？"
+      },
+      {
+       "en": "Where can we get lunch around here?",
+       "ja": "このあたりで昼食はどこで食べられますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "There's a nice café two doors down. We'll call you when your room is ready.",
+      "ja": "2軒隣にいいカフェがありますよ。お部屋の準備ができたら電話しますね。"
+     },
+     "goal": "お礼を言い、時間を確認する",
+     "you": [
+      {
+       "en": "Thank you. So, around three?",
+       "ja": "ありがとう。3時ごろですね？"
+      },
+      {
+       "en": "Great, thanks. We'll be back at three.",
+       "ja": "わかりました、ありがとう。3時に戻ります。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-02",
+   "cat": "hotel",
+   "title": "部屋が寒い。暖房が効かない",
+   "place": "フロントに電話",
+   "turns": [
+    {
+     "them": {
+      "en": "Front desk, how can I help you?",
+      "ja": "フロントです。ご用件は？"
+     },
+     "goal": "部屋番号と、暖房が効かないことを伝える",
+     "you": [
+      {
+       "en": "Hi, this is room 305. The heater isn't working.",
+       "ja": "305号室です。暖房が効きません。"
+      },
+      {
+       "en": "Hi, I'm in room 305. Our room is really cold.",
+       "ja": "305号室です。部屋がとても寒いです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Oh no, I'm sorry. Did you try turning the dial on the wall?",
+      "ja": "それは申し訳ありません。壁のダイヤルは回してみましたか？"
+     },
+     "goal": "試したけれどだめだったと伝える",
+     "you": [
+      {
+       "en": "Yes, I tried, but nothing happened.",
+       "ja": "はい、試しましたが変わりませんでした。"
+      },
+      {
+       "en": "Yes, but it's still cold.",
+       "ja": "はい、でもまだ寒いです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Okay, I'll send someone up in about fifteen minutes. Is that all right?",
+      "ja": "では、15分ほどで係の者を行かせます。よろしいですか？"
+     },
+     "goal": "了承して、毛布も頼む",
+     "you": [
+      {
+       "en": "That's fine. Could we get an extra blanket, too?",
+       "ja": "大丈夫です。毛布も1枚もらえますか？"
+      },
+      {
+       "en": "Okay. Could you bring some blankets, too?",
+       "ja": "はい。毛布も持ってきてもらえますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Sure. If we can't fix it, would you like to change rooms?",
+      "ja": "はい。直らなければ、お部屋を替えましょうか？"
+     },
+     "goal": "替えてほしいと伝える",
+     "you": [
+      {
+       "en": "Yes, please. That would be great.",
+       "ja": "はい、お願いします。助かります。"
+      },
+      {
+       "en": "Yes, we'd like to change rooms.",
+       "ja": "はい、部屋を替えたいです。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-03",
+   "cat": "hotel",
+   "title": "フロントで足りないものを頼む",
+   "place": "ホテルのフロント",
+   "turns": [
+    {
+     "them": {
+      "en": "Hi there. What can I do for you?",
+      "ja": "こんにちは。どうされましたか？"
+     },
+     "goal": "タオル2枚と歯ブラシを頼む",
+     "you": [
+      {
+       "en": "Could we get two more towels and a toothbrush?",
+       "ja": "タオルをあと2枚と歯ブラシをもらえますか？"
+      },
+      {
+       "en": "We need two more towels and a toothbrush, please.",
+       "ja": "タオルをあと2枚と歯ブラシが必要です。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Sure. Should I send them up, or do you want to take them now?",
+      "ja": "はい。お部屋に届けましょうか、今持っていきますか？"
+     },
+     "goal": "今持っていくと伝える",
+     "you": [
+      {
+       "en": "We'll take them now, thanks.",
+       "ja": "今持っていきます、ありがとう。"
+      },
+      {
+       "en": "I can take them now.",
+       "ja": "今受け取れます。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Here you go. Is everything okay with the room?",
+      "ja": "はい、どうぞ。お部屋は問題ないですか？"
+     },
+     "goal": "部屋はいいが、Wi-Fiが遅いと伝える",
+     "you": [
+      {
+       "en": "The room is great, but the Wi-Fi is slow.",
+       "ja": "部屋はいいんですが、Wi-Fiが遅いです。"
+      },
+      {
+       "en": "Yes, but the Wi-Fi keeps cutting out.",
+       "ja": "はい、でもWi-Fiがよく切れます。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Try this other network. It's usually faster.",
+      "ja": "こちらの別のネットワークを試してください。たいてい速いです。"
+     },
+     "goal": "パスワードが同じか聞く",
+     "you": [
+      {
+       "en": "Thanks. Is it the same password?",
+       "ja": "ありがとう。パスワードは同じですか？"
+      },
+      {
+       "en": "What's the password for that one?",
+       "ja": "そちらのパスワードは何ですか？"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-04",
+   "cat": "hotel",
+   "title": "チェックアウトして空港へ",
+   "place": "ホテルのフロント",
+   "turns": [
+    {
+     "them": {
+      "en": "Good morning! Checking out?",
+      "ja": "おはようございます！チェックアウトですか？"
+     },
+     "goal": "チェックアウトをお願いし、鍵を返す",
+     "you": [
+      {
+       "en": "Yes, please. Here are our keys.",
+       "ja": "はい、お願いします。鍵です。"
+      },
+      {
+       "en": "Yes, room 305. Here you go.",
+       "ja": "はい、305号室です。どうぞ。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Thanks. How was your stay?",
+      "ja": "ありがとうございます。ご滞在はいかがでしたか？"
+     },
+     "goal": "よかったと、ひとこと感想を言う",
+     "you": [
+      {
+       "en": "It was great. Everyone was so kind.",
+       "ja": "とてもよかったです。みなさん親切でした。"
+      },
+      {
+       "en": "We loved it. The bed was really comfortable.",
+       "ja": "気に入りました。ベッドがとても快適でした。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "I'm glad to hear that. There's a charge of thirty dollars on your room.",
+      "ja": "それはよかったです。お部屋に30ドルの請求があります。"
+     },
+     "goal": "何の料金か聞く",
+     "you": [
+      {
+       "en": "What is that for?",
+       "ja": "それは何の料金ですか？"
+      },
+      {
+       "en": "Could you tell me what this charge is?",
+       "ja": "この料金が何か教えてもらえますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Oh, sorry, that's for another room. I'll take it off.",
+      "ja": "あ、すみません、別のお部屋の分でした。取り消します。"
+     },
+     "goal": "お礼を言い、空港までのタクシーを頼む",
+     "you": [
+      {
+       "en": "Thank you. Could you call a taxi to the airport?",
+       "ja": "ありがとう。空港までタクシーを呼んでもらえますか？"
+      },
+      {
+       "en": "No problem. Can you get us a taxi to the airport?",
+       "ja": "大丈夫です。空港までタクシーをお願いできますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Sure, it'll be here in ten minutes.",
+      "ja": "はい、10分で来ます。"
+     },
+     "goal": "中で待っていいか聞く",
+     "you": [
+      {
+       "en": "Can we wait inside?",
+       "ja": "中で待っていてもいいですか？"
+      },
+      {
+       "en": "Is it okay to wait here?",
+       "ja": "ここで待っても大丈夫ですか？"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-05",
+   "cat": "shopping",
+   "title": "お土産を相談しながら選ぶ",
+   "place": "お土産屋さん",
+   "turns": [
+    {
+     "them": {
+      "en": "Hi! Are you looking for anything special?",
+      "ja": "こんにちは！何か特別にお探しですか？"
+     },
+     "goal": "両親へのお土産を探していると伝える",
+     "you": [
+      {
+       "en": "Yes, I'm looking for a gift for my parents.",
+       "ja": "はい、両親へのお土産を探しています。"
+      },
+      {
+       "en": "We need a gift for our parents.",
+       "ja": "両親へのお土産が必要なんです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Nice! Do they like sweets, or something to keep?",
+      "ja": "いいですね！甘いものか、残るもの、どちらがお好きですか？"
+     },
+     "goal": "甘いものがいい、日本に持ち帰ると伝える",
+     "you": [
+      {
+       "en": "Something sweet. We're taking it back to Japan.",
+       "ja": "甘いものがいいです。日本に持って帰ります。"
+      },
+      {
+       "en": "Sweets, please. It has to last until we get home.",
+       "ja": "甘いもので。帰るまで日持ちするものがいいです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "These maple cookies are really popular.",
+      "ja": "このメープルクッキーがとても人気ですよ。"
+     },
+     "goal": "日持ちを聞く",
+     "you": [
+      {
+       "en": "How long do they keep?",
+       "ja": "どのくらい日持ちしますか？"
+      },
+      {
+       "en": "What's the best-before date?",
+       "ja": "賞味期限はいつですか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "About two months. They're twelve dollars a box, or three for thirty.",
+      "ja": "2か月くらいです。1箱12ドル、3箱で30ドルです。"
+     },
+     "goal": "3箱買うと伝える",
+     "you": [
+      {
+       "en": "Okay, I'll take three.",
+       "ja": "では3箱ください。"
+      },
+      {
+       "en": "Three boxes, please.",
+       "ja": "3箱お願いします。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Great. Do you want them gift-wrapped?",
+      "ja": "ありがとうございます。プレゼント用に包みますか？"
+     },
+     "goal": "1つだけ包んで、袋は別々にと頼む",
+     "you": [
+      {
+       "en": "Just one, please. And could I get separate bags?",
+       "ja": "1つだけお願いします。袋は別々にもらえますか？"
+      },
+      {
+       "en": "Only this one. Separate bags, please.",
+       "ja": "これだけで。袋は別々でお願いします。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-06",
+   "cat": "shopping",
+   "title": "服を試着して買う",
+   "place": "服のお店",
+   "turns": [
+    {
+     "them": {
+      "en": "Hi, can I help you find a size?",
+      "ja": "こんにちは、サイズをお探ししましょうか？"
+     },
+     "goal": "これのMサイズがあるか聞く",
+     "you": [
+      {
+       "en": "Do you have this in a medium?",
+       "ja": "これのMサイズはありますか？"
+      },
+      {
+       "en": "I'm looking for a medium in this one.",
+       "ja": "これのMを探しています。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Here you go. Do you want to try it on?",
+      "ja": "はい、どうぞ。試着されますか？"
+     },
+     "goal": "試着したい、試着室の場所を聞く",
+     "you": [
+      {
+       "en": "Yes, please. Where's the fitting room?",
+       "ja": "はい、お願いします。試着室はどこですか？"
+      },
+      {
+       "en": "Yes. Can I try it on now?",
+       "ja": "はい。今試着できますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Right over there. ... So, how does it fit?",
+      "ja": "すぐそこです。……どうですか、サイズは？"
+     },
+     "goal": "肩がきついので大きいサイズを頼む",
+     "you": [
+      {
+       "en": "It's tight in the shoulders. Can I try a large?",
+       "ja": "肩がきついです。Lを試せますか？"
+      },
+      {
+       "en": "It's a little small. Do you have a bigger one?",
+       "ja": "少し小さいです。もっと大きいのはありますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "We have a large, but only in navy.",
+      "ja": "Lはありますが、紺だけです。"
+     },
+     "goal": "紺でいい、見せてと伝える",
+     "you": [
+      {
+       "en": "Navy is fine. Can I see it?",
+       "ja": "紺で大丈夫です。見せてもらえますか？"
+      },
+      {
+       "en": "That's okay. I like navy.",
+       "ja": "いいですよ。紺は好きです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Here it is. That looks great on you!",
+      "ja": "こちらです。とてもお似合いですよ！"
+     },
+     "goal": "気に入った、買うと伝える",
+     "you": [
+      {
+       "en": "Thanks! I love it. I'll take it.",
+       "ja": "ありがとう！気に入りました。これにします。"
+      },
+      {
+       "en": "Thank you. I'll take this one.",
+       "ja": "ありがとう。これをください。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-07",
+   "cat": "shopping",
+   "title": "見るだけ・買わずに店を出る",
+   "place": "お店",
+   "turns": [
+    {
+     "them": {
+      "en": "Hey, how are you doing today?",
+      "ja": "こんにちは、調子はどうですか？"
+     },
+     "goal": "元気だと返し、見ているだけと伝える",
+     "you": [
+      {
+       "en": "Good, thanks. I'm just looking.",
+       "ja": "元気です、ありがとう。見ているだけです。"
+      },
+      {
+       "en": "I'm good, thank you. Just looking around.",
+       "ja": "元気です、ありがとう。見て回っているだけです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "No problem. Those jackets just came in. They're really warm.",
+      "ja": "どうぞ。そのジャケットは入ったばかりで、とても暖かいですよ。"
+     },
+     "goal": "すてきだと言って、値段を聞く",
+     "you": [
+      {
+       "en": "They look nice. How much are they?",
+       "ja": "すてきですね。いくらですか？"
+      },
+      {
+       "en": "Oh, nice. What's the price?",
+       "ja": "いいですね。値段は？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "This one's four hundred, plus tax.",
+      "ja": "こちらは400ドル、税別です。"
+     },
+     "goal": "予算オーバーだとやわらかく伝える",
+     "you": [
+      {
+       "en": "That's a little over our budget.",
+       "ja": "少し予算オーバーです。"
+      },
+      {
+       "en": "Hmm, that's more than I wanted to spend.",
+       "ja": "うーん、思っていたより高いです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "I understand. We have some on sale in the back.",
+      "ja": "わかります。奥にセール品もありますよ。"
+     },
+     "goal": "考えてまた来ると伝える",
+     "you": [
+      {
+       "en": "Thanks. I'll think about it and come back.",
+       "ja": "ありがとう。考えてまた来ます。"
+      },
+      {
+       "en": "Thank you. Maybe later.",
+       "ja": "ありがとう。またあとで。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-08",
+   "cat": "shopping",
+   "title": "レジで聞かれることに答える",
+   "place": "スーパー・コンビニ",
+   "turns": [
+    {
+     "them": {
+      "en": "Hi there. Did you find everything okay?",
+      "ja": "こんにちは。お探しのものは見つかりましたか？"
+     },
+     "goal": "見つからなかったものを聞く",
+     "you": [
+      {
+       "en": "Almost. Where can I find hand cream?",
+       "ja": "だいたいは。ハンドクリームはどこですか？"
+      },
+      {
+       "en": "Actually, I couldn't find the hand cream.",
+       "ja": "実はハンドクリームが見つかりませんでした。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Aisle three, by the shampoo. Go ahead, I'll wait.",
+      "ja": "3番通路のシャンプーの横です。どうぞ、待っていますよ。"
+     },
+     "goal": "お礼を言い、すぐ戻ると伝える",
+     "you": [
+      {
+       "en": "Thanks. I'll be right back.",
+       "ja": "ありがとう。すぐ戻ります。"
+      },
+      {
+       "en": "Thank you. Just a second.",
+       "ja": "ありがとう。ちょっと待ってください。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Do you have a points card?",
+      "ja": "ポイントカードはお持ちですか？"
+     },
+     "goal": "ない、袋を1つほしいと伝える",
+     "you": [
+      {
+       "en": "No, I don't. Could I get a bag, please?",
+       "ja": "いいえ、ありません。袋を1つもらえますか？"
+      },
+      {
+       "en": "No. One bag, please.",
+       "ja": "いいえ。袋を1つお願いします。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Sure. Your total is thirty-one fifty.",
+      "ja": "はい。合計31ドル50セントです。"
+     },
+     "goal": "カードで払うと伝える",
+     "you": [
+      {
+       "en": "I'll pay by card.",
+       "ja": "カードで払います。"
+      },
+      {
+       "en": "Can I tap my card?",
+       "ja": "カードをタッチしていいですか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "It says declined. Do you want to try it again?",
+      "ja": "エラーになりました。もう一度試しますか？"
+     },
+     "goal": "別のカードで払うと伝える",
+     "you": [
+      {
+       "en": "Let me try another card.",
+       "ja": "別のカードを試します。"
+      },
+      {
+       "en": "Can I use this one instead?",
+       "ja": "代わりにこれを使えますか？"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-09",
+   "cat": "food",
+   "title": "注文を細かく伝える",
+   "place": "レストラン",
+   "turns": [
+    {
+     "them": {
+      "en": "Hi, are you two ready to order?",
+      "ja": "こんにちは、ご注文はお決まりですか？"
+     },
+     "goal": "おすすめを聞く",
+     "you": [
+      {
+       "en": "Almost. What do you recommend?",
+       "ja": "もう少しです。おすすめは何ですか？"
+      },
+      {
+       "en": "What's good here?",
+       "ja": "ここは何がおいしいですか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "The bison burger is our most popular. It's pretty big, though.",
+      "ja": "バイソンバーガーが一番人気です。ただ、かなり大きいですよ。"
+     },
+     "goal": "2人で分けたいと伝える",
+     "you": [
+      {
+       "en": "Could we share one?",
+       "ja": "1つを2人で分けてもいいですか？"
+      },
+      {
+       "en": "We'd like to split it.",
+       "ja": "2人で分けたいです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Sure. Everything on it?",
+      "ja": "もちろん。具は全部入れますか？"
+     },
+     "goal": "玉ねぎ抜き、ソースは別でと頼む",
+     "you": [
+      {
+       "en": "No onions, please. And the sauce on the side.",
+       "ja": "玉ねぎ抜きで。ソースは別にしてください。"
+      },
+      {
+       "en": "Could I get it without onions?",
+       "ja": "玉ねぎ抜きにできますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "You got it. Fries or salad?",
+      "ja": "わかりました。ポテトとサラダ、どちらに？"
+     },
+     "goal": "サラダと、スープも1つ頼む",
+     "you": [
+      {
+       "en": "Salad, please. And one soup.",
+       "ja": "サラダで。スープも1つお願いします。"
+      },
+      {
+       "en": "I'll have the salad. Could we add a soup?",
+       "ja": "サラダにします。スープも追加できますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Anything to drink?",
+      "ja": "お飲み物は？"
+     },
+     "goal": "水だけでいいと伝える",
+     "you": [
+      {
+       "en": "Just water, thanks.",
+       "ja": "水だけで大丈夫です。"
+      },
+      {
+       "en": "Tap water is fine, thank you.",
+       "ja": "普通の水で大丈夫です、ありがとう。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-10",
+   "cat": "food",
+   "title": "料理が違う・会計する",
+   "place": "レストラン",
+   "turns": [
+    {
+     "them": {
+      "en": "Here you go, the chicken soup. Enjoy!",
+      "ja": "はい、チキンスープです。ごゆっくり！"
+     },
+     "goal": "注文したものと違うと伝える",
+     "you": [
+      {
+       "en": "Sorry, I think I ordered the fish soup.",
+       "ja": "すみません、魚のスープを頼んだと思います。"
+      },
+      {
+       "en": "Excuse me, this isn't what we ordered.",
+       "ja": "すみません、注文したものと違います。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Oh, my mistake! I'll bring the right one.",
+      "ja": "失礼しました！正しいものをお持ちします。"
+     },
+     "goal": "急がなくていいと返す",
+     "you": [
+      {
+       "en": "No problem. Take your time.",
+       "ja": "大丈夫です。ごゆっくり。"
+      },
+      {
+       "en": "That's okay, thank you.",
+       "ja": "大丈夫です、ありがとう。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "How was everything? Any room for dessert?",
+      "ja": "いかがでしたか？デザートは入りますか？"
+     },
+     "goal": "おいしかった、満腹だと伝える",
+     "you": [
+      {
+       "en": "It was delicious, but we're full.",
+       "ja": "おいしかったです、でもおなかいっぱいです。"
+      },
+      {
+       "en": "So good! No dessert for us, thanks.",
+       "ja": "とてもおいしかった！デザートは大丈夫です。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Do you want a box for that?",
+      "ja": "それを入れる箱は要りますか？"
+     },
+     "goal": "箱とお会計を頼む",
+     "you": [
+      {
+       "en": "Yes, please. And could we get the bill?",
+       "ja": "はい、お願いします。お会計もいいですか？"
+      },
+      {
+       "en": "Yes, and the bill, please.",
+       "ja": "はい、あとお会計をお願いします。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Together or separate?",
+      "ja": "ご一緒ですか、別々ですか？"
+     },
+     "goal": "一緒に、カードでと伝える",
+     "you": [
+      {
+       "en": "Together, please. By card.",
+       "ja": "一緒で。カードでお願いします。"
+      },
+      {
+       "en": "Together. Can we pay by card?",
+       "ja": "一緒で。カードで払えますか？"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
