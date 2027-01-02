@@ -1671,6 +1671,361 @@
      ]
     }
    ]
+  },
+  {
+   "id": "talk-15",
+   "cat": "hotel",
+   "title": "早く着いて荷物を預ける（NY）",
+   "place": "ニューヨークのホテル",
+   "turns": [
+    {
+     "them": {
+      "en": "Hi, welcome. Checking in?",
+      "ja": "こんにちは、ようこそ。チェックインですか？"
+     },
+     "goal": "早く着いたので荷物を預けたいと伝える",
+     "you": [
+      {
+       "en": "We're a few hours early. Could you hold our bags?",
+       "ja": "数時間早く着きました。荷物を預かってもらえますか？"
+      },
+      {
+       "en": "Hi, we're early. Can we leave our bags?",
+       "ja": "早く着きました。荷物を置いていけますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Sure. What's the last name?",
+      "ja": "はい。名字は？"
+     },
+     "goal": "名字を伝え、チェックインの時間を聞く",
+     "you": [
+      {
+       "en": "It's Mori. What time can we check in?",
+       "ja": "モリです。何時にチェックインできますか？"
+      },
+      {
+       "en": "Mori. When will the room be ready?",
+       "ja": "モリです。部屋はいつ準備できますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Four o'clock. I can text you if it's ready sooner.",
+      "ja": "4時です。早く準備できたらメッセージしますよ。"
+     },
+     "goal": "お願いし、静かな部屋を頼む",
+     "you": [
+      {
+       "en": "Yes, please. Could we have a quiet room?",
+       "ja": "はい、お願いします。静かな部屋にできますか？"
+      },
+      {
+       "en": "That would be great. A high floor, if possible.",
+       "ja": "助かります。できれば高い階で。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "I'll make a note. Here's your bag ticket.",
+      "ja": "メモしておきます。荷物の引換券です。"
+     },
+     "goal": "近くで昼食におすすめの店を聞く",
+     "you": [
+      {
+       "en": "Thanks. Where's a good place for lunch?",
+       "ja": "ありがとう。昼食にいい店はどこですか？"
+      },
+      {
+       "en": "Thank you. Is there good pizza near here?",
+       "ja": "ありがとう。近くにおいしいピザはありますか？"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-16",
+   "cat": "food",
+   "title": "ジャズクラブで過ごす",
+   "place": "ジャズクラブ",
+   "turns": [
+    {
+     "them": {
+      "en": "Good evening. Do you have tickets?",
+      "ja": "こんばんは。チケットはお持ちですか？"
+     },
+     "goal": "10時半の公演、2名だと伝える",
+     "you": [
+      {
+       "en": "Yes, two for the ten-thirty show.",
+       "ja": "はい、10時半の公演に2名です。"
+      },
+      {
+       "en": "Yes. Here are our tickets.",
+       "ja": "はい。チケットです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Perfect. This way. Is this table okay?",
+      "ja": "どうぞこちらへ。この席でいいですか？"
+     },
+     "goal": "もう少しステージの近くがいいと頼む",
+     "you": [
+      {
+       "en": "Could we sit a little closer to the stage?",
+       "ja": "もう少しステージの近くに座れますか？"
+      },
+      {
+       "en": "It's fine, but is there anything closer?",
+       "ja": "いいですが、もっと近い席はありますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Sure, how about here? There's a twenty-dollar minimum each.",
+      "ja": "では、こちらは？お一人20ドル以上のご注文をお願いします。"
+     },
+     "goal": "わかったと言い、ノンアルコールがあるか聞く",
+     "you": [
+      {
+       "en": "That's fine. Do you have anything without alcohol?",
+       "ja": "大丈夫です。アルコールなしのものはありますか？"
+      },
+      {
+       "en": "Okay. Could we see the menu?",
+       "ja": "はい。メニューを見せてもらえますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Of course. We have mocktails, and the fries are great.",
+      "ja": "もちろん。ノンアルのカクテルがあって、ポテトもおいしいですよ。"
+     },
+     "goal": "飲み物2つとポテトを頼む",
+     "you": [
+      {
+       "en": "Two mocktails and the fries, please.",
+       "ja": "ノンアルカクテル2つとポテトをお願いします。"
+      },
+      {
+       "en": "We'll have two of those and share the fries.",
+       "ja": "それを2つと、ポテトを分けます。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "How was the show? Ready for the check?",
+      "ja": "ショーはどうでしたか？お会計にしますか？"
+     },
+     "goal": "最高だったと言い、会計とチップについて聞く",
+     "you": [
+      {
+       "en": "It was amazing! Is the tip included?",
+       "ja": "最高でした！チップは含まれていますか？"
+      },
+      {
+       "en": "We loved it. Yes, the check, please.",
+       "ja": "とてもよかったです。はい、お会計をお願いします。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-17",
+   "cat": "sights",
+   "title": "美術館で2時間だけ見る",
+   "place": "ニューヨークの美術館",
+   "turns": [
+    {
+     "them": {
+      "en": "Hi, do you need tickets?",
+      "ja": "こんにちは、チケットは必要ですか？"
+     },
+     "goal": "もう持っている、入口を聞く",
+     "you": [
+      {
+       "en": "We already have tickets. Where do we go in?",
+       "ja": "もう持っています。どこから入りますか？"
+      },
+      {
+       "en": "No, we have them here. Is this the entrance?",
+       "ja": "いいえ、持っています。ここが入口ですか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Right through there. I need to check your bag first.",
+      "ja": "あそこからどうぞ。先にかばんを確認しますね。"
+     },
+     "goal": "どうぞと言い、コートを預ける場所を聞く",
+     "you": [
+      {
+       "en": "Sure, go ahead. Where can we leave our coats?",
+       "ja": "どうぞ。コートはどこに預けられますか？"
+      },
+      {
+       "en": "Here you go. Is there a coat check?",
+       "ja": "どうぞ。クロークはありますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Just to your left. Would you like a map?",
+      "ja": "すぐ左です。地図は要りますか？"
+     },
+     "goal": "2時間しかない、おすすめを聞く",
+     "you": [
+      {
+       "en": "Yes, please. We only have two hours. What should we see?",
+       "ja": "はい。2時間しかないんです。何を見ればいいですか？"
+      },
+      {
+       "en": "Thanks. What's the must-see here?",
+       "ja": "ありがとう。絶対見るべきものは何ですか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "The Egyptian temple, and then the paintings on the second floor.",
+      "ja": "エジプトの神殿と、2階の絵ですね。"
+     },
+     "goal": "写真を撮ってよいか聞く",
+     "you": [
+      {
+       "en": "Great. Can we take pictures?",
+       "ja": "いいですね。写真は撮れますか？"
+      },
+      {
+       "en": "Is it okay to take photos in there?",
+       "ja": "中で写真を撮っても大丈夫ですか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Yes, just no flash. Enjoy!",
+      "ja": "はい、フラッシュだけなしで。楽しんで！"
+     },
+     "goal": "お礼を言う",
+     "you": [
+      {
+       "en": "Thank you so much. Have a good day!",
+       "ja": "本当にありがとう。よい一日を！"
+      },
+      {
+       "en": "Thanks for your help!",
+       "ja": "助かりました！"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-18",
+   "cat": "airport",
+   "title": "帰国便にチェックインする",
+   "place": "空港のカウンター",
+   "turns": [
+    {
+     "them": {
+      "en": "Hi, where are you flying today?",
+      "ja": "こんにちは、今日はどちらまで？"
+     },
+     "goal": "ソウルまで、2人一緒だと伝える",
+     "you": [
+      {
+       "en": "To Seoul. We're together.",
+       "ja": "ソウルまでです。2人一緒です。"
+      },
+      {
+       "en": "Seoul, please. Here are our passports.",
+       "ja": "ソウルです。パスポートです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "How many bags are you checking?",
+      "ja": "お預けの荷物はいくつですか？"
+     },
+     "goal": "2つ、重さが大丈夫か聞く",
+     "you": [
+      {
+       "en": "Two. Are they under the limit?",
+       "ja": "2つです。制限内ですか？"
+      },
+      {
+       "en": "Two bags. I hope they're not too heavy.",
+       "ja": "2つです。重すぎないといいんですが。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "This one is two pounds over.",
+      "ja": "こちらは2ポンドオーバーです。"
+     },
+     "goal": "中身を別のかばんに移していいか聞く",
+     "you": [
+      {
+       "en": "Can we move some things to the other bag?",
+       "ja": "もう1つのかばんに少し移してもいいですか？"
+      },
+      {
+       "en": "Okay. Give us a minute to move some things.",
+       "ja": "はい。少し移すので、ちょっと待ってください。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Sure, take your time. ... Perfect. Would you like a window or an aisle seat?",
+      "ja": "どうぞ、ごゆっくり。……大丈夫です。窓側と通路側、どちらがいいですか？"
+     },
+     "goal": "隣同士で、通路側を頼む",
+     "you": [
+      {
+       "en": "An aisle seat, please. And we'd like to sit together.",
+       "ja": "通路側で。隣同士で座りたいです。"
+      },
+      {
+       "en": "Two together, please. One on the aisle.",
+       "ja": "2人並びで。1人は通路側で。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "You're all set. Boarding starts at ten-thirty.",
+      "ja": "これで完了です。搭乗は10時半からです。"
+     },
+     "goal": "ゲートの番号を聞く",
+     "you": [
+      {
+       "en": "Thank you. Which gate is it?",
+       "ja": "ありがとう。何番ゲートですか？"
+      },
+      {
+       "en": "Ten-thirty. Got it. Where's our gate?",
+       "ja": "10時半ですね。ゲートはどこですか？"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

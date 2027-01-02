@@ -5229,91 +5229,644 @@
     }
    ],
    "note": "plans ＝ 予定。"
+  },
+  {
+   "id": "transport-21",
+   "cat": "transport",
+   "who": "you",
+   "en": "Which train goes to New York Penn Station?",
+   "ja": "ニューヨークのペン駅へ行く電車はどれですか？",
+   "scene": "ニューアーク空港・電車",
+   "replies": [
+    {
+     "en": "Track 1. Make sure it says New York.",
+     "ja": "1番線です。New Yorkと書いてあるか確認して。"
+    }
+   ],
+   "note": "Newark Penn Station という似た名前の駅が途中にある。New York まで乗る。",
+   "kw": "ペンステーション 行き方 空港"
+  },
+  {
+   "id": "transport-22",
+   "cat": "transport",
+   "who": "you",
+   "en": "Is this New York Penn Station or Newark Penn Station?",
+   "ja": "ここはニューヨークのペン駅ですか、ニューアークのペン駅ですか？",
+   "scene": "電車の中",
+   "replies": [
+    {
+     "en": "This is Newark. Stay on for New York.",
+     "ja": "ここはニューアークです。ニューヨークへは乗ったままで。"
+    }
+   ],
+   "note": "New York と Newark は音が似ている。降りる前に確認。",
+   "kw": "降りる駅 間違い"
+  },
+  {
+   "id": "transport-23",
+   "cat": "transport",
+   "who": "you",
+   "en": "Two tickets to New York Penn Station, please.",
+   "ja": "ニューヨークのペン駅まで2枚お願いします。",
+   "scene": "空港の駅",
+   "replies": [
+    {
+     "en": "One way or round trip?",
+     "ja": "片道ですか、往復ですか？"
+    }
+   ],
+   "note": "one way ＝ 片道、round trip ＝ 往復。",
+   "kw": "切符 買う"
+  },
+  {
+   "id": "transport-24",
+   "cat": "transport",
+   "who": "them",
+   "en": "Tickets, please. Hold on to this until you get off.",
+   "ja": "切符を拝見します。降りるまで持っていてください。",
+   "scene": "電車の車内",
+   "replies": [
+    {
+     "en": "Here you go.",
+     "ja": "はい、どうぞ。"
+    }
+   ],
+   "note": "hold on to 〜 ＝ 〜をなくさず持っている。"
+  },
+  {
+   "id": "transport-25",
+   "cat": "transport",
+   "who": "you",
+   "en": "Is there an elevator? We have big suitcases.",
+   "ja": "エレベーターはありますか？大きいスーツケースがあるんです。",
+   "scene": "駅",
+   "replies": [
+    {
+     "en": "Yes, at the end of the platform.",
+     "ja": "はい、ホームの端にあります。"
+    }
+   ],
+   "note": "階段だけの駅も多いので先に聞く。",
+   "kw": "階段 荷物"
+  },
+  {
+   "id": "transport-26",
+   "cat": "transport",
+   "who": "you",
+   "en": "Which exit is closest to Times Square?",
+   "ja": "タイムズスクエアにいちばん近い出口はどれですか？",
+   "scene": "駅",
+   "replies": [
+    {
+     "en": "Take the Seventh Avenue exit.",
+     "ja": "7番街の出口です。"
+    }
+   ],
+   "note": "closest to 〜 ＝ 〜にいちばん近い。",
+   "kw": "出口 どこ"
+  },
+  {
+   "id": "hotel-54",
+   "cat": "hotel",
+   "who": "you",
+   "en": "We're a few hours early. Could you hold our bags until check-in?",
+   "ja": "数時間早く着きました。チェックインまで荷物を預かってもらえますか？",
+   "scene": "ニューヨークのホテル",
+   "replies": [
+    {
+     "en": "Sure. Check-in starts at four.",
+     "ja": "はい。チェックインは4時からです。"
+    }
+   ],
+   "note": "a few hours early ＝ 数時間早い。",
+   "kw": "荷物預けたい 早い"
+  },
+  {
+   "id": "hotel-55",
+   "cat": "hotel",
+   "who": "them",
+   "en": "Would you like us to text you when your room is ready?",
+   "ja": "お部屋の準備ができたらメッセージでお知らせしましょうか？",
+   "scene": "ニューヨークのホテル",
+   "replies": [
+    {
+     "en": "Yes, please. Here's my number.",
+     "ja": "はい、お願いします。番号はこれです。"
+    },
+    {
+     "en": "That's okay, we'll come back.",
+     "ja": "大丈夫です、また来ます。"
+    }
+   ],
+   "note": "text ＝ 携帯にメッセージを送る。"
+  },
+  {
+   "id": "hotel-56",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Could we have a room on a high floor, away from the elevator?",
+   "ja": "高い階で、エレベーターから離れた部屋にできますか？",
+   "scene": "ニューヨークのホテル",
+   "replies": [
+    {
+     "en": "Let me see what I can do.",
+     "ja": "できるか確認しますね。"
+    }
+   ],
+   "note": "away from 〜 ＝ 〜から離れた。静かな部屋がほしいときに。",
+   "kw": "静か 上の階"
+  },
+  {
+   "id": "hotel-57",
+   "cat": "hotel",
+   "who": "you",
+   "en": "Is breakfast included in our booking?",
+   "ja": "予約に朝食は含まれていますか？",
+   "scene": "ニューヨークのホテル",
+   "replies": [
+    {
+     "en": "Yes, it's from seven on the second floor.",
+     "ja": "はい、7時から2階です。"
+    }
+   ],
+   "note": "included in 〜 ＝ 〜に含まれている。",
+   "kw": "朝ごはん 込み"
+  },
+  {
+   "id": "food-39",
+   "cat": "food",
+   "who": "you",
+   "en": "We have tickets for the ten-thirty show.",
+   "ja": "10時半の公演のチケットがあります。",
+   "scene": "ジャズクラブの入口",
+   "replies": [
+    {
+     "en": "Great. Can I scan them?",
+     "ja": "はい。読み取りますね。"
+    }
+   ],
+   "note": "the 時刻 show ＝ 〜時の公演。",
+   "kw": "予約 ライブ チケット"
+  },
+  {
+   "id": "food-40",
+   "cat": "food",
+   "who": "them",
+   "en": "There's a twenty-dollar minimum per person.",
+   "ja": "お一人20ドル以上のご注文をお願いしています。",
+   "scene": "ジャズクラブ",
+   "replies": [
+    {
+     "en": "So, food or drinks, right?",
+     "ja": "食べ物か飲み物ですね？"
+    },
+    {
+     "en": "Okay, no problem.",
+     "ja": "はい、大丈夫です。"
+    }
+   ],
+   "note": "minimum ＝ 最低注文額。チケット代とは別。"
+  },
+  {
+   "id": "food-41",
+   "cat": "food",
+   "who": "you",
+   "en": "Could we sit closer to the stage?",
+   "ja": "もう少しステージの近くに座れますか？",
+   "scene": "ジャズクラブ",
+   "replies": [
+    {
+     "en": "Let me see if anything is open.",
+     "ja": "空きがあるか見てみますね。"
+    }
+   ],
+   "note": "closer to 〜 ＝ もっと〜の近く。",
+   "kw": "前の席 見えにくい"
+  },
+  {
+   "id": "food-42",
+   "cat": "food",
+   "who": "you",
+   "en": "Do you have anything without alcohol?",
+   "ja": "アルコールなしのものはありますか？",
+   "scene": "バー・ジャズクラブ",
+   "replies": [
+    {
+     "en": "We have a few mocktails.",
+     "ja": "ノンアルコールのカクテルがあります。"
+    }
+   ],
+   "note": "mocktail ＝ ノンアルコールのカクテル。",
+   "kw": "ノンアル お酒 飲めない"
+  },
+  {
+   "id": "food-43",
+   "cat": "food",
+   "who": "them",
+   "en": "Can I see your ID, please?",
+   "ja": "身分証を見せてもらえますか？",
+   "scene": "お酒を頼んだとき",
+   "replies": [
+    {
+     "en": "Is a passport okay?",
+     "ja": "パスポートでもいいですか？"
+    }
+   ],
+   "note": "お酒の注文で年齢確認されることが多い。"
+  },
+  {
+   "id": "food-44",
+   "cat": "food",
+   "who": "you",
+   "en": "How do we order here?",
+   "ja": "ここはどうやって注文するんですか？",
+   "scene": "チェルシーマーケット",
+   "replies": [
+    {
+     "en": "Order here, then wait for your number.",
+     "ja": "ここで注文して、番号を待ってください。"
+    }
+   ],
+   "note": "店ごとに違うので、聞くのがいちばん早い。",
+   "kw": "注文 仕方"
+  },
+  {
+   "id": "food-45",
+   "cat": "food",
+   "who": "you",
+   "en": "One lobster roll and one clam chowder, please.",
+   "ja": "ロブスターロールを1つとクラムチャウダーを1つお願いします。",
+   "scene": "チェルシーマーケット",
+   "replies": [
+    {
+     "en": "Warm with butter, or cold with mayo?",
+     "ja": "温かいバター味と、冷たいマヨ味、どちらに？"
+    }
+   ],
+   "note": "ロブスターロールは温・冷を選ぶ店が多い。",
+   "kw": "エビ スープ 昼"
+  },
+  {
+   "id": "food-46",
+   "cat": "food",
+   "who": "you",
+   "en": "Could we get two slices of pepperoni, please?",
+   "ja": "ペパロニのピザを2切れもらえますか？",
+   "scene": "ピザ屋",
+   "replies": [
+    {
+     "en": "Want them heated up?",
+     "ja": "温めますか？"
+    }
+   ],
+   "note": "slice ＝ ピザ1切れ。丸ごと1枚は a pie。",
+   "kw": "ピザ 一切れ"
+  },
+  {
+   "id": "food-47",
+   "cat": "food",
+   "who": "you",
+   "en": "Could we split the steak between us?",
+   "ja": "ステーキを2人で分けてもいいですか？",
+   "scene": "ステーキハウス",
+   "replies": [
+    {
+     "en": "Sure, I'll have it cut for you.",
+     "ja": "はい、切り分けてお持ちします。"
+    }
+   ],
+   "note": "split ＝ 分ける。",
+   "kw": "シェア 量"
+  },
+  {
+   "id": "food-48",
+   "cat": "food",
+   "who": "you",
+   "en": "Is service included, or should we add a tip?",
+   "ja": "サービス料込みですか、それともチップを足しますか？",
+   "scene": "ニューヨークの会計",
+   "replies": [
+    {
+     "en": "It's not included.",
+     "ja": "含まれていません。"
+    }
+   ],
+   "note": "アメリカのレストランは18〜20%くらいが目安。",
+   "kw": "チップ いくら 会計"
+  },
+  {
+   "id": "sights-40",
+   "cat": "sights",
+   "who": "you",
+   "en": "We have tickets for nine-thirty. Is this the right line?",
+   "ja": "9時半のチケットがあります。列はここで合っていますか？",
+   "scene": "展望台の入口",
+   "replies": [
+    {
+     "en": "Yes, have your QR codes ready.",
+     "ja": "はい、QRコードを用意してください。"
+    }
+   ],
+   "note": "Is this the right 〜? ＝ 〜はこれで合っていますか？",
+   "kw": "並ぶ 予約 入口"
+  },
+  {
+   "id": "sights-41",
+   "cat": "sights",
+   "who": "them",
+   "en": "Please put these covers over your shoes.",
+   "ja": "靴の上にこのカバーを付けてください。",
+   "scene": "鏡張りの展望台",
+   "replies": [
+    {
+     "en": "Like this?",
+     "ja": "こうですか？"
+    }
+   ],
+   "note": "床が鏡の展望台で言われることがある。スカートだと下が映るので注意。"
+  },
+  {
+   "id": "sights-42",
+   "cat": "sights",
+   "who": "you",
+   "en": "Can we stay as long as we want?",
+   "ja": "好きなだけいてもいいですか？",
+   "scene": "展望台",
+   "replies": [
+    {
+     "en": "Yes, there's no time limit.",
+     "ja": "はい、時間制限はありません。"
+    }
+   ],
+   "note": "as long as we want ＝ 好きなだけ。",
+   "kw": "時間 制限"
+  },
+  {
+   "id": "sights-43",
+   "cat": "sights",
+   "who": "you",
+   "en": "Which side has the best view of the Empire State Building?",
+   "ja": "エンパイアステートビルがいちばんよく見えるのはどちら側ですか？",
+   "scene": "展望台",
+   "replies": [
+    {
+     "en": "The south side.",
+     "ja": "南側です。"
+    }
+   ],
+   "note": "view of 〜 ＝ 〜の眺め。",
+   "kw": "景色 写真 眺め"
+  },
+  {
+   "id": "sights-44",
+   "cat": "sights",
+   "who": "you",
+   "en": "Could you take one with the skyline behind us?",
+   "ja": "後ろに街並みを入れて1枚撮ってもらえますか？",
+   "scene": "展望台・写真を頼む",
+   "replies": [
+    {
+     "en": "Sure. Ready? One, two, three.",
+     "ja": "はい。いい？1、2、3。"
+    }
+   ],
+   "note": "skyline ＝ ビルが並ぶ街の輪郭。",
+   "kw": "撮影 写真 夜景"
+  },
+  {
+   "id": "sights-45",
+   "cat": "sights",
+   "who": "you",
+   "en": "We already have tickets. Where do we go in?",
+   "ja": "チケットはもう持っています。どこから入ればいいですか？",
+   "scene": "ニューヨークの美術館",
+   "replies": [
+    {
+     "en": "Go straight through, past the ticket desk.",
+     "ja": "売り場の先へまっすぐどうぞ。"
+    }
+   ],
+   "note": "already ＝ すでに。売り場の列に並ばなくて済む。",
+   "kw": "入口 並ばない"
+  },
+  {
+   "id": "sights-46",
+   "cat": "sights",
+   "who": "you",
+   "en": "We only have two hours. What should we see?",
+   "ja": "2時間しかありません。何を見ればいいですか？",
+   "scene": "ニューヨークの美術館",
+   "replies": [
+    {
+     "en": "Start with the Egyptian temple.",
+     "ja": "エジプトの神殿からどうぞ。"
+    }
+   ],
+   "note": "only have 〜 ＝ 〜しかない。",
+   "kw": "おすすめ 時間がない"
+  },
+  {
+   "id": "sights-47",
+   "cat": "sights",
+   "who": "you",
+   "en": "Where are the Van Goghs?",
+   "ja": "ゴッホの絵はどこですか？",
+   "scene": "ニューヨークの美術館",
+   "replies": [
+    {
+     "en": "Second floor, gallery 825.",
+     "ja": "2階の825展示室あたりです。"
+    }
+   ],
+   "note": "ゴッホは英語で「ヴァンゴー」に近い。展示室番号は当日の地図で確認。",
+   "kw": "絵 有名 ゴッホ"
+  },
+  {
+   "id": "sights-48",
+   "cat": "sights",
+   "who": "you",
+   "en": "How do we get out of here? We're a little lost.",
+   "ja": "ここからどうやって出ますか？少し迷いました。",
+   "scene": "美術館・大きな建物",
+   "replies": [
+    {
+     "en": "Follow the exit signs to the Great Hall.",
+     "ja": "出口の表示に沿って大広間へ。"
+    }
+   ],
+   "note": "get out of 〜 ＝ 〜から出る。",
+   "kw": "出口 迷った"
+  },
+  {
+   "id": "shopping-44",
+   "cat": "shopping",
+   "who": "you",
+   "en": "What's a good New York souvenir?",
+   "ja": "ニューヨークらしいお土産は何がいいですか？",
+   "scene": "お土産を選ぶ",
+   "replies": [
+    {
+     "en": "These tote bags are really popular.",
+     "ja": "このトートバッグが大人気です。"
+    }
+   ],
+   "note": "souvenir の発音は「スーヴェニア」。",
+   "kw": "おみやげ エコバッグ"
+  },
+  {
+   "id": "shopping-45",
+   "cat": "shopping",
+   "who": "you",
+   "en": "Is this the last one?",
+   "ja": "これが最後の1つですか？",
+   "scene": "買い物",
+   "replies": [
+    {
+     "en": "I can check if we have more.",
+     "ja": "ほかにもあるか見てきますね。"
+    }
+   ],
+   "note": "the last one ＝ 最後の1つ。",
+   "kw": "在庫 残り"
+  },
+  {
+   "id": "hotel-58",
+   "cat": "hotel",
+   "who": "you",
+   "en": "We're checking out. Could we leave our bags until this evening?",
+   "ja": "チェックアウトします。夕方まで荷物を預けてもいいですか？",
+   "scene": "ニューヨークのホテル",
+   "replies": [
+    {
+     "en": "Sure. When will you pick them up?",
+     "ja": "はい。いつ取りに来ますか？"
+    }
+   ],
+   "note": "this evening ＝ 今日の夕方・夜。",
+   "kw": "荷物預けたい 夜 最終日"
+  },
+  {
+   "id": "airport-26",
+   "cat": "airport",
+   "who": "you",
+   "en": "Which terminal is our flight?",
+   "ja": "私たちの便はどのターミナルですか？",
+   "scene": "空港へ向かう・空港",
+   "replies": [
+    {
+     "en": "Terminal B. Take the AirTrain.",
+     "ja": "Bターミナルです。エアトレインに乗ってください。"
+    }
+   ],
+   "note": "航空会社の名前を言うとすぐ調べてもらえる。",
+   "kw": "空港 行き方"
+  },
+  {
+   "id": "airport-27",
+   "cat": "airport",
+   "who": "you",
+   "en": "Could you check if our bag is under the limit?",
+   "ja": "かばんが重量制限内か確認してもらえますか？",
+   "scene": "帰国便のチェックイン",
+   "replies": [
+    {
+     "en": "It's two pounds over.",
+     "ja": "2ポンドオーバーです。"
+    }
+   ],
+   "note": "under the limit ＝ 制限内。1ポンドは約0.45kg。",
+   "kw": "重さ オーバー スーツケース"
+  },
+  {
+   "id": "airport-28",
+   "cat": "airport",
+   "who": "you",
+   "en": "Could we have an aisle seat, please?",
+   "ja": "通路側の席にしてもらえますか？",
+   "scene": "帰国便のチェックイン",
+   "replies": [
+    {
+     "en": "I have two together in row 30.",
+     "ja": "30列目に並びで2席あります。"
+    }
+   ],
+   "note": "aisle（アイル）＝ 通路、window ＝ 窓側。",
+   "kw": "座席 窓側 トイレ"
   }
  ],
  "set": {
-  "title": "荷物預け → 議事堂・博物館 → B&B",
+  "title": "ニューヨーク：到着 → 観光 → 帰国",
   "steps": [
    {
-    "title": "ホテルで荷物を預ける",
+    "title": "空港からホテルへ",
     "ids": [
-     "hotel-46",
-     "hotel-47",
-     "hotel-48",
-     "hotel-49",
-     "hotel-50",
-     "hotel-51",
-     "hotel-52",
-     "hotel-53",
-     "hotel-07"
+     "transport-21",
+     "transport-22",
+     "transport-23",
+     "transport-24",
+     "transport-25",
+     "transport-26",
+     "hotel-54",
+     "hotel-55",
+     "hotel-56",
+     "hotel-57",
+     "transport-13",
+     "transport-09"
     ]
    },
    {
-    "title": "議事堂・博物館",
+    "title": "ジャズクラブ・食事",
     "ids": [
-     "sights-22",
-     "sights-23",
-     "sights-24",
-     "sights-25",
-     "sights-26",
-     "sights-27",
-     "sights-28",
-     "sights-29",
-     "sights-30",
-     "sights-31",
-     "sights-32",
-     "sights-33",
-     "sights-34",
-     "sights-35",
-     "sights-36",
-     "sights-37",
-     "sights-38",
-     "sights-39"
+     "food-39",
+     "food-40",
+     "food-41",
+     "food-42",
+     "food-43",
+     "food-44",
+     "food-45",
+     "food-46",
+     "food-47",
+     "food-48",
+     "food-15",
+     "food-34"
     ]
    },
    {
-    "title": "B&B・ホストと話す",
+    "title": "観光・展望台・美術館",
     "ids": [
-     "bnb-01",
-     "bnb-02",
-     "bnb-03",
-     "bnb-04",
-     "bnb-05",
-     "bnb-06",
-     "bnb-07",
-     "bnb-08",
-     "bnb-09",
-     "bnb-10",
-     "bnb-11",
-     "bnb-12",
-     "bnb-13",
-     "bnb-14",
-     "bnb-15",
-     "bnb-16",
-     "bnb-17",
-     "bnb-18",
-     "bnb-19",
-     "bnb-20",
-     "bnb-21",
-     "bnb-22",
-     "bnb-23",
-     "bnb-24",
-     "bnb-25",
-     "bnb-26",
-     "bnb-27",
-     "bnb-28",
-     "bnb-29",
-     "bnb-30",
-     "bnb-31",
-     "bnb-32"
+     "sights-40",
+     "sights-41",
+     "sights-42",
+     "sights-43",
+     "sights-44",
+     "sights-45",
+     "sights-46",
+     "sights-47",
+     "sights-48",
+     "transport-18",
+     "sights-15",
+     "sights-32"
+    ]
+   },
+   {
+    "title": "最後の買い物・帰国",
+    "ids": [
+     "shopping-44",
+     "shopping-45",
+     "hotel-58",
+     "airport-26",
+     "airport-27",
+     "airport-28",
+     "hotel-07",
+     "shopping-37"
     ]
    }
   ],
   "talks": [
-   "talk-11",
-   "talk-12",
-   "talk-13",
-   "talk-14"
+   "talk-15",
+   "talk-16",
+   "talk-17",
+   "talk-18"
   ]
  }
 }
