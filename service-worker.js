@@ -1,5 +1,5 @@
 /* 教材やアプリを更新したら、VERSION の数字を1つ上げてください */
-const VERSION='v9';
+const VERSION='v10';
 const PREFIX='bobo-traveling-';
 const CACHE=PREFIX+VERSION;
 const CORE=['./','./index.html','./curriculum.json','./phrasebook.json','./speaking.json','./manifest.webmanifest'];
