@@ -6353,6 +6353,261 @@
    "scene": "機内アナウンス",
    "replies": [],
    "note": "turbulence ＝ 揺れ。返事は不要。シートベルトを締める。"
+  },
+  {
+   "id": "food-49",
+   "cat": "food",
+   "who": "them",
+   "en": "How is everything tasting?",
+   "ja": "お味はいかがですか？",
+   "scene": "夕食・味を聞かれる",
+   "replies": [
+    {
+     "en": "It's delicious, thank you.",
+     "ja": "おいしいです、ありがとう。"
+    },
+    {
+     "en": "Everything is great.",
+     "ja": "全部とてもおいしいです。"
+    }
+   ],
+   "note": "食事中の定番の質問。口に物があるときは、うなずいて親指を立てるだけでもOK。"
+  },
+  {
+   "id": "food-50",
+   "cat": "food",
+   "who": "them",
+   "en": "How are those first few bites?",
+   "ja": "最初の何口か、いかがですか？",
+   "scene": "夕食・味を聞かれる",
+   "replies": [
+    {
+     "en": "So good!",
+     "ja": "すごくおいしいです！"
+    },
+    {
+     "en": "We just started, but it looks great.",
+     "ja": "今食べ始めたところですが、おいしそうです。"
+    }
+   ],
+   "note": "bite ＝ ひと口。料理が来てすぐに聞かれる。"
+  },
+  {
+   "id": "food-51",
+   "cat": "food",
+   "who": "them",
+   "en": "Is the steak cooked the way you like it?",
+   "ja": "ステーキの焼き加減はお好みどおりですか？",
+   "scene": "夕食・味を聞かれる",
+   "replies": [
+    {
+     "en": "Yes, it's perfect.",
+     "ja": "はい、完璧です。"
+    },
+    {
+     "en": "Could you cook it a little more?",
+     "ja": "もう少し焼いてもらえますか？"
+    }
+   ],
+   "note": "焼き直しを頼むのは失礼ではない。"
+  },
+  {
+   "id": "food-52",
+   "cat": "food",
+   "who": "them",
+   "en": "How did you like the soup?",
+   "ja": "スープはいかがでしたか？",
+   "scene": "夕食・味を聞かれる",
+   "replies": [
+    {
+     "en": "I loved it. It was really rich.",
+     "ja": "とても気に入りました。コクがありました。"
+    },
+    {
+     "en": "It was a little salty for me.",
+     "ja": "私には少し塩辛かったです。"
+    }
+   ],
+   "note": "How did you like 〜? ＝ 〜はどうでしたか？（食べ終わったあと）"
+  },
+  {
+   "id": "food-53",
+   "cat": "food",
+   "who": "them",
+   "en": "Did you save room for dessert?",
+   "ja": "デザートの分、おなかは空いていますか？",
+   "scene": "夕食の終わり",
+   "replies": [
+    {
+     "en": "We're full, thank you.",
+     "ja": "おなかいっぱいです、ありがとう。"
+    },
+    {
+     "en": "Could we see the dessert menu?",
+     "ja": "デザートのメニューを見せてもらえますか？"
+    }
+   ],
+   "note": "save room ＝ おなかに余裕を残す。"
+  },
+  {
+   "id": "food-54",
+   "cat": "food",
+   "who": "you",
+   "en": "It's really good. The meat is so tender.",
+   "ja": "とてもおいしいです。お肉がすごく柔らかいです。",
+   "scene": "味の感想",
+   "replies": [
+    {
+     "en": "I'm so glad to hear that!",
+     "ja": "それはよかったです！"
+    }
+   ],
+   "note": "tender ＝ （肉が）柔らかい。パンやケーキなら soft。",
+   "kw": "おいしい 肉 柔らかい ステーキ 感想"
+  },
+  {
+   "id": "food-55",
+   "cat": "food",
+   "who": "you",
+   "en": "I love the sauce. What's in it?",
+   "ja": "このソース、とても好きです。何が入っているんですか？",
+   "scene": "味の感想",
+   "replies": [
+    {
+     "en": "It's butter, garlic, and lemon.",
+     "ja": "バター、にんにく、レモンです。"
+    }
+   ],
+   "note": "ほめてから質問すると会話が続く。",
+   "kw": "おいしい ソース 感想 味"
+  },
+  {
+   "id": "food-56",
+   "cat": "food",
+   "who": "you",
+   "en": "It's crispy on the outside and soft inside.",
+   "ja": "外はカリカリで、中は柔らかいです。",
+   "scene": "味の感想",
+   "replies": [
+    {
+     "en": "That's our specialty!",
+     "ja": "うちの自慢の一品です！"
+    }
+   ],
+   "note": "crispy ＝ カリカリ・サクサク。",
+   "kw": "食感 感想 味 揚げ物"
+  },
+  {
+   "id": "food-57",
+   "cat": "food",
+   "who": "you",
+   "en": "It has a nice smoky flavour.",
+   "ja": "いい燻製の香りがしますね。",
+   "scene": "味の感想",
+   "replies": [
+    {
+     "en": "We smoke it in-house.",
+     "ja": "店で燻製にしているんです。"
+    }
+   ],
+   "note": "flavour ＝ 風味。rich（コクがある）、fresh（新鮮）、light（あっさり）にも替えられる。",
+   "kw": "感想 味 香り"
+  },
+  {
+   "id": "food-58",
+   "cat": "food",
+   "who": "you",
+   "en": "It's good, but a little too salty for me.",
+   "ja": "おいしいですが、私には少し塩辛いです。",
+   "scene": "味の感想・やわらかく伝える",
+   "replies": [
+    {
+     "en": "I'm sorry. Would you like something else?",
+     "ja": "すみません。別のものにしますか？"
+    }
+   ],
+   "note": "for me を付けると、店を責めずに好みとして伝わる。sweet、spicy、heavy にも替えられる。",
+   "kw": "しょっぱい 濃い 感想 味"
+  },
+  {
+   "id": "food-59",
+   "cat": "food",
+   "who": "you",
+   "en": "This is the best burger I've ever had.",
+   "ja": "今まで食べた中でいちばんおいしいハンバーガーです。",
+   "scene": "味の感想",
+   "replies": [
+    {
+     "en": "Wow, I'll tell the chef!",
+     "ja": "わあ、シェフに伝えます！"
+    }
+   ],
+   "note": "the best 〜 I've ever had ＝ 今までで最高の〜。料理名を替えて使える。",
+   "kw": "最高 感想 おいしい"
+  },
+  {
+   "id": "food-60",
+   "cat": "food",
+   "who": "you",
+   "en": "Please tell the chef it was wonderful.",
+   "ja": "すばらしかったとシェフに伝えてください。",
+   "scene": "味の感想・食後",
+   "replies": [
+    {
+     "en": "I will. Thank you so much!",
+     "ja": "伝えます。ありがとうございます！"
+    }
+   ],
+   "note": "帰り際に言うと喜ばれるひとこと。",
+   "kw": "お礼 シェフ 感想 ごちそうさま"
+  },
+  {
+   "id": "food-61",
+   "cat": "food",
+   "who": "you",
+   "en": "Do you have oat milk?",
+   "ja": "オーツミルクはありますか？",
+   "scene": "カフェ",
+   "replies": [
+    {
+     "en": "Yes, it's seventy-five cents extra.",
+     "ja": "はい、75セント追加です。"
+    }
+   ],
+   "note": "牛乳は whole milk、低脂肪は skim milk。",
+   "kw": "牛乳 豆乳 ラテ"
+  },
+  {
+   "id": "food-62",
+   "cat": "food",
+   "who": "you",
+   "en": "Could I get it less sweet, please?",
+   "ja": "甘さ控えめにできますか？",
+   "scene": "カフェ",
+   "replies": [
+    {
+     "en": "Sure, I'll do one pump.",
+     "ja": "はい、シロップ1回分にしますね。"
+    }
+   ],
+   "note": "pump ＝ シロップを押す回数。",
+   "kw": "甘い 砂糖 シロップ"
+  },
+  {
+   "id": "food-63",
+   "cat": "food",
+   "who": "you",
+   "en": "Is this seat taken?",
+   "ja": "この席、空いていますか？",
+   "scene": "カフェ",
+   "replies": [
+    {
+     "en": "No, go ahead.",
+     "ja": "はい、どうぞ。"
+    }
+   ],
+   "note": "直訳は「誰か使っていますか？」。No が「空いている」の意味になる。",
+   "kw": "席 座る 相席"
   }
  ],
  "set": {
@@ -6446,6 +6701,26 @@
     ]
    },
    {
+    "title": "カフェ・レストランで味を聞かれる",
+    "ids": [
+     "food-49",
+     "food-50",
+     "food-51",
+     "food-52",
+     "food-53",
+     "food-54",
+     "food-55",
+     "food-56",
+     "food-57",
+     "food-58",
+     "food-59",
+     "food-60",
+     "food-61",
+     "food-62",
+     "food-63"
+    ]
+   },
+   {
     "title": "観光・展望台・美術館",
     "ids": [
      "sights-40",
@@ -6483,8 +6758,13 @@
    "talk-21",
    "talk-23",
    "talk-24",
+   "talk-33",
+   "talk-34",
    "talk-16",
    "talk-25",
+   "talk-30",
+   "talk-31",
+   "talk-32",
    "talk-26",
    "talk-27",
    "talk-17",

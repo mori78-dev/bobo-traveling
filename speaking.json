@@ -3015,6 +3015,437 @@
      ]
     }
    ]
+  },
+  {
+   "id": "talk-30",
+   "cat": "food",
+   "title": "夕食で味を聞かれる",
+   "place": "レストラン",
+   "turns": [
+    {
+     "them": {
+      "en": "Hi guys, how are those first few bites?",
+      "ja": "いかがですか、最初の何口か？"
+     },
+     "goal": "おいしい、お肉が柔らかいと伝える",
+     "you": [
+      {
+       "en": "So good! The meat is really tender.",
+       "ja": "すごくおいしいです！お肉がとても柔らかいです。"
+      },
+      {
+       "en": "It's delicious. I love it.",
+       "ja": "おいしいです。とても気に入りました。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "I'm so glad. Is the steak cooked the way you like it?",
+      "ja": "よかったです。焼き加減はお好みどおりですか？"
+     },
+     "goal": "完璧だと伝える",
+     "you": [
+      {
+       "en": "Yes, it's perfect, thank you.",
+       "ja": "はい、完璧です、ありがとう。"
+      },
+      {
+       "en": "It's just right.",
+       "ja": "ちょうどいいです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Great. And how's the sauce? Some people find it spicy.",
+      "ja": "よかった。ソースはどうですか？辛いという方もいて。"
+     },
+     "goal": "少し辛いが好きだと伝え、何が入っているか聞く",
+     "you": [
+      {
+       "en": "It's a little spicy, but I like it. What's in it?",
+       "ja": "少し辛いですが、好きです。何が入っていますか？"
+      },
+      {
+       "en": "I love it. Is there garlic in it?",
+       "ja": "とても好きです。にんにくが入っていますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Garlic and chili. It's our chef's recipe.",
+      "ja": "にんにくと唐辛子です。シェフのレシピなんですよ。"
+     },
+     "goal": "シェフに伝えてほしいと言う",
+     "you": [
+      {
+       "en": "Please tell the chef it's wonderful.",
+       "ja": "すばらしいとシェフに伝えてください。"
+      },
+      {
+       "en": "It's the best sauce I've ever had!",
+       "ja": "今までで最高のソースです！"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "I will! Did you save room for dessert?",
+      "ja": "伝えます！デザートは入りますか？"
+     },
+     "goal": "おなかいっぱいだが、1つを分けたいと伝える",
+     "you": [
+      {
+       "en": "We're pretty full, but we'd like to share one.",
+       "ja": "かなりおなかいっぱいですが、1つを2人で分けたいです。"
+      },
+      {
+       "en": "We're full, thank you. Just the check, please.",
+       "ja": "おなかいっぱいです、ありがとう。お会計をお願いします。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-31",
+   "cat": "food",
+   "title": "味が合わないときにやわらかく伝える",
+   "place": "レストラン",
+   "turns": [
+    {
+     "them": {
+      "en": "How is everything tasting?",
+      "ja": "お味はいかがですか？"
+     },
+     "goal": "おいしいが、少し塩辛いと伝える",
+     "you": [
+      {
+       "en": "It's good, but a little too salty for me.",
+       "ja": "おいしいですが、私には少し塩辛いです。"
+      },
+      {
+       "en": "The chicken is great, but the soup is a bit salty.",
+       "ja": "チキンはおいしいですが、スープが少し塩辛いです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Oh, I'm sorry. Would you like me to bring something else?",
+      "ja": "すみません。別のものをお持ちしましょうか？"
+     },
+     "goal": "大丈夫と言い、レモンと水を頼む",
+     "you": [
+      {
+       "en": "That's okay. Could I get some lemon and more water?",
+       "ja": "大丈夫です。レモンとお水をもらえますか？"
+      },
+      {
+       "en": "No, it's fine. Just some more water, please.",
+       "ja": "いいえ、大丈夫です。お水だけお願いします。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Of course. And how is your steak?",
+      "ja": "もちろんです。ステーキはいかがですか？"
+     },
+     "goal": "中が少し生なので、もう少し焼いてほしいと頼む",
+     "you": [
+      {
+       "en": "It's a little too rare. Could you cook it a bit more?",
+       "ja": "少し生っぽいです。もう少し焼いてもらえますか？"
+      },
+      {
+       "en": "Could I have it cooked a little longer?",
+       "ja": "もう少し長く焼いてもらえますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Absolutely. I'll be right back. ... How's that now?",
+      "ja": "もちろんです。すぐ戻ります。……今度はどうですか？"
+     },
+     "goal": "ちょうどよくなったとお礼を言う",
+     "you": [
+      {
+       "en": "It's perfect now. Thank you so much.",
+       "ja": "今は完璧です。本当にありがとう。"
+      },
+      {
+       "en": "Much better, thank you!",
+       "ja": "ずっとよくなりました、ありがとう！"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-32",
+   "cat": "food",
+   "title": "前菜からコース料理を注文する",
+   "place": "レストラン",
+   "turns": [
+    {
+     "them": {
+      "en": "Good evening. Is this your first time here?",
+      "ja": "こんばんは。こちらは初めてですか？"
+     },
+     "goal": "初めてで、新婚旅行だと伝える",
+     "you": [
+      {
+       "en": "Yes, it is. We're on our honeymoon.",
+       "ja": "はい。新婚旅行なんです。"
+      },
+      {
+       "en": "First time! It's a special night for us.",
+       "ja": "初めてです！特別な夜なんです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Congratulations! Can I start you off with some drinks?",
+      "ja": "おめでとうございます！まずお飲み物はいかがですか？"
+     },
+     "goal": "乾杯用に何がおすすめか聞く",
+     "you": [
+      {
+       "en": "Something to celebrate. What do you recommend?",
+       "ja": "お祝いに何か飲みたいです。おすすめは？"
+      },
+      {
+       "en": "Do you have sparkling wine by the glass?",
+       "ja": "スパークリングワインはグラスでありますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "We have a lovely sparkling wine. And for starters?",
+      "ja": "おいしいスパークリングがあります。前菜は？"
+     },
+     "goal": "サラダを1つ、2人で分けると伝える",
+     "you": [
+      {
+       "en": "One salad to share, please.",
+       "ja": "サラダを1つ、2人で分けます。"
+      },
+      {
+       "en": "We'll share the salad. No pickles, please.",
+       "ja": "サラダを分けます。ピクルス抜きでお願いします。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Good choice. And for your mains?",
+      "ja": "いいですね。メインは？"
+     },
+     "goal": "1人は魚、もう1人はステーキを頼む",
+     "you": [
+      {
+       "en": "The fish for me, and the steak for my partner.",
+       "ja": "私は魚、パートナーはステーキをお願いします。"
+      },
+      {
+       "en": "One fish and one steak, medium, please.",
+       "ja": "魚を1つと、ステーキをミディアムで1つお願いします。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Perfect. I'll put that in for you.",
+      "ja": "かしこまりました。注文を通しますね。"
+     },
+     "goal": "お礼を言い、パンをもらえるか聞く",
+     "you": [
+      {
+       "en": "Thank you. Could we get some bread, too?",
+       "ja": "ありがとう。パンもいただけますか？"
+      },
+      {
+       "en": "Thanks. No rush!",
+       "ja": "ありがとう。急ぎませんので！"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-33",
+   "cat": "food",
+   "title": "カフェで好みどおりに注文する",
+   "place": "カフェ",
+   "turns": [
+    {
+     "them": {
+      "en": "Hi, what can I get started for you?",
+      "ja": "こんにちは、ご注文は？"
+     },
+     "goal": "おすすめで甘すぎない飲み物を聞く",
+     "you": [
+      {
+       "en": "What's good that's not too sweet?",
+       "ja": "甘すぎないものでおすすめは？"
+      },
+      {
+       "en": "What's your most popular drink?",
+       "ja": "一番人気の飲み物は何ですか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "The maple latte is popular, but I can make it less sweet.",
+      "ja": "メープルラテが人気ですが、甘さ控えめにもできますよ。"
+     },
+     "goal": "それを甘さ控えめ、オーツミルクで頼む",
+     "you": [
+      {
+       "en": "I'll have that, less sweet, with oat milk, please.",
+       "ja": "それを甘さ控えめ、オーツミルクでお願いします。"
+      },
+      {
+       "en": "One of those, please. Less sweet.",
+       "ja": "それを1つ、甘さ控えめで。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Hot or iced?",
+      "ja": "ホットですか、アイスですか？"
+     },
+     "goal": "ホットで、ケーキも1つ頼む",
+     "you": [
+      {
+       "en": "Hot, please. And one of those cakes.",
+       "ja": "ホットで。あのケーキも1つください。"
+      },
+      {
+       "en": "Hot. Could I also get a slice of cheesecake?",
+       "ja": "ホットで。チーズケーキも1切れもらえますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Do you want that warmed up? And two forks?",
+      "ja": "温めますか？フォークは2本要りますか？"
+     },
+     "goal": "温めなくていい、フォークは2本ほしいと伝える",
+     "you": [
+      {
+       "en": "No, thanks. But yes, two forks, please.",
+       "ja": "温めなくて大丈夫です。フォークは2本お願いします。"
+      },
+      {
+       "en": "Just two forks, please.",
+       "ja": "フォークだけ2本お願いします。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "That's fourteen fifty. The screen will ask you a question.",
+      "ja": "14ドル50セントです。画面に質問が出ます。"
+     },
+     "goal": "カードで払い、電源のある席を聞く",
+     "you": [
+      {
+       "en": "Okay. Is there a seat with an outlet?",
+       "ja": "はい。コンセントのある席はありますか？"
+      },
+      {
+       "en": "Sure. Can we sit anywhere?",
+       "ja": "はい。どこに座ってもいいですか？"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-34",
+   "cat": "food",
+   "title": "カフェで注文が違ったとき",
+   "place": "カフェ",
+   "turns": [
+    {
+     "them": {
+      "en": "Iced latte for Mori!",
+      "ja": "モリさん、アイスラテです！"
+     },
+     "goal": "ホットを頼んだと伝える",
+     "you": [
+      {
+       "en": "Excuse me, I ordered a hot one.",
+       "ja": "すみません、ホットを頼みました。"
+      },
+      {
+       "en": "Sorry, I think mine was hot.",
+       "ja": "すみません、私のはホットだったと思います。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Oh, sorry about that! Do you have your receipt?",
+      "ja": "すみません！レシートはありますか？"
+     },
+     "goal": "見せて、急がなくていいと言う",
+     "you": [
+      {
+       "en": "Yes, here it is. No rush.",
+       "ja": "はい、これです。急がなくて大丈夫です。"
+      },
+      {
+       "en": "Here you go. It says hot.",
+       "ja": "どうぞ。ホットと書いてあります。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Thanks. I'll remake it. It'll be two minutes.",
+      "ja": "ありがとうございます。作り直します。2分ほどです。"
+     },
+     "goal": "待つと言い、トイレの場所を聞く",
+     "you": [
+      {
+       "en": "Thank you. Where is the restroom?",
+       "ja": "ありがとう。お手洗いはどこですか？"
+      },
+      {
+       "en": "Okay, I'll wait here.",
+       "ja": "はい、ここで待ちます。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "In the back. The code is on your receipt. ... Here's your hot latte!",
+      "ja": "奥です。暗証番号はレシートにあります。……ホットラテです！"
+     },
+     "goal": "お礼を言い、ふたと紙ナプキンをもらう",
+     "you": [
+      {
+       "en": "Thanks! Could I get a lid and some napkins?",
+       "ja": "ありがとう！ふたと紙ナプキンをもらえますか？"
+      },
+      {
+       "en": "Perfect, thank you. Have a good one!",
+       "ja": "ばっちりです、ありがとう。よい一日を！"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
