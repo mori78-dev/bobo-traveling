@@ -85,7 +85,7 @@ list.innerHTML=hit.length?phrases.categories.map(c=>group(`${c.icon} ${esc(c.nam
 
 /* ---- 言いたい（日本語→英語） ---- */
 let sayTab='talk',patIndex=0,slotIndex=0,talkIndex=0,talkStep=0;
-const SAY_CATS=['hotel','bnb','shopping','food','sights','transport','tour','airport','chat','trouble'];
+const SAY_CATS=['hotel','bnb','shopping','food','sights','transport','tour','airport','plane','chat','trouble'];
 const fill=(p,x)=>{const j=x.ja.includes('を')?p.jaT.replace('{}を','{}').replace('{}',x.ja):p.jaT.replace('{}',x.ja),e=p.en.replace('{}',x.en);return{ja:j,en:e}};
 /* 検索用に、句読点を除いて2文字ずつ＋漢字1文字に分ける。よく出る文字列は軽く数える */
 const flat=x=>norm(x).replace(/[^\p{L}\p{N}]/gu,'');

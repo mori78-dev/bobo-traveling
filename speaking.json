@@ -2026,6 +2026,226 @@
      ]
     }
    ]
+  },
+  {
+   "id": "talk-19",
+   "cat": "airport",
+   "title": "アメリカの入国審査を受ける",
+   "place": "入国審査の窓口",
+   "turns": [
+    {
+     "them": {
+      "en": "Next! Passports, please. Are you two together?",
+      "ja": "次の方！パスポートをお願いします。おふたりは一緒ですか？"
+     },
+     "goal": "夫婦だと伝えて渡す",
+     "you": [
+      {
+       "en": "Yes, we're married. Here you go.",
+       "ja": "はい、夫婦です。どうぞ。"
+      },
+      {
+       "en": "Yes, we're together.",
+       "ja": "はい、一緒です。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "What's the purpose of your trip?",
+      "ja": "旅行の目的は？"
+     },
+     "goal": "新婚旅行だと伝える",
+     "you": [
+      {
+       "en": "We're here on our honeymoon.",
+       "ja": "新婚旅行です。"
+      },
+      {
+       "en": "Sightseeing. It's our honeymoon.",
+       "ja": "観光です。新婚旅行なんです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Congratulations. How long are you staying?",
+      "ja": "おめでとう。どのくらい滞在しますか？"
+     },
+     "goal": "1月4日までだと伝える",
+     "you": [
+      {
+       "en": "Until January fourth.",
+       "ja": "1月4日までです。"
+      },
+      {
+       "en": "Two nights. We fly home on January fourth.",
+       "ja": "2泊です。1月4日に帰国します。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Where are you staying?",
+      "ja": "どこに泊まりますか？"
+     },
+     "goal": "マンハッタンのホテルだと伝え、予約を見せる",
+     "you": [
+      {
+       "en": "At a hotel in Manhattan. Here's our booking.",
+       "ja": "マンハッタンのホテルです。これが予約です。"
+      },
+      {
+       "en": "Near Times Square. Here's the address.",
+       "ja": "タイムズスクエアの近くです。これが住所です。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Any food, plants, or more than ten thousand dollars in cash?",
+      "ja": "食べ物や植物、1万ドルを超える現金はありますか？"
+     },
+     "goal": "お菓子とお土産だけだと伝える",
+     "you": [
+      {
+       "en": "Just some snacks and souvenirs.",
+       "ja": "お菓子とお土産だけです。"
+      },
+      {
+       "en": "We have some maple cookies. No plants, no cash.",
+       "ja": "メープルクッキーがあります。植物や大金はありません。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Right hand on the scanner. Now look at the camera.",
+      "ja": "右手をスキャナーに。次にカメラを見てください。"
+     },
+     "goal": "これでいいか確認する",
+     "you": [
+      {
+       "en": "Like this?",
+       "ja": "こうですか？"
+      },
+      {
+       "en": "Is this okay?",
+       "ja": "これで大丈夫ですか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "You're all set. Enjoy New York.",
+      "ja": "終わりです。ニューヨークを楽しんで。"
+     },
+     "goal": "お礼を言う",
+     "you": [
+      {
+       "en": "Thank you. Have a good day.",
+       "ja": "ありがとう。よい一日を。"
+      },
+      {
+       "en": "Thank you very much.",
+       "ja": "どうもありがとうございます。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-20",
+   "cat": "plane",
+   "title": "機内で過ごす",
+   "place": "飛行機の中",
+   "turns": [
+    {
+     "them": {
+      "en": "Hi, welcome aboard. Can I help you find your seat?",
+      "ja": "こんにちは、ようこそ。お席をお探ししましょうか？"
+     },
+     "goal": "座席番号を言って場所を聞く",
+     "you": [
+      {
+       "en": "Yes, please. Where is 12A?",
+       "ja": "はい、お願いします。12Aはどこですか？"
+      },
+      {
+       "en": "We're in 12A and 12B.",
+       "ja": "12Aと12Bです。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "On your left. Your bag needs to go under the seat or up here.",
+      "ja": "左側です。かばんは座席の下か、この上にお願いします。"
+     },
+     "goal": "上に載せるのを手伝ってもらう",
+     "you": [
+      {
+       "en": "Could you help me put it up?",
+       "ja": "上に載せるのを手伝っていただけますか？"
+      },
+      {
+       "en": "Is there room up there?",
+       "ja": "上に空きはありますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Sure. ... Would you like something to drink?",
+      "ja": "はい。……お飲み物はいかがですか？"
+     },
+     "goal": "水を氷なしで頼む",
+     "you": [
+      {
+       "en": "Water with no ice, please.",
+       "ja": "氷なしのお水をお願いします。"
+      },
+      {
+       "en": "Could I have some water? No ice, please.",
+       "ja": "お水をいただけますか？氷なしで。"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Here you go. Pretzels or cookies?",
+      "ja": "どうぞ。プレッツェルとクッキー、どちらに？"
+     },
+     "goal": "クッキーを頼み、時間どおりに着くか聞く",
+     "you": [
+      {
+       "en": "Cookies, please. Are we landing on time?",
+       "ja": "クッキーをお願いします。時間どおりに着きますか？"
+      },
+      {
+       "en": "Cookies, thank you. What time do we land?",
+       "ja": "クッキーで、ありがとう。何時に着きますか？"
+      }
+     ]
+    },
+    {
+     "them": {
+      "en": "Yes, we'll land in about forty minutes.",
+      "ja": "はい、あと40分くらいで着きます。"
+     },
+     "goal": "隣の人に、トイレに行くので通してもらう",
+     "you": [
+      {
+       "en": "Excuse me, could I get out?",
+       "ja": "すみません、通していただけますか？"
+      },
+      {
+       "en": "Sorry, I need to use the washroom.",
+       "ja": "すみません、トイレに行きたいんです。"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

@@ -50,6 +50,11 @@
    "id": "bnb",
    "icon": "🏡",
    "name": "B&B・ホスト"
+  },
+  {
+   "id": "plane",
+   "icon": "💺",
+   "name": "機内"
   }
  ],
  "phrases": [
@@ -5792,11 +5797,620 @@
    ],
    "note": "aisle（アイル）＝ 通路、window ＝ 窓側。",
    "kw": "座席 窓側 トイレ"
+  },
+  {
+   "id": "airport-29",
+   "cat": "airport",
+   "who": "them",
+   "en": "Is this your first time in the United States?",
+   "ja": "アメリカは初めてですか？",
+   "scene": "アメリカの入国審査",
+   "replies": [
+    {
+     "en": "Yes, it's our first time.",
+     "ja": "はい、初めてです。"
+    },
+    {
+     "en": "No, I've been here once before.",
+     "ja": "いいえ、前に一度来ました。"
+    }
+   ],
+   "note": "事実のとおりに答える。回数は once（1回）、twice（2回）。"
+  },
+  {
+   "id": "airport-30",
+   "cat": "airport",
+   "who": "them",
+   "en": "When are you leaving the United States?",
+   "ja": "アメリカをいつ出国しますか？",
+   "scene": "アメリカの入国審査",
+   "replies": [
+    {
+     "en": "On January fourth. Here's our flight.",
+     "ja": "1月4日です。これが便の予約です。"
+    }
+   ],
+   "note": "leave ＝ 出発する。帰りの便の画面をすぐ出せるように。"
+  },
+  {
+   "id": "airport-31",
+   "cat": "airport",
+   "who": "them",
+   "en": "Where are you flying from today?",
+   "ja": "今日はどこから来ましたか？",
+   "scene": "アメリカの入国審査",
+   "replies": [
+    {
+     "en": "From Toronto.",
+     "ja": "トロントからです。"
+    }
+   ],
+   "note": "from を聞き逃すと「行き先」の質問と間違えやすい。"
+  },
+  {
+   "id": "airport-32",
+   "cat": "airport",
+   "who": "them",
+   "en": "What were you doing in Canada?",
+   "ja": "カナダでは何をしていましたか？",
+   "scene": "アメリカの入国審査",
+   "replies": [
+    {
+     "en": "We were on vacation in Yellowknife and Toronto.",
+     "ja": "イエローナイフとトロントで旅行していました。"
+    }
+   ],
+   "note": "on vacation ＝ 休暇・旅行で。"
+  },
+  {
+   "id": "airport-33",
+   "cat": "airport",
+   "who": "them",
+   "en": "What's your relationship?",
+   "ja": "おふたりの関係は？",
+   "scene": "アメリカの入国審査",
+   "replies": [
+    {
+     "en": "We're married.",
+     "ja": "夫婦です。"
+    }
+   ],
+   "note": "relationship ＝ 関係。This is my husband / wife. でもOK。"
+  },
+  {
+   "id": "airport-34",
+   "cat": "airport",
+   "who": "them",
+   "en": "Do you have family or friends here?",
+   "ja": "こちらに家族や友人はいますか？",
+   "scene": "アメリカの入国審査",
+   "replies": [
+    {
+     "en": "No, we don't.",
+     "ja": "いいえ、いません。"
+    }
+   ],
+   "note": "いる場合は正直に Yes と答えて、関係を伝える。"
+  },
+  {
+   "id": "airport-35",
+   "cat": "airport",
+   "who": "them",
+   "en": "How much cash are you carrying?",
+   "ja": "現金はいくら持っていますか？",
+   "scene": "アメリカの入国審査",
+   "replies": [
+    {
+     "en": "About two hundred dollars.",
+     "ja": "200ドルくらいです。"
+    }
+   ],
+   "note": "金額は実際のものに言い換える。合計1万ドルを超えると申告が必要。"
+  },
+  {
+   "id": "airport-36",
+   "cat": "airport",
+   "who": "them",
+   "en": "Are you planning to work here?",
+   "ja": "ここで働く予定はありますか？",
+   "scene": "アメリカの入国審査",
+   "replies": [
+    {
+     "en": "No, we're just here on vacation.",
+     "ja": "いいえ、観光だけです。"
+    }
+   ],
+   "note": "観光目的なら No とはっきり答える。"
+  },
+  {
+   "id": "airport-37",
+   "cat": "airport",
+   "who": "them",
+   "en": "Please take off your hat and glasses.",
+   "ja": "帽子と眼鏡を外してください。",
+   "scene": "アメリカの入国審査・写真",
+   "replies": [
+    {
+     "en": "Okay.",
+     "ja": "はい。"
+    }
+   ],
+   "note": "take off ＝ 外す・脱ぐ。"
+  },
+  {
+   "id": "airport-38",
+   "cat": "airport",
+   "who": "them",
+   "en": "Four fingers first, then your thumb.",
+   "ja": "先に4本の指、次に親指を置いてください。",
+   "scene": "アメリカの入国審査・指紋",
+   "replies": [
+    {
+     "en": "Like this?",
+     "ja": "こうですか？"
+    }
+   ],
+   "note": "thumb（サム）＝ 親指。"
+  },
+  {
+   "id": "airport-39",
+   "cat": "airport",
+   "who": "them",
+   "en": "Step forward, please. One at a time.",
+   "ja": "前へどうぞ。お一人ずつです。",
+   "scene": "アメリカの入国審査の列",
+   "replies": [
+    {
+     "en": "Can we go together? We're married.",
+     "ja": "一緒に行けますか？夫婦です。"
+    }
+   ],
+   "note": "one at a time ＝ 1人ずつ。"
+  },
+  {
+   "id": "airport-40",
+   "cat": "airport",
+   "who": "them",
+   "en": "Please wait over there. We have a few more questions.",
+   "ja": "あちらでお待ちください。もう少し質問があります。",
+   "scene": "アメリカの入国審査・別室",
+   "replies": [
+    {
+     "en": "Okay. Is there a problem?",
+     "ja": "はい。何か問題がありますか？"
+    },
+    {
+     "en": "Is there anyone who speaks Japanese?",
+     "ja": "日本語を話せる方はいますか？"
+    }
+   ],
+   "note": "追加の確認はよくあること。あわてず、聞かれたことにだけ正直に答える。"
+  },
+  {
+   "id": "airport-41",
+   "cat": "airport",
+   "who": "you",
+   "en": "Sorry, I didn't understand the question. Could you say it another way?",
+   "ja": "すみません、質問がわかりませんでした。別の言い方をしていただけますか？",
+   "scene": "アメリカの入国審査",
+   "replies": [
+    {
+     "en": "How many days will you be here?",
+     "ja": "何日いますか？"
+    }
+   ],
+   "note": "わからないまま Yes と答えないのが大事。",
+   "kw": "聞き返し 入国検査 わからない"
+  },
+  {
+   "id": "airport-42",
+   "cat": "airport",
+   "who": "you",
+   "en": "Could I have a Japanese interpreter, please?",
+   "ja": "日本語の通訳をお願いできますか？",
+   "scene": "アメリカの入国審査",
+   "replies": [
+    {
+     "en": "One moment, please.",
+     "ja": "少々お待ちください。"
+    }
+   ],
+   "note": "interpreter ＝ 通訳。",
+   "kw": "入国検査 日本語 通訳"
+  },
+  {
+   "id": "airport-43",
+   "cat": "airport",
+   "who": "you",
+   "en": "We have some maple cookies and syrup.",
+   "ja": "メープルクッキーとシロップを持っています。",
+   "scene": "アメリカの税関",
+   "replies": [
+    {
+     "en": "That's fine. Any meat or fruit?",
+     "ja": "大丈夫です。肉や果物は？"
+    }
+   ],
+   "note": "食べ物は申告する。迷うものも言っておけば安心。",
+   "kw": "申告 食べ物 お土産 入国検査"
+  },
+  {
+   "id": "plane-01",
+   "cat": "plane",
+   "who": "you",
+   "en": "Excuse me, I think this is my seat.",
+   "ja": "すみません、ここは私の席だと思います。",
+   "scene": "搭乗したとき",
+   "replies": [
+    {
+     "en": "Oh, sorry! I'm in the wrong row.",
+     "ja": "あ、すみません！列を間違えました。"
+    }
+   ],
+   "note": "I think を付けるとやわらかい。搭乗券を見せながら言う。",
+   "kw": "席 間違い"
+  },
+  {
+   "id": "plane-02",
+   "cat": "plane",
+   "who": "you",
+   "en": "Could you help me put this up, please?",
+   "ja": "これを上に載せるのを手伝っていただけますか？",
+   "scene": "荷物棚",
+   "replies": [
+    {
+     "en": "Sure, I've got it.",
+     "ja": "はい、やりますよ。"
+    }
+   ],
+   "note": "put up ＝ 上に載せる。",
+   "kw": "荷物 棚 上げる"
+  },
+  {
+   "id": "plane-03",
+   "cat": "plane",
+   "who": "you",
+   "en": "There's no room in the overhead bin. Where can I put my bag?",
+   "ja": "荷物棚に空きがありません。かばんはどこに置けばいいですか？",
+   "scene": "荷物棚",
+   "replies": [
+    {
+     "en": "There's space in the back.",
+     "ja": "後ろに空きがあります。"
+    }
+   ],
+   "note": "overhead bin ＝ 頭上の荷物棚。room ＝ 空き。",
+   "kw": "荷物 入らない"
+  },
+  {
+   "id": "plane-04",
+   "cat": "plane",
+   "who": "you",
+   "en": "Would you mind switching seats so we can sit together?",
+   "ja": "一緒に座れるように、席を替わっていただけませんか？",
+   "scene": "隣の乗客に頼む",
+   "replies": [
+    {
+     "en": "No problem. Which seat is yours?",
+     "ja": "いいですよ。あなたの席は？"
+    },
+    {
+     "en": "Sorry, I'd like to stay here.",
+     "ja": "すみません、ここがいいんです。"
+    }
+   ],
+   "note": "Would you mind への「いいですよ」は No problem. や Not at all.",
+   "kw": "席 交換 隣"
+  },
+  {
+   "id": "plane-05",
+   "cat": "plane",
+   "who": "you",
+   "en": "Excuse me, could I get out?",
+   "ja": "すみません、通していただけますか？",
+   "scene": "隣の乗客に",
+   "replies": [
+    {
+     "en": "Sure, go ahead.",
+     "ja": "はい、どうぞ。"
+    }
+   ],
+   "note": "窓側からトイレに立つときに。",
+   "kw": "トイレ 立つ 通る"
+  },
+  {
+   "id": "plane-06",
+   "cat": "plane",
+   "who": "you",
+   "en": "Could I have some water, please?",
+   "ja": "お水をいただけますか？",
+   "scene": "客室乗務員に",
+   "replies": [
+    {
+     "en": "Of course. With ice?",
+     "ja": "もちろんです。氷は入れますか？"
+    }
+   ],
+   "note": "No ice, please. で氷なしにできる。",
+   "kw": "飲み物 水 のど"
+  },
+  {
+   "id": "plane-07",
+   "cat": "plane",
+   "who": "you",
+   "en": "Could I have a blanket, please?",
+   "ja": "毛布をいただけますか？",
+   "scene": "客室乗務員に",
+   "replies": [
+    {
+     "en": "I'll see if we have any left.",
+     "ja": "残りがあるか見てきます。"
+    }
+   ],
+   "note": "短い便には毛布がないこともある。",
+   "kw": "寒い 毛布"
+  },
+  {
+   "id": "plane-08",
+   "cat": "plane",
+   "who": "you",
+   "en": "I feel a little sick. Could I have a bag?",
+   "ja": "少し気分が悪いです。袋をもらえますか？",
+   "scene": "客室乗務員に",
+   "replies": [
+    {
+     "en": "Here you go. Do you want some water, too?",
+     "ja": "どうぞ。お水も要りますか？"
+    }
+   ],
+   "note": "座席のポケットに袋が入っていることが多い。",
+   "kw": "酔った 吐き気 体調"
+  },
+  {
+   "id": "plane-09",
+   "cat": "plane",
+   "who": "you",
+   "en": "Is it okay to use the washroom now?",
+   "ja": "今トイレを使ってもいいですか？",
+   "scene": "客室乗務員に",
+   "replies": [
+    {
+     "en": "Please wait until the seat belt sign is off.",
+     "ja": "シートベルトサインが消えるまでお待ちください。"
+    }
+   ],
+   "note": "機内の表示は lavatory が多い。",
+   "kw": "お手洗い トイレ"
+  },
+  {
+   "id": "plane-10",
+   "cat": "plane",
+   "who": "you",
+   "en": "My screen isn't working.",
+   "ja": "画面が映りません。",
+   "scene": "客室乗務員に",
+   "replies": [
+    {
+     "en": "Let me restart it for you.",
+     "ja": "再起動しますね。"
+    }
+   ],
+   "note": "長い便で使う。短い便には画面がないことも多い。",
+   "kw": "映画 モニター 壊れた"
+  },
+  {
+   "id": "plane-11",
+   "cat": "plane",
+   "who": "you",
+   "en": "Are we going to land on time?",
+   "ja": "予定どおりに着きますか？",
+   "scene": "客室乗務員に",
+   "replies": [
+    {
+     "en": "We're about ten minutes early.",
+     "ja": "10分くらい早く着きます。"
+    }
+   ],
+   "note": "on time ＝ 時間どおり。",
+   "kw": "到着 遅れ 時間"
+  },
+  {
+   "id": "plane-12",
+   "cat": "plane",
+   "who": "you",
+   "en": "Do we pick up our bags at the baggage claim?",
+   "ja": "荷物は手荷物受取所で受け取りますか？",
+   "scene": "客室乗務員に",
+   "replies": [
+    {
+     "en": "Yes, follow the signs after you get off.",
+     "ja": "はい、降りたら案内に沿って進んでください。"
+    }
+   ],
+   "note": "小型機では、搭乗時に預けた手荷物を降りてすぐ受け取ることもある。",
+   "kw": "荷物 到着 受け取り"
+  },
+  {
+   "id": "plane-13",
+   "cat": "plane",
+   "who": "you",
+   "en": "May I put my seat back?",
+   "ja": "座席を倒してもいいですか？",
+   "scene": "後ろの乗客に",
+   "replies": [
+    {
+     "en": "Sure, thanks for asking.",
+     "ja": "どうぞ、聞いてくれてありがとう。"
+    }
+   ],
+   "note": "put back ＝ 倒す。recline とも言う。",
+   "kw": "リクライニング 倒す"
+  },
+  {
+   "id": "plane-14",
+   "cat": "plane",
+   "who": "them",
+   "en": "What would you like to drink?",
+   "ja": "お飲み物は何になさいますか？",
+   "scene": "機内サービス",
+   "replies": [
+    {
+     "en": "Coffee with milk, please.",
+     "ja": "ミルク入りのコーヒーをお願いします。"
+    },
+    {
+     "en": "Apple juice, please.",
+     "ja": "りんごジュースをお願いします。"
+    }
+   ],
+   "note": "品名＋please でOK。"
+  },
+  {
+   "id": "plane-15",
+   "cat": "plane",
+   "who": "them",
+   "en": "Pretzels or cookies?",
+   "ja": "プレッツェルとクッキー、どちらにしますか？",
+   "scene": "機内サービス",
+   "replies": [
+    {
+     "en": "Cookies, please.",
+     "ja": "クッキーをお願いします。"
+    }
+   ],
+   "note": "早口で言われやすい2択。聞こえた1語を返せばよい。"
+  },
+  {
+   "id": "plane-16",
+   "cat": "plane",
+   "who": "them",
+   "en": "Chicken or pasta?",
+   "ja": "チキンとパスタ、どちらにしますか？",
+   "scene": "長い便の機内食",
+   "replies": [
+    {
+     "en": "Chicken, please.",
+     "ja": "チキンをお願いします。"
+    },
+    {
+     "en": "What kind of pasta is it?",
+     "ja": "どんなパスタですか？"
+    }
+   ],
+   "note": "帰国便のような長い便で使う。"
+  },
+  {
+   "id": "plane-17",
+   "cat": "plane",
+   "who": "them",
+   "en": "Please put your seat up and your tray table away.",
+   "ja": "座席を起こして、テーブルをしまってください。",
+   "scene": "離着陸のとき",
+   "replies": [
+    {
+     "en": "Okay.",
+     "ja": "はい。"
+    }
+   ],
+   "note": "put away ＝ しまう。"
+  },
+  {
+   "id": "plane-18",
+   "cat": "plane",
+   "who": "them",
+   "en": "Your bag needs to go all the way under the seat.",
+   "ja": "かばんは座席の下に完全に入れてください。",
+   "scene": "離陸の前",
+   "replies": [
+    {
+     "en": "Is this okay?",
+     "ja": "これで大丈夫ですか？"
+    }
+   ],
+   "note": "all the way ＝ 奥まで完全に。"
+  },
+  {
+   "id": "plane-19",
+   "cat": "plane",
+   "who": "them",
+   "en": "This is a small plane, so we'll need to check your bag at the gate.",
+   "ja": "小型機なので、そのかばんは搭乗口でお預かりします。",
+   "scene": "搭乗口・小型機",
+   "replies": [
+    {
+     "en": "Where do I pick it up?",
+     "ja": "どこで受け取りますか？"
+    }
+   ],
+   "note": "gate check ＝ 搭乗口で預けること。電池とパスポートは出しておく。"
+  },
+  {
+   "id": "plane-20",
+   "cat": "plane",
+   "who": "them",
+   "en": "We're expecting some turbulence. Please stay in your seats.",
+   "ja": "揺れが予想されます。席にお着きください。",
+   "scene": "機内アナウンス",
+   "replies": [],
+   "note": "turbulence ＝ 揺れ。返事は不要。シートベルトを締める。"
   }
  ],
  "set": {
-  "title": "ニューヨーク：到着 → 観光 → 帰国",
+  "title": "ニューヨーク：入国審査 → 機内 → 観光 → 帰国",
   "steps": [
+   {
+    "title": "入国審査（アメリカ）",
+    "ids": [
+     "airport-29",
+     "airport-30",
+     "airport-31",
+     "airport-32",
+     "airport-33",
+     "airport-34",
+     "airport-35",
+     "airport-36",
+     "airport-37",
+     "airport-38",
+     "airport-39",
+     "airport-40",
+     "airport-41",
+     "airport-42",
+     "airport-43",
+     "airport-10",
+     "airport-11",
+     "airport-12",
+     "airport-13",
+     "airport-15",
+     "airport-16",
+     "airport-18",
+     "airport-17"
+    ]
+   },
+   {
+    "title": "機内で",
+    "ids": [
+     "plane-01",
+     "plane-02",
+     "plane-03",
+     "plane-04",
+     "plane-05",
+     "plane-06",
+     "plane-07",
+     "plane-08",
+     "plane-09",
+     "plane-10",
+     "plane-11",
+     "plane-12",
+     "plane-13",
+     "plane-14",
+     "plane-15",
+     "plane-16",
+     "plane-17",
+     "plane-18",
+     "plane-19",
+     "plane-20"
+    ]
+   },
    {
     "title": "空港からホテルへ",
     "ids": [
@@ -5863,6 +6477,8 @@
    }
   ],
   "talks": [
+   "talk-19",
+   "talk-20",
    "talk-15",
    "talk-16",
    "talk-17",
